@@ -13,9 +13,9 @@
 #tryTitle{overflow-wrap:anywhere}#tryCanvas{width:38%;height:auto;border-radius:8px}
 #tryOn img{width:32px;height:32px;margin:2px;background:#e8e4eb;border-radius:4px}
 #tryOn .trackTry img{width:48px;height:48px}.trackTry{border-bottom:1px solid #eadfda}
-#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.13.1 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
-<details open><summary>Shared playlist compatibility</summary>
-<p id="checkHelp">Use read-only sign-in before importing files. The check reads family group listings and the selected card’s details. It cannot determine export rights or restore a paused share link.</p>
+#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.14 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
+<details open><summary>Shared with me · Find a playlist</summary>
+<p id="checkHelp">Try Load family groups with your current sign-in. Yoto may require separate family permissions. Groups can include your own cards and omit shared ones. A known card ID also works for a details check with upload sign-in. This section only reads listings and details.</p>
 <fieldset id="checkPanel"><legend>Find a playlist</legend>
 <button id="loadGroups">Load family groups</button>
 <input id="groupQuery" type="text" placeholder="Search by title or group"><select id="groupList" aria-label="Family group items"></select>
@@ -30,6 +30,8 @@
 <select id="myCards" aria-label="My playlists"></select>
 <button id="viewMine">View tracks &amp; artwork</button>
 <div id="remoteBox" hidden>
+<label>Full ZIP audio<select id="audioChoice"><option value="mp3">MP3 · convert on this device</option><option value="source">Original from Yoto · keep format</option></select></label>
+<small>Conversion can reduce quality. Keep this tab open. If conversion fails the ZIP keeps the source audio for storage.</small><br>
 <button id="wholeMine">Download full playlist ZIP</button>
 <button id="artMine">Artwork ZIP</button><button id="iconsMine">Icons ZIP</button>
 <button id="coverMine">Save cover</button><button id="reuseMine">Use artwork in draft</button>
@@ -890,7 +892,7 @@ let coverBitmap=null, coverEnabled=false, coverGeneration=0;
 let token='', expires=0, busy=false, songs=[], icons=[], previews=[], controller=null;
 const say=s=>$('status').textContent=s, valid=()=>!!token&&Date.now()<expires, b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''), random=()=>b64(crypto.getRandomValues(new Uint8Array(32)));
 function clear(){resetChecks();checkOnly=false;groupsOnly=false;$('loginNote').textContent='Session cleared.';clearMine();resetCover();token='';expires=0;controller?.abort();sessionStorage.removeItem(key)}
-function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;$('inspectId').disabled=groupsOnly;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('compare').disabled=busy;for(const id of ['myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
+function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;$('inspectId').disabled=groupsOnly;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
 $('title').oninput=()=>{controls();drawCover()};
 const styleCover=$('artStyle'),sheet=new Image();
 function customMode(){return styleCover.value==='custom'}
@@ -1089,7 +1091,7 @@ if(p.has('state')&&(p.has('code')||p.has('error'))){
  for(const name of ['code','state','error'])if(p.has(name))destination.searchParams.set(name,p.get(name));
  location.replace(destination.href);return
  }
-}if(!p.has('code')&&!p.has('error'))return;history.replaceState(null,'',redirect);const raw=sessionStorage.getItem(key);sessionStorage.removeItem(key);const s=JSON.parse(raw||'null');if(s?.state&&s.state===p.get('state')&&p.has('error')){const reason=p.get('error');throw Error('Yoto returned '+(['access_denied','invalid_scope','invalid_request','unauthorized_client','server_error','temporarily_unavailable','login_required'].includes(reason)?reason:'an authorization error')+'. No session started.')}if(!s||s.state!==p.get('state')||Date.now()-s.at>600000||p.has('error')||!p.get('code'))throw Error('Login failed or expired. Start again.');$('client').value=s.client;const r=await fetch(AUTH+'/oauth/token',{method:'POST',redirect:'error',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'authorization_code',client_id:s.client,redirect_uri:redirect,code:p.get('code'),code_verifier:s.verifier})});if(!r.ok)throw Error('Yoto login exchange failed ('+r.status+').');const d=await r.json();if(typeof d.access_token!=='string'||!Number.isFinite(Number(d.expires_in))||Number(d.expires_in)<=0)throw Error('Invalid login response.');checkOnly=s.readOnly===true;groupsOnly=checkOnly&&s.limited===true;$('loginNote').textContent=groupsOnly?'Family groups only. Tap Load family groups below. Track details require a separate read-only sign-in.':checkOnly?'Read-only check ready. Tap Load family groups below.':'Signed in for uploads.';token=d.access_token;expires=Date.now()+Math.min(1800,Number(d.expires_in))*1000;say(checkOnly?'Read-only session. Open Shared playlist compatibility.':'Signed in. Select your files.')}
+}if(!p.has('code')&&!p.has('error'))return;history.replaceState(null,'',redirect);const raw=sessionStorage.getItem(key);sessionStorage.removeItem(key);const s=JSON.parse(raw||'null');if(s?.state&&s.state===p.get('state')&&p.has('error')){const reason=p.get('error');throw Error('Yoto returned '+(['access_denied','invalid_scope','invalid_request','unauthorized_client','server_error','temporarily_unavailable','login_required'].includes(reason)?reason:'an authorization error')+'. No session started.')}if(!s||s.state!==p.get('state')||Date.now()-s.at>600000||p.has('error')||!p.get('code'))throw Error('Login failed or expired. Start again.');$('client').value=s.client;const r=await fetch(AUTH+'/oauth/token',{method:'POST',redirect:'error',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'authorization_code',client_id:s.client,redirect_uri:redirect,code:p.get('code'),code_verifier:s.verifier})});if(!r.ok)throw Error('Yoto login exchange failed ('+r.status+').');const d=await r.json();if(typeof d.access_token!=='string'||!Number.isFinite(Number(d.expires_in))||Number(d.expires_in)<=0)throw Error('Invalid login response.');checkOnly=s.readOnly===true;groupsOnly=checkOnly&&s.limited===true;$('loginNote').textContent=groupsOnly?'Family groups only. Tap Load family groups below. Track details require a separate read-only sign-in.':checkOnly?'Read-only check ready. Tap Load family groups below.':'Signed in for uploads.';token=d.access_token;expires=Date.now()+Math.min(1800,Number(d.expires_in))*1000;say(checkOnly?'Read-only session. Open Shared with me · Find a playlist.':'Signed in. Select your files.')}
 const stem=n=>n.replace(/\.[^.]+$/,'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const LIMIT=100*1024*1024;
 const themes=[
@@ -1445,6 +1447,40 @@ sheet.addEventListener('load',()=>{if(pending)paintTry()});
 const noteLib=t=>{$('libraryLog').textContent=t;$('zipStatus').textContent=t};
 const safeName=t=>(String(t||'Playlist').normalize('NFC').replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').replace(/^\.+/,'').trim().slice(0,90)||'Playlist');
 const tableCRC=Array.from({length:256},(_,v)=>{for(let j=0;j<8;j++)v=(v&1)?0xedb88320^(v>>>1):v>>>1;return v>>>0});
+async function verify314(blob){
+ const fail=()=>{throw Error('Backup integrity check failed. Please retry.')};
+ const read=async(offset,length)=>new DataView(await blob.slice(offset,offset+length).arrayBuffer());
+ const end=await read(blob.size-22,22);
+ if(end.getUint32(0,true)!==0x06054b50)fail();
+ let p=end.getUint32(16,true),offset=0;
+ const names=new Set();
+ for(let i=0;i<end.getUint16(10,true);i++){
+ const h=await read(p,46),size=h.getUint32(24,true),n=h.getUint16(28,true);
+ if(h.getUint32(0,true)!==0x02014b50||h.getUint32(42,true)!==offset||!size||!n)fail();
+ const local=await read(offset,30+n);
+ if(local.getUint32(0,true)!==0x04034b50||local.getUint32(18,true)!==size||local.getUint16(26,true)!==n)fail();
+ const name=new TextDecoder().decode(await blob.slice(p+46,p+46+n).arrayBuffer());
+ if(names.has(name)||name!==new TextDecoder().decode(new Uint8Array(local.buffer,30)))fail();
+ names.add(name);offset+=30+n;
+ let crc=-1;
+ for(let j=0;j<size;j+=1048576){
+ const bytes=new Uint8Array(await blob.slice(offset+j,offset+Math.min(size,j+1048576)).arrayBuffer());
+ for(const x of bytes)crc=tableCRC[(crc^x)&255]^(crc>>>8)
+ }
+ if((~crc>>>0)!==h.getUint32(16,true)||local.getUint32(14,true)!==h.getUint32(16,true))fail();
+ offset+=size;p+=46+n
+ }
+ if(!names.size||offset!==end.getUint32(16,true)||p!==blob.size-22)fail();
+ return blob
+}
+async function toMP314(a){
+ const context=new OfflineAudioContext(2,1,48000);
+ const pcm=await context.decodeAudioData(await a.blob.arrayBuffer());
+ if(!pcm.length||pcm.numberOfChannels>2)throw Error('Unsupported audio');
+ const blob=await encodeSegment(pcm,{start:0,end:pcm.duration,title:'Track'},0);
+ if(blob.size<100)throw Error('Conversion failed');
+ return {blob,ext:'mp3'}
+}
 async function zipLocal(files){
  const parts=[],dir=[],enc=new TextEncoder();let off=0,len=0;
  const pack=(...xs)=>{const a=[];for(const [n,v] of xs)for(let j=0;j<n;j++)a.push((v>>>(8*j))&255);return new Uint8Array(a)};
@@ -1456,7 +1492,7 @@ async function zipLocal(files){
  const local=pack([4,0x04034b50],...fields),central=pack([4,0x02014b50],[2,20],...fields,[2,0],[2,0],[2,0],[4,0],[4,off]);
  parts.push(local,path,f);dir.push(central,path);off+=local.length+path.length+f.size;len+=central.length+path.length
  }
- return new Blob([...parts,...dir,pack([4,0x06054b50],[4,0],[2,files.size],[2,files.size],[4,len],[4,off],[2,0])],{type:'application/zip'})
+ return verify314(new Blob([...parts,...dir,pack([4,0x06054b50],[4,0],[2,files.size],[2,files.size],[4,len],[4,off],[2,0])],{type:'application/zip'}))
 }
 const jsonFile=o=>new Blob([JSON.stringify(o,null,2)],{type:'application/json'});
 async function currentCover(){
@@ -1504,7 +1540,7 @@ async function showBackups(){
  for(const id of keys.reverse()){
  const record=await localStore('get',id);if(!record)continue;
  const line=document.createElement('div');line.textContent=new Date(record.time).toLocaleString()+' · '+record.name+' ';
- action(line,'Download',()=>{saveBlob(record.blob,record.name);noteLib('Backup download requested.')});
+ action(line,'Download',async()=>{saveBlob(await verify314(record.blob),record.name);noteLib('Backup download requested.')});
  action(line,'Delete local copy',async()=>{if(confirm('Permanently delete only this browser backup?')){await localStore('delete',id);line.remove()}noteLib('No Yoto files changed.')});root.append(line)
  }
  noteLib(keys.length+' backups on this device.')
@@ -1570,7 +1606,8 @@ $('coverMine').onclick=()=>{if(opened?.cover)saveBlob(opened.cover.blob,'cover.'
 async function exportMine(mode){
  const d=opened;if(!d||!valid())throw Error('Reopen this playlist.');
  const files=new Map(),tracks=[],issues=[],full=mode==='full';
- let compatible=true,count=0;
+ let compatible=true,count=0,retained=0;
+ const mp3=full&&$('audioChoice').value==='mp3';
  if(mode!=='icons'){if(d.cover)files.set('cover.'+d.cover.ext,d.cover.blob);else if(d.coverWanted)issues.push('Cover unavailable')}
  for(const [i,t] of d.tracks.entries()){
  if(!valid()||controller.signal.aborted)throw Error('Session ended. Reopen the playlist.');
@@ -1579,7 +1616,12 @@ async function exportMine(mode){
  else if(t.expected)issues.push(base+' · icon unavailable');
  if(full){
  noteLib('Downloading audio '+(i+1)+' of '+d.tracks.length);
- try{const a=await mediaFile(t.url,'audio');entry.audio=base+'.'+a.ext;files.set(entry.audio,a.blob);count++;if(a.ext!=='mp3')compatible=false}
+ try{let a=await mediaFile(t.url,'audio');
+ if(mp3&&a.ext!=='mp3'){
+ noteLib('Converting to MP3 · '+(i+1)+' of '+d.tracks.length);
+ try{a=await toMP314(a)}catch{retained++}
+ }
+ entry.audio=base+'.'+a.ext;files.set(entry.audio,a.blob);count++;if(a.ext!=='mp3')compatible=false}
  catch{issues.push(base+' · audio unavailable')}
  }
  tracks.push(entry)
@@ -1589,8 +1631,8 @@ async function exportMine(mode){
  const partial=issues.length>0||full&&!count;
  files.set(full&&compatible&&!partial?'playlist.json':'inventory.json',jsonFile(m));
  if(!valid()||controller.signal.aborted)throw Error('Session ended');
- const blob=await zipLocal(files);if(!valid()||controller.signal.aborted)throw Error('Session ended');saveBlob(blob,safeName(d.title)+'-'+mode+(partial?'-PARTIAL':'')+'.zip');
- noteLib((partial?'Partial ZIP. Check inventory.json. ':'ZIP requested. ')+(full?count+'/'+tracks.length+' audio files. ':'')+(compatible?'':'Yoto formats retained. This ZIP is for storage.'))
+ noteLib('Checking ZIP integrity…');const blob=await zipLocal(files);if(!valid()||controller.signal.aborted)throw Error('Session ended');saveBlob(blob,safeName(d.title)+'-'+(full?(mp3&&!retained?'MP3':'full'):mode)+(partial?'-PARTIAL':'')+'.zip');
+ noteLib((partial?'Partial ZIP. Check inventory.json. ':'ZIP verified. Download requested. '+(retained?retained+' conversions failed. Source audio included. ':''))+(full?count+'/'+tracks.length+' audio files. ':'')+(compatible?'':'Yoto formats retained. This ZIP is for storage.'))
 }
 for(const [id,mode] of [['wholeMine','full'],['artMine','art'],['iconsMine','icons']])$(id).onclick=()=>runLib(()=>exportMine(mode));
 $('reuseMine').onclick=()=>runLib(async()=>{
@@ -1618,11 +1660,11 @@ $('cardInput').oninput=()=>{$('checkReport').textContent=''};
 function explainCheck(message){$('checkReport').textContent=message}
 async function readCheck(job){
  if(busy)return;
- if(!valid()||!checkOnly){explainCheck(location.protocol==='file:'?'Local preview only. Open the hosted app to sign in.':'Start a read-only session above.');return}
+ if(!valid()){explainCheck(location.protocol==='file:'?'Local preview only. Open the hosted app to sign in.':'Sign in above first.');return}
  const epoch=checkEpoch;busy=true;controller=new AbortController();controls();explainCheck('Checking Yoto…');
- const active=()=>epoch===checkEpoch&&valid()&&checkOnly;
+ const active=()=>epoch===checkEpoch&&valid();
  try{await job(active)}catch(e){
- if(active())explainCheck(e.message.includes('404')?'Card unavailable or your account lacks viewing access. This does not establish why.':e.message.includes('403')?'Access denied. Check the app’s read permissions.':e.message.includes('401')?'Sign in again to check this card.':'Could not check this item. Check the connection or app permissions.')
+ if(active())explainCheck(e.message.includes('404')?'Card unavailable or your account lacks viewing access. This does not establish why.':e.message.includes('403')?'Yoto denied access. Upload sign-in does not request family access. Try a known card ID or a permitted family session.':e.message.includes('401')?'Sign in again to check this card.':'Could not check this item. Check the connection or app permissions.')
  }finally{busy=false;controller=null;controls()}
 }
 $('loadGroups').onclick=()=>readCheck(async active=>{

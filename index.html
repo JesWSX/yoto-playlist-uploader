@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Uploader · V3.16</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Uploader · V3.17</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
 #tryOn{color:#392f46;background:#fffaf4;border:0;border-radius:20px;width:min(570px,94vw);max-width:94vw;max-height:92dvh;box-sizing:border-box;padding:0 14px;overscroll-behavior:contain}
 #tryOn::backdrop{background:#24173399}
 #tryOn header,#tryOn footer{position:sticky;background:#fffaf4;z-index:1;padding:6px 0}
@@ -13,7 +13,7 @@
 #tryTitle{overflow-wrap:anywhere}#tryCanvas{width:38%;height:auto;border-radius:8px}
 #tryOn img{width:32px;height:32px;margin:2px;background:#e8e4eb;border-radius:4px}
 #tryOn .trackTry img{width:48px;height:48px}.trackTry{border-bottom:1px solid #eadfda}
-#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.16 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
+#tryOn label{display:block}#tryOn [hidden]{display:none!important}#splitter [hidden]{display:none!important}.batchCard{padding:12px;margin:12px 0;background:#fff8f2;border:1px solid #eadfd7;border-radius:14px;overflow-wrap:anywhere}.batchCard label{display:block;margin:10px 0}.batchCard input,.batchCard textarea,#batchMode{font:inherit;min-width:0;width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #cabfc5}.batchCard button{margin:4px 3px 4px 0;flex-shrink:0}.batchCard summary{margin:12px 0;cursor:pointer}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.17 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
 <details open id="sharedPanel"><summary>Shared with me · Find a playlist</summary>
 <p id="checkHelp">Sign in for read-only checks before scanning. Use a linked Make Your Own card and Chrome on Android. No group needed.</p>
 <fieldset id="checkPanel"><legend>Read a card</legend>
@@ -66,15 +66,15 @@
 </dialog>
 <fieldset id="coverPanel"><legend>Cover studio</legend><label>Cover style <select id="artStyle"><option value="0">国风 · Jade and gold</option><option value="1">Japanese Kawaii</option><option value="2">Pastel Storybook</option><option value="3">Colourful Cartoon</option><option value="4">Pixel Art</option><option value="5">Minimalist Typography</option><option value="6">Layered Paper Storybook</option><option value="7">Classic Fairy Tale</option><option value="custom">Custom Upload</option></select></label><div id="photoTools" hidden><label>Choose or replace photo <input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp"></label><label>Layout <select id="coverMode"><option value="crop">Fill / crop</option><option value="fit">Fit entire photo</option><option value="design">Pastel designer</option></select></label><label>Background <select id="coverColor"><option value="#f9e2dc">Peach</option><option value="#dceee4">Mint</option><option value="#e9def5">Lavender</option><option value="#f9efc9">Butter yellow</option></select></label><label>Decoration <select id="coverDecor"><option value="notes">Music notes</option><option value="stars">Stars</option><option value="none">None</option></select></label><label>Zoom <input id="coverZoom" type="range" min="1" max="3" step="0.05" value="1"></label><label>Horizontal position <input id="coverX" type="range" min="-1" max="1" step="0.05" value="0"></label><label>Vertical position <input id="coverY" type="range" min="-1" max="1" step="0.05" value="0"></label></div><label>Cover title <input id="coverTitle" type="text" maxlength="100" placeholder="Uses playlist name if blank"></label><div id="liveType" style="margin:1em 0"><label>Title font size · <output id="livePx">Auto</output><input style="display:block;width:100%;padding:0;min-height:36px" id="liveSize" type="range" min="20" max="180" value="96"></label>
 <label>Title position <select id="livePos"><option value="auto">Style default</option><option value="top">Top</option><option value="middle">Centre</option><option value="bottom">Bottom</option></select></label>
-<button type="button" id="liveReset">Auto fit</button><small style="display:block">Long titles wrap and shrink to fit the artwork.</small></div><button id="designCover">Preview cover</button><button id="saveArt">Save JPG</button><button id="removeCover">Remove cover</button><canvas id="coverCanvas" width="638" height="1011" hidden style="width:190px;max-width:100%;height:auto;border-radius:12px;display:block"></canvas><p id="coverStatus" role="status">No cover selected.</p><small>Photos are processed locally. Uploaded artwork may be accessible by media URL; avoid sensitive photos.</small></fieldset><fieldset id="splitter" style="min-width:0"><legend>From one recording</legend>
+<button type="button" id="liveReset">Auto fit</button><small style="display:block">Long titles wrap and shrink to fit the artwork.</small></div><button id="designCover">Preview cover</button><button id="saveArt">Save JPG</button><button id="removeCover">Remove cover</button><canvas id="coverCanvas" width="638" height="1011" hidden style="width:190px;max-width:100%;height:auto;border-radius:12px;display:block"></canvas><p id="coverStatus" role="status">No cover selected.</p><small>Photos are processed locally. Uploaded artwork may be accessible by media URL; avoid sensitive photos.</small></fieldset><fieldset id="splitter" style="min-width:0"><legend>Split recordings</legend>
 <p>Use a recording you own or have permission to convert. The YouTube link opens the video so you can check its chapters. Audio comes from the file you select.</p>
 <label>Reference link (optional)<input id="sourceLink" type="text" placeholder="https://youtu.be/…"></label>
 <a id="watch" target="_blank" rel="noopener noreferrer">Open video for chapters ↗</a>
-<p><label>Local audio or video<input id="recording" style="max-width:100%;box-sizing:border-box" type="file" accept="audio/*,video/mp4,video/webm,.mp3,.m4a,.wav"></label></p>
+<p><label>Select one or more recordings<input multiple id="recording" style="max-width:100%;box-sizing:border-box" type="file" accept="audio/*,video/mp4,video/webm,.mp3,.m4a,.wav"></label></p>
 <small>For long MP3s, enter timestamps and tap Prepare playlist. This cuts at MP3 frame boundaries without re-encoding. Pause detection and other formats need more memory. Keep this page open.</small>
-<p><label>Chapter starts and song titles<textarea id="chapterList" rows="6" style="width:100%;box-sizing:border-box;font:16px system-ui" placeholder="00:00 Five Little Monkeys&#10;02:10 BINGO"></textarea></label>
+<div id="batchOptions" hidden><label>Playlist layout<select id="batchMode"><option value="combined">Combine into one playlist</option><option value="separate">One playlist per recording</option></select></label><p>Files are processed in the order shown. Start timestamps at 00:00 for each file. Leave blank for one whole track. Pause suggestions fill blank lists only.</p><div id="queueFields"></div></div><p id="singleTimes"><label>Chapter starts and song titles<textarea id="chapterList" rows="6" style="width:100%;box-sizing:border-box;font:16px system-ui" placeholder="00:00 Five Little Monkeys&#10;02:10 BINGO"></textarea></label>
 <small>Example times only. Each song ends at the next start unless you specify a range like 00:00–02:05. Leave blank for one track.</small></p>
-<button id="scan">Suggest splits from pauses</button><button id="prepare">Prepare playlist</button><p role="status" id="splitStatus"></p><progress id="splitMeter" hidden max="1" style="width:100%"></progress></fieldset><button id="stopSplit" hidden>Stop preparation</button>
+<button id="scan">Suggest splits from pauses</button><button id="prepare">Prepare playlist</button><p role="status" id="splitStatus"></p><progress id="splitMeter" hidden max="1" style="width:100%"></progress></fieldset><button id="stopSplit" hidden>Stop preparation</button><fieldset id="batchReview" style="min-width:0;border:none;padding:0"><div id="batchResults" hidden></div><p role="status" id="batchNote"></p></fieldset>
 <details><summary>MP3 encoder credits and licence</summary>Uses <a href="https://lame.sourceforge.net/">LAME</a> via <a href="https://github.com/zhuker/lamejs">lamejs</a>. The unmodified encoder is in a separate script block and can be replaced. <pre style="white-space:pre-wrap">                  GNU LESSER GENERAL PUBLIC LICENSE
                        Version 2.1, February 1999
 
@@ -900,7 +900,7 @@ let coverBitmap=null, coverEnabled=false, coverGeneration=0;
 let token='', expires=0, busy=false, songs=[], icons=[], previews=[], controller=null;
 const say=s=>$('status').textContent=s, valid=()=>!!token&&Date.now()<expires, b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''), random=()=>b64(crypto.getRandomValues(new Uint8Array(32)));
 function clear(){resetChecks();checkOnly=false;groupsOnly=false;$('loginNote').textContent='Session cleared.';clearMine();resetCover();token='';expires=0;controller?.abort();sessionStorage.removeItem(key)}
-function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
+function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('batchReview').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
 $('title').oninput=()=>{controls();drawCover()};
 const styleCover=$('artStyle'),sheet=new Image();
 function customMode(){return styleCover.value==='custom'}
@@ -1317,13 +1317,80 @@ async function indexMP3(f,wait,progress){
  if(!offsets.length)throw Error('Empty MP3.');
  offsets.push(p);return {offsets,dt:h.dt}
 }
+let queue=[],prepared=[];
+function batchEl(parent,tag,text){
+ const el=document.createElement(tag);el.textContent=text||'';parent.append(el);return el
+}
+$('recording').onchange=()=>{
+ const files=Array.from($('recording').files),many=files.length>1,old=queue;
+ $('queueFields').replaceChildren();$('batchOptions').hidden=!many;$('singleTimes').hidden=many;
+ $('prepare').textContent=many?'Prepare playlists':'Prepare playlist';
+ $('scan').textContent=many?'Suggest splits for blank lists':'Suggest splits from pauses';
+ $('splitStatus').textContent=many?files.length+' recordings selected. Review the order above.':'';
+ queue=many?files.map((file,i)=>{
+ const box=batchEl($('queueFields'),'div');box.className='batchCard';
+ batchEl(box,'strong',(i+1)+'. '+file.name);
+ const field=batchEl(batchEl(box,'label','Chapter starts and song titles'),'textarea');
+ field.rows=4;field.placeholder='00:00 First song\n02:10 Second song';
+ const prior=old.find(q=>q.file.name===file.name&&q.file.size===file.size&&q.file.lastModified===file.lastModified);
+ field.value=prior?.field.value||'';
+ return {file,field}
+ }):[]
+};
+function showBatch(){
+ batchPlayer?.pause();URL.revokeObjectURL(batchURL);batchPlayer=null;const out=$('batchResults');out.replaceChildren();out.hidden=!prepared.length;
+ if(!prepared.length)return;
+ batchEl(out,'h3','Review prepared tracks');
+ batchEl(out,'small','These results stay in this tab until replaced or cleared. Open each playlist separately to generate artwork and review before uploading. Save your current draft before switching.');
+ for(const group of prepared){
+ const box=batchEl(out,'section');box.className='batchCard';
+ const name=batchEl(batchEl(box,'label','Playlist name'),'input');name.type='text';name.value=group.title;name.maxLength=150;
+ name.onchange=()=>{name.value=group.title=name.value.trim()||group.title};
+ const size=group.tracks.reduce((n,s)=>n+s.file.size,0),fits=size<=LIMIT&&group.tracks.length<=200;
+ batchEl(box,'small',group.tracks.length+' tracks · '+(size/1048576).toFixed(1)+' MB'+(fits?'':' · Above the 100 MB or 200 file draft limit. Download the ZIP or split into smaller playlists.'));
+ const details=batchEl(box,'details');batchEl(details,'summary','Play and rename tracks');
+ const audio=batchEl(details,'audio');audio.controls=true;audio.style.width='100%';
+ for(const [i,s] of group.tracks.entries()){
+ const row=batchEl(details,'div');row.style.cssText='display:flex;align-items:center;gap:4px';
+ const play=batchEl(row,'button','▶ '+(i+1));play.ariaLabel='Preview track '+(i+1);
+ play.onclick=()=>{
+ if(batchPlayer)batchPlayer.pause();URL.revokeObjectURL(batchURL);batchPlayer=audio;audio.src=batchURL=URL.createObjectURL(s.file);
+ audio.play().catch(()=>$('batchNote').textContent='Could not play this track.')
+ };
+ const edit=batchEl(row,'input');edit.type='text';edit.ariaLabel='Track '+(i+1)+' title';edit.value=s.title;edit.maxLength=150;
+ edit.onchange=()=>{edit.value=s.title=edit.value.trim()||s.title}
+ }
+ const load=batchEl(box,'button','Open in draft');load.disabled=!fits;
+ load.onclick=()=>{
+ if(busy||!fits)return;
+ if((songs.length||coverEnabled||icons.length||$('title').value.trim())&&!confirm('Replace the current draft and artwork with “'+group.title+'”? Save any edits first. Prepared playlists stay available.'))return;
+ batchPlayer?.pause();songs=group.tracks.map((s,i)=>({...s,file:new File([s.file],itemPath(i,s.title)+'.mp3',{type:'audio/mpeg'}),mode:'auto'}));icons=[];
+ $('title').value=group.title;$('search').value='';resetCover();if(customMode())styleCover.value='0';applied.cover=styleCover.value;showArt();render();
+ $('batchNote').textContent='Opened '+group.title+' in the draft. Nothing uploaded.';$('coverPanel').scrollIntoView?.()
+ };
+ batchEl(box,'button','MP3 ZIP').onclick=()=>batchZip([group])
+ }
+ if(prepared.length>1)batchEl(out,'button','All playlists · MP3 ZIP').onclick=()=>batchZip(prepared);
+ batchEl(out,'button','Clear results').onclick=()=>{if(confirm('Clear prepared tracks? The open draft stays unchanged.')){prepared=[];showBatch();$('batchNote').textContent=''}}
+}
+let batchURL,batchPlayer;
+async function batchZip(groups){
+ if(busy)return;
+ const note=$('batchNote'),files=new Map();
+ groups.forEach((g,j)=>g.tracks.forEach((s,i)=>files.set((groups.length>1?itemPath(j,g.title)+'/':'')+itemPath(i,s.title)+'.mp3',s.file)));
+ try{
+ busy=true;controls();note.textContent='Building MP3 ZIP on this device…';
+ const zip=await zipLocal(files);
+ saveBlob(zip,(groups.length===1?safeName(groups[0].title):'Playlists')+' - MP3.zip');note.textContent='MP3 ZIP checked. Download requested.'
+ }catch(e){note.textContent=e.message}finally{busy=false;controls()}
+}
 async function buildTracks(scan){
  if(busy)return;
- const f=$('recording').files[0],status=$('splitStatus'),stop=$('stopSplit'),meter=$('splitMeter');
- if(!f){status.textContent='Select a local recording first.';return}
- if(f.size>350*1024*1024){status.textContent='Select a smaller file (350 MB maximum).';return}
- const fast=!scan&&(/\.mp3$/i.test(f.name)||f.type==='audio/mpeg');
- const raw=$('chapterList').value.trim().replace(/：/g,':'),label=f.name.replace(/\.[^.]+$/,'');
+ const many=queue.length>1,jobs=many?queue:[{file:$('recording').files[0],field:$('chapterList')}],status=$('splitStatus'),stop=$('stopSplit'),meter=$('splitMeter');
+ if(!jobs[0].file){status.textContent='Select a local recording first.';return}
+ if(jobs.some(q=>q.file.size>350*1024*1024)){status.textContent='Select a smaller file (350 MB maximum).';return}
+ let prefix='';
+ if(many&&!scan&&prepared.length&&!confirm('Replace previous prepared results after this batch succeeds? The current draft will stay unchanged.'))return;
  let cancelled=false,interrupt;
  const check=()=>{if(cancelled)throw Error('Stopped. No tracks added. Your timestamps are still here.')};
  const wait=async(p,ms)=>{
@@ -1334,10 +1401,12 @@ async function buildTracks(scan){
  })])}finally{clearTimeout(timer);interrupt=null}
  };
  stop.onclick=()=>{cancelled=true;interrupt?.()};
- const report=(s,fraction)=>{status.textContent=s;if(fraction==null)meter.removeAttribute('value');else meter.value=fraction};
+ const report=(s,fraction)=>{status.textContent=prefix+s;if(fraction==null)meter.removeAttribute('value');else meter.value=fraction};
  busy=true;stop.hidden=false;meter.hidden=false;
- try{
- render();report('Checking timestamps…',0);
+ async function processOne({file:f,field}){
+ const fast=!scan&&(/\.mp3$/i.test(f.name)||f.type==='audio/mpeg');
+ const raw=field.value.trim().replace(/：/g,':'),label=f.name.replace(/\.[^.]+$/,'');
+ report('Checking timestamps…',0);
  if(!scan&&raw)chapters(raw,Number.MAX_SAFE_INTEGER,label);
  let buf,list,parts;
  if(fast){
@@ -1354,28 +1423,48 @@ async function buildTracks(scan){
  report('Reading recording…');
  const data=await wait(f.arrayBuffer(),30000);
  report('Decoding audio… Keep this tab open.');
- buf=await wait(new OfflineAudioContext(2,1,44100).decodeAudioData(data),90000);
+ buf=await wait(new OfflineAudioContext(2,1,scan?12000:44100).decodeAudioData(data),90000);
  if(scan){
  if(raw&&!confirm('Replace your chapter list with estimated starts?')){status.textContent='Kept your original chapter list.';return}
- $('chapterList').value=gaps(buf);status.textContent='Estimated starts only. Check times and replace Track names before preparing.';return
+ field.value=gaps(buf);status.textContent='Estimated starts only. Check times and replace Track names before preparing.';return
  }
  list=chapters(raw,buf.duration,label)
  }
  const used=[...icons,...songs.map(s=>s.file)].reduce((n,x)=>n+x.size,0);
  const bytes=parts?parts.reduce((n,x)=>n+x.size,0):list.reduce((n,c)=>n+(c.end-c.start)*16000+2048,0);
- if(list.length+songs.length+icons.length>200||used+bytes>LIMIT)throw Error('Draft would be '+Math.ceil((used+bytes)/1048576)+' MB. Limit is 100 MB and 200 files. Use a smaller batch with an explicit end time on the last chapter.');
+ if(!many&&(list.length+songs.length+icons.length>200||used+bytes>LIMIT))throw Error('Draft would be '+Math.ceil((used+bytes)/1048576)+' MB. Limit is 100 MB and 200 files. Use a smaller batch with an explicit end time on the last chapter.');
  check();report('Ready to add '+list.length+' tracks.',.8);
- if(!confirm('Append '+list.length+' track(s) to this draft? The first starts at '+list[0].start+' seconds.')){status.textContent='Cancelled. No tracks added.';return}
+ if(!many&&!confirm('Append '+list.length+' track(s) to this draft? The first starts at '+list[0].start+' seconds.')){status.textContent='Cancelled. No tracks added.';return}
  const added=[];
  for(const [i,c] of list.entries()){
  check();report('Preparing '+(i+1)+' of '+list.length+' · '+c.title,.8+.2*i/list.length);
  const file=parts?new File([parts[i]],itemPath(i,c.title)+'.mp3',{type:'audio/mpeg'}):await encodeSegment(buf,c,i,check);
  added.push({file,title:c.title,icon:null,converted:true})
  }
+ check();return {title:label.slice(0,150),tracks:added}
+ }
+ try{
+ render();
+ const results=[];
+ for(const [j,job] of jobs.entries()){
+ prefix=many?(j+1)+' / '+jobs.length+' · '+job.file.name+' · ':'';
+ if(many&&scan&&job.field.value.trim())continue;
+ const result=await processOne(job);check();
+ if(result)results.push(result)
+ }
+ if(scan){if(many)status.textContent='Checked blank lists. Review suggested times and names before preparing.';return}
+ if(!many){
+ if(!results.length)return;
+ const {tracks:added,title:label}=results[0];
  check();songs.push(...added);if(!$('title').value.trim())$('title').value=label.slice(0,150);
- $('search').value='';status.textContent='Ready · Added '+list.length+' tracks. Preview the cuts below. Nothing uploaded.';
+ $('search').value='';status.textContent='Ready · Added '+added.length+' tracks. Preview the cuts below. Nothing uploaded.';
  if(!coverEnabled&&!suppressArt)showArt()
- }catch(e){status.textContent=e.name==='EncodingError'?'This browser could not decode the file. Try an MP3 or WAV.':e.message}
+
+ }else{
+ prepared=$('batchMode').value==='separate'?results:[{title:$('title').value.trim()||results[0].title,tracks:results.flatMap(g=>g.tracks)}];
+ showBatch();$('batchNote').textContent='';status.textContent='Ready · '+prepared.length+(prepared.length===1?' playlist from ':' playlists from ')+jobs.length+' recordings. Review below. Nothing uploaded.'
+ }
+ }catch(e){status.textContent=(cancelled?'':prefix)+(e.name==='EncodingError'?'This browser could not decode the file. Try an MP3 or WAV.':e.message)}
  finally{busy=false;meter.hidden=true;stop.hidden=true;stop.onclick=null;render()}
 }
 $('scan').onclick=()=>buildTracks(true);$('prepare').onclick=()=>buildTracks(false);

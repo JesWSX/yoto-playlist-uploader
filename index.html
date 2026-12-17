@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Uploader · V3.14</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Uploader · V3.15</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
 #tryOn{color:#392f46;background:#fffaf4;border:0;border-radius:20px;width:min(570px,94vw);max-width:94vw;max-height:92dvh;box-sizing:border-box;padding:0 14px;overscroll-behavior:contain}
 #tryOn::backdrop{background:#24173399}
 #tryOn header,#tryOn footer{position:sticky;background:#fffaf4;z-index:1;padding:6px 0}
@@ -13,15 +13,19 @@
 #tryTitle{overflow-wrap:anywhere}#tryCanvas{width:38%;height:auto;border-radius:8px}
 #tryOn img{width:32px;height:32px;margin:2px;background:#e8e4eb;border-radius:4px}
 #tryOn .trackTry img{width:48px;height:48px}.trackTry{border-bottom:1px solid #eadfda}
-#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.14 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
-<details open><summary>Shared with me · Find a playlist</summary>
-<p id="checkHelp">Try Load family groups with your current sign-in. Yoto may require separate family permissions. Groups can include your own cards and omit shared ones. A known card ID also works for a details check with upload sign-in. This section only reads listings and details.</p>
-<fieldset id="checkPanel"><legend>Find a playlist</legend>
-<button id="loadGroups">Load family groups</button>
+#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.15 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
+<details open id="sharedPanel"><summary>Shared with me · Find a playlist</summary>
+<p id="checkHelp">Sign in for read-only checks before scanning. Use a linked Make Your Own card and Chrome on Android. No group needed.</p>
+<fieldset id="checkPanel"><legend>Read a card</legend>
+<button type="button" id="scanNfc" style="background:#60486f;color:white">Scan Yoto Card</button>
+<button type="button" id="stopNfc" hidden>Stop scan</button>
+<p id="nfcStatus" role="status">Scanning reads one card locally. It never writes to the card. Only Check card ID sends the ID to Yoto.</p>
+<label>Card ID · scanned or typed<input type="text" autocomplete="off" spellcheck="false" id="cardInput" placeholder="Card ID only"></label>
+<button id="inspectId">Check card ID</button>
+<details><summary>Optional family group lookup</summary><button id="loadGroups">Load family groups</button>
 <input id="groupQuery" type="text" placeholder="Search by title or group"><select id="groupList" aria-label="Family group items"></select>
 <small id="groupStatus"></small><p><button id="inspectGroup">Check selected playlist</button></p>
-<label>Or use a known Yoto card ID<input type="text" id="cardInput" placeholder="Card ID only, not a share link"></label>
-<button id="inspectId">Check card ID</button></fieldset>
+</details></fieldset>
 <p id="checkReport" style="white-space:pre-wrap;max-height:300px;overflow:auto" role="status"></p></details>
 <details><summary>Browse my uploaded playlists</summary>
 <p>Sign in on the hosted uploader, then load your own Make Your Own playlists. Yoto may return converted files or restrict browser downloads.</p>
@@ -892,7 +896,7 @@ let coverBitmap=null, coverEnabled=false, coverGeneration=0;
 let token='', expires=0, busy=false, songs=[], icons=[], previews=[], controller=null;
 const say=s=>$('status').textContent=s, valid=()=>!!token&&Date.now()<expires, b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''), random=()=>b64(crypto.getRandomValues(new Uint8Array(32)));
 function clear(){resetChecks();checkOnly=false;groupsOnly=false;$('loginNote').textContent='Session cleared.';clearMine();resetCover();token='';expires=0;controller?.abort();sessionStorage.removeItem(key)}
-function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;$('inspectId').disabled=groupsOnly;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
+function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
 $('title').oninput=()=>{controls();drawCover()};
 const styleCover=$('artStyle'),sheet=new Image();
 function customMode(){return styleCover.value==='custom'}
@@ -1644,7 +1648,63 @@ $('reuseMine').onclick=()=>runLib(async()=>{
 });
 
 let groupsOnly=false,checkOnly=false,groupCards=[],checkEpoch=0;
+let scanJob=null;
+const nfcOK=()=>globalThis.isSecureContext&&typeof globalThis.NDEFReader==='function';
+function cardCandidate(message,depth=0){
+ const ids=new Set(),decoder=new TextDecoder('utf-8',{fatal:true});
+ function visit(msg,level){
+  for(const rec of msg.records){
+   if(rec.recordType==='smart-poster'&&level<2){visit(rec.toRecords?{records:rec.toRecords()||[]}: {records:[]},level+1);continue}
+   if(!['url','absolute-url','text'].includes(rec.recordType)||!rec.data||rec.data.byteLength>4096)continue;
+   const s=decoder.decode(rec.data).trim();
+   const m=/^https:\/\/(?:yoto\.io\/|share\.yoto\.co\/p\/)([a-zA-Z0-9_-]{1,128})\/?(?:[?#][^\s]*)?$/.exec(s);
+   if(m&&m[1]!=='mine')ids.add(m[1])
+  }
+ }
+ visit(message,depth);
+ return ids.size===1?[...ids][0]:''
+}
+function stopCardScan(msg){
+ const job=scanJob;if(!job)return;
+ scanJob=null;clearTimeout(job.timer);job.abort.abort();
+ job.reader.onreading=job.reader.onreadingerror=null;
+ $('stopNfc').hidden=true;$('scanNfc').disabled=false;$('cardInput').readOnly=false;
+ $('inspectId').disabled=groupsOnly;$('nfcStatus').textContent=msg
+}
+$('stopNfc').onclick=()=>stopCardScan('Scan stopped.');
+$('scanNfc').onclick=async()=>{
+ if(scanJob||busy)return;
+ const status=$('nfcStatus');
+ if(!nfcOK()){status.textContent='Web NFC unavailable. Open the hosted uploader directly in Chrome on Android with NFC enabled.';return}
+ let job;
+ try{
+ const reader=new NDEFReader(),abort=new AbortController();
+ job=scanJob={reader,abort};
+ $('cardInput').value='';$('cardInput').readOnly=true;$('checkReport').textContent='';
+ $('scanNfc').disabled=true;$('stopNfc').hidden=false;$('inspectId').disabled=true;
+ status.textContent='Allow NFC if prompted. Hold one linked Yoto card against the back of your phone. Waiting up to 30 seconds…';
+ job.timer=setTimeout(()=>stopCardScan('Timed out. Check NFC and try again.'),30000);
+ reader.onreadingerror=()=>{if(scanJob===job)stopCardScan('Cannot read this tag. Remove the card and try again.')};
+ reader.onreading=e=>{
+ if(scanJob!==job)return;
+ let id='';try{id=cardCandidate(e.message)}catch{}
+ if(!id){stopCardScan('Card read, but no single supported Yoto ID found. No data sent.');return}
+ $('cardInput').value=id;
+ stopCardScan('Candidate ID found locally. '+(!valid()||groupsOnly?'Sign in for read-only checks and scan again.':'Review it, then tap Check card ID to ask Yoto for details.'))
+ };
+ await reader.scan({signal:abort.signal})
+ }catch(e){
+ if(!job){status.textContent='NFC unavailable in this browser.';return}
+ if(scanJob===job)stopCardScan(e.name==='NotAllowedError'?'NFC permission was not granted.':'Unable to start NFC. Check that NFC is on and use Chrome on Android.')
+ }
+};
+addEventListener('pagehide',()=>stopCardScan('Scan stopped.'));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCardScan('Scan stopped when page was hidden.')});
+$('sharedPanel').addEventListener('toggle',()=>{if(!$('sharedPanel').open)stopCardScan('Scan stopped.')});
+if(!nfcOK())$('nfcStatus').textContent='Web NFC unavailable here. Use Chrome on an NFC-enabled Android phone or type a card ID below.';
+
 function resetChecks(){
+ stopCardScan('Scan stopped.');$('nfcStatus').textContent='Scan a linked card or enter a card ID.';
  checkEpoch++;groupCards=[];$('groupList').replaceChildren();$('groupQuery').value='';$('cardInput').value='';$('checkReport').textContent='';$('groupStatus').textContent='';
 }
 function groupSearch(){
@@ -1664,7 +1724,7 @@ async function readCheck(job){
  const epoch=checkEpoch;busy=true;controller=new AbortController();controls();explainCheck('Checking Yoto…');
  const active=()=>epoch===checkEpoch&&valid();
  try{await job(active)}catch(e){
- if(active())explainCheck(e.message.includes('404')?'Card unavailable or your account lacks viewing access. This does not establish why.':e.message.includes('403')?'Yoto denied access. Upload sign-in does not request family access. Try a known card ID or a permitted family session.':e.message.includes('401')?'Sign in again to check this card.':'Could not check this item. Check the connection or app permissions.')
+ if(active())explainCheck(e.message.includes('404')?'Card unavailable or your account lacks viewing access. This does not establish why.':e.message.includes('403')?'Yoto denied this request. Check that your account has permission to view the selected card or group.':e.message.includes('401')?'Sign in again to check this card.':'Could not check this item. Check the connection or app permissions.')
  }finally{busy=false;controller=null;controls()}
 }
 $('loadGroups').onclick=()=>readCheck(async active=>{
@@ -1679,7 +1739,7 @@ $('loadGroups').onclick=()=>readCheck(async active=>{
  groupCards=[...rows.values()];groupSearch()
 });
 async function inspectCard(id){
- if(!/^[a-zA-Z0-9_-]{1,128}$/.test(id)){explainCheck('Select a group item or enter a Yoto card ID. Share links and share codes are not card IDs.');return}
+ if(id==='mine'||!/^[a-zA-Z0-9_-]{1,128}$/.test(id)){explainCheck('Select a group item or enter a Yoto card ID. Share links and share codes are not card IDs.');return}
  await readCheck(async active=>{
  const data=await req('/content/'+encodeURIComponent(id));if(!active())return;
  const c=data.card;if(!c||c.cardId!==id)throw Error('Unexpected response');

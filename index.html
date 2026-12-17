@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Uploader · V3.17.1</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Uploader · V3.18</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
 #tryOn{color:#392f46;background:#fffaf4;border:0;border-radius:20px;width:min(570px,94vw);max-width:94vw;max-height:92dvh;box-sizing:border-box;padding:0 14px;overscroll-behavior:contain}
 #tryOn::backdrop{background:#24173399}
 #tryOn header,#tryOn footer{position:sticky;background:#fffaf4;z-index:1;padding:6px 0}
@@ -13,7 +13,7 @@
 #tryTitle{overflow-wrap:anywhere}#tryCanvas{width:38%;height:auto;border-radius:8px}
 #tryOn img{width:32px;height:32px;margin:2px;background:#e8e4eb;border-radius:4px}
 #tryOn .trackTry img{width:48px;height:48px}.trackTry{border-bottom:1px solid #eadfda}
-#tryOn label{display:block}#tryOn [hidden]{display:none!important}#splitter [hidden]{display:none!important}.batchCard{padding:12px;margin:12px 0;background:#fff8f2;border:1px solid #eadfd7;border-radius:14px;overflow-wrap:anywhere}.batchCard label{display:block;margin:10px 0}.batchCard input,.batchCard textarea,#batchMode{font:inherit;min-width:0;width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #cabfc5}.batchCard button{margin:4px 3px 4px 0;flex-shrink:0}.batchCard summary{margin:12px 0;cursor:pointer}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.17.1 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
+#tryOn label{display:block}#tryOn [hidden]{display:none!important}#splitter [hidden]{display:none!important}.batchCard{padding:12px;margin:12px 0;background:#fff8f2;border:1px solid #eadfd7;border-radius:14px;overflow-wrap:anywhere}.batchCard label{display:block;margin:10px 0}.batchCard input,.batchCard textarea,#batchMode{font:inherit;min-width:0;width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #cabfc5}.batchCard button{margin:4px 3px 4px 0;flex-shrink:0}.batchCard summary{margin:12px 0;cursor:pointer}#myIcons{background:#fffaf4;border:1px solid #e2d5ca;border-radius:16px;padding:12px;margin:12px 0;overflow-wrap:anywhere}#myIcons>summary{font-weight:bold;color:#654e74}#shelfControls{min-width:0;padding:0;border:none}#myIcons input,#myIcons select,#myIcons textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit}#myIcons button{font-size:14px;min-height:42px;padding:6px;margin:3px 0}#libGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr));gap:8px}#libGrid>div{background:white;padding:7px;text-align:center;border:1px solid #ebdfd5;border-radius:12px;min-width:0}#libGrid img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:6px auto;border-radius:8px}#libGrid strong{display:block;font-size:15px;min-height:42px}#libGrid button{width:100%}#libGrid summary{font-size:14px}#myIcons summary{cursor:pointer}#libMsg{color:#654e74}#myIcons pre{white-space:pre-wrap;font-size:11px}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.18 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
 <details open id="sharedPanel"><summary>Shared with me · Find a playlist</summary>
 <p id="checkHelp">Sign in for read-only checks before scanning. Use a linked Make Your Own card and Chrome on Android. No group needed.</p>
 <fieldset id="checkPanel"><legend>Read a card</legend>
@@ -576,12 +576,144 @@ necessary.  Here is a sample; alter the names:
   Moe Ghoul, President of Vice
 
 That&#x27;s all there is to it!
-</pre></details><p><strong>Import complete playlist</strong><br><small>Choose one ZIP with playlist.json, MP3s, GIFs and optional cover. Review everything, then tap Create playlist. A package replaces the current draft only after confirmation.</small></p><label>Choose MP3 and GIF files (or ZIP)<input id="files" type="file" multiple accept=".mp3,.gif,.zip"></label><hr><h2 id="studioHeading">Icon studio</h2><div id="studioSources" style="overflow-wrap:anywhere"></div><fieldset id="studio"><legend>Playlist style</legend>
-<select id="stylePick" aria-label="Playlist style"><option value="B">B · Japanese Kawaii</option><option value="H">Pixel Faces · Character heads</option><option value="S">Pixel Faces · Square faces</option><option value="M">Minimalist logos</option><option value="A">A · Kawaii Storybook</option><option value="A+D">A+D · Kawaii + Miniature</option></select>
+</pre></details><p><strong>Import complete playlist</strong><br><small>Choose one ZIP with playlist.json, MP3s, GIFs and optional cover. Review everything, then tap Create playlist. A package replaces the current draft only after confirmation.</small></p><label>Choose MP3 and GIF files (or ZIP)<input id="files" type="file" multiple accept=".mp3,.gif,.zip"></label><hr><h2 id="studioHeading">Icon studio</h2><div id="studioSources" style="overflow-wrap:anywhere"></div><details id="myIcons"><summary>My Icons · 250 built-ins</summary>
+<p>Search by subject or song keyword. Pick a draft track and tap Use icon to keep the choice when styles change.</p>
+<fieldset id="shelfControls">
+<label>Search icons<input id="libFind" type="search" placeholder="Rabbit, 小兔, dance…"></label>
+<label>Collection<select id="libScope"><option value="">All icons</option><option value="mine">Personal GIFs</option><option value="fav">★ Favourites</option></select></label>
+<label><span id="libTarget">Assign to draft track</span><select id="libTrack"></select></label>
+<details><summary>Import &amp; backup</summary><p>Stored in this browser on this device. Download a backup before clearing site data. It includes personal GIFs, favourites and keywords. Keep this ZIP private.</p>
+<label>Add 16 × 16 GIFs, an icon ZIP or a My Icons backup<input id="libFiles" type="file" multiple accept=".zip,.gif"></label>
+<button id="libBackup">Back up My Icons</button>
+<small>Up to 1,000 saved entries. Separate aliases with commas. Up to 30 per icon.</small></details>
+<p id="libMsg" role="status"></p>
+<button id="libBack">Previous</button> <small id="libCount"></small> <button id="libNext">Next</button><div id="libGrid"></div>
+</fieldset><details><summary>Illustration credits</summary>Subject sprites adapted from Google Noto Color Emoji. Original pixel scenery and animation.<pre>Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: noto-emoji
+Source: https://github.com/googlefonts/noto-emoji
+Files-Excluded: fonts/*.ttf
+
+Files:     *
+Copyright: 2013-2017 Google Inc.
+           Arjen Nienhuis &lt;a.g.nienhuis@gmail.com&gt;
+License:   Apache-2.0
+
+Files:     fonts/*
+Copyright: 2013-2017 Google Inc.
+           Arjen Nienhuis &lt;a.g.nienhuis@gmail.com&gt;
+License:   SIL-1.1
+
+License:   Apache-2.0
+ Licensed under the Apache License, Version 2.0
+ https://www.apache.org/licenses/
+ .
+ On Debian systems, the complete text of the Apache License can be found in
+ /usr/share/common-licenses/Apache-2.0&#x27;.
+
+License:   SIL-1.1
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+ .
+ This license is copied below, and is also available with a FAQ at:
+ http://scripts.sil.org/OFL
+ .
+ -----------------------------------------------------------
+ SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+ -----------------------------------------------------------
+ PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate worldwide
+ development of collaborative font projects, to support the font
+ creation efforts of academic and linguistic communities, and to provide
+ a free and open framework in which fonts may be shared and improved in
+ partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied, modified and
+ redistributed freely as long as they are not sold by themselves. The
+ fonts, including any derivative works, can be bundled, embedded,
+ redistributed and/or sold with any software provided that any reserved
+ names are not used by derivative works. The fonts and derivatives,
+ however, cannot be released under any other type of license. The
+ requirement for fonts to remain under this license does not apply to
+ any document created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ &quot;Font Software&quot; refers to the set of files released by the Copyright
+ Holder(s) under this license and clearly marked as such. This may
+ include source files, build scripts and documentation.
+ .
+ &quot;Reserved Font Name&quot; refers to any names specified as such after the
+ copyright statement(s).
+ .
+ &quot;Original Version&quot; refers to the collection of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ &quot;Modified Version&quot; refers to any derivative made by adding to,deleting,
+ or substituting -- in part or in whole -- any of the components of the
+ Original Version, by changing formats or by porting the Font Software
+ to a new environment.
+ .
+ &quot;Author&quot; refers to any designer, engineer, programmer, technical writer
+ or other person who contributed to the Font Software.
+ .
+ PERMISSION &amp; CONDITIONS
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of the Font Software, to use, study, copy, merge, embed, modify,
+ redistribute, and sell modified and unmodified copies of the Font
+ Software, subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components, in
+ Original or Modified Versions, may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software may be bundled,
+ redistributed and/or sold with any software, provided that each copy
+ contains the above copyright notice and this license. These can be
+ included either as stand-alone text files, human-readable headers or in
+ the appropriate machine-readable metadata fields within text or binary
+ files as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use the Reserved Font
+ Name(s) unless explicit written permission is granted by the
+ corresponding Copyright Holder. This restriction only applies to the
+ primary font name as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+ Software shall not be used to promote, endorse or advertise any
+ Modified Version, except to acknowledge the contribution(s) of the
+ Copyright Holder(s) and the Author(s) or with their explicit written
+ permission.
+ .
+ 5) The Font Software, modified or unmodified, in part or in whole, must
+ be distributed entirely under this license, and must not be distributed
+ under any other license. The requirement for fonts to remain under this
+ license does not apply to any document created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void if any of the above conditions are
+ not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+ OTHER DEALINGS IN THE FONT SOFTWARE.
+
+</pre></details></details>
+<fieldset id="studio"><legend>Playlist style</legend>
+<select id="stylePick" aria-label="Playlist style"><option value="T">Storybook 24 · Smart icons</option><option value="B">B · Japanese Kawaii</option><option value="H">Pixel Faces · Character heads</option><option value="S">Pixel Faces · Square faces</option><option value="M">Minimalist logos</option><option value="A">A · Kawaii Storybook</option><option value="A+D">A+D · Kawaii + Miniature</option></select>
 <p><label>Icon motion <select id="motion"><option value="auto">Original motion</option><option value="animated">Animated</option><option value="still">Non-animated</option></select></label></p><small>Original keeps minimalist logos still. Animated adds a gentle colour pulse to those logos and plays existing animations. Imported stills stay still. Non-animated uses the first frame of each GIF.</small><label id="logoBox" hidden>Symbol <select id="logoPick"><option>Note</option><option>Vinyl</option><option>Book</option><option>Moon</option><option>Wave</option><option>Mountain</option></select></label>
 <div id="swatches" style="display:flex;gap:12px;flex-wrap:wrap;margin:12px 0"></div>
 <small id="hint"></small><p><button id="remember">Save as default</button> <span id="saved" role="status"></span></p>
-<small>Changes affect automatic icons only. Choose a specific symbol or imported GIF on any track to keep it fixed.</small></fieldset><p>Automatic icons use song titles in English and Chinese across 12 themes. Rename generic titles such as Track 1 for better matches. Minimalist symbols work with every title. Import a GIF or icon ZIP above to match by title. For other songs, export the missing titles and attach the JSON in ChatGPT. Only titles and instructions are included.</p>
+<small>Changes affect automatic icons only. Choose a specific symbol or imported GIF on any track to keep it fixed.</small></fieldset><p>Storybook 24 matches English and Chinese titles to 250 subjects. Unrecognised songs get an animal suggestion. Try another scene or choose from My Icons. Older styles keep their original themes. Rename generic titles such as Track 1 for better matches. Minimalist symbols work with every title. Import a GIF or icon ZIP above to match by title. For other songs, export the missing titles and attach the JSON in ChatGPT. Only titles and instructions are included.</p>
 <input id="search" type="text" placeholder="Find a song"><p id="totals">Add MP3s to begin</p><button id="missing" disabled>Export missing icons list</button><audio id="listen" controls></audio><ol id="tracks"></ol></section><section><h2>Keep a copy</h2>
 <button id="draftZip">Download full playlist ZIP</button><button id="draftArt">Download artwork ZIP</button>
 <p>Full ZIP contains the MP3s, selected GIFs, cover if present, settings and track list. Yoto default icons have no local file.</p>
@@ -900,7 +1032,7 @@ let coverBitmap=null, coverEnabled=false, coverGeneration=0;
 let token='', expires=0, busy=false, songs=[], icons=[], previews=[], controller=null;
 const say=s=>$('status').textContent=s, valid=()=>!!token&&Date.now()<expires, b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''), random=()=>b64(crypto.getRandomValues(new Uint8Array(32)));
 function clear(){resetChecks();checkOnly=false;groupsOnly=false;$('loginNote').textContent='Session cleared.';clearMine();resetCover();token='';expires=0;controller?.abort();sessionStorage.removeItem(key)}
-function controls(){if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('batchReview').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
+function controls(){$('shelfControls').disabled=busy||libraryBusy;if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('batchReview').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
 $('title').oninput=()=>{controls();drawCover()};
 const styleCover=$('artStyle'),sheet=new Image();
 function customMode(){return styleCover.value==='custom'}
@@ -1159,8 +1291,8 @@ function asset(id){
  if(id.startsWith('M'))minimalIcons.add(cache.get(id));return cache.get(id)
 }
 const pick=$('stylePick'),symbolPick=$('logoPick');
-pick.value='B';symbolPick.value='Note';
-try{const [style,symbol,mode]=JSON.parse(localStorage.getItem('yoto.style31'));if(['auto','still','animated'].includes(mode))motion.value=mode;if(['A','B','A+D','M','H','S'].includes(style)&&logos.includes(symbol)){pick.value=style;symbolPick.value=symbol}}catch{}
+pick.value='T';symbolPick.value='Note';
+try{const [style,symbol,mode]=JSON.parse(localStorage.getItem('yoto.style31'));if(['auto','still','animated'].includes(mode))motion.value=mode;if(['T','A','B','A+D','M','H','S'].includes(style)&&logos.includes(symbol)){pick.value=style;symbolPick.value=symbol}}catch{}
 let urls=[];
 function studioTracks(){
  return songs.length?songs:prepared.flatMap(g=>g.tracks.map(t=>({...t,mode:'auto',group:g.title})))
@@ -1197,12 +1329,251 @@ function sample(tracks=[]){
 motion.onchange=pick.onchange=symbolPick.onchange=()=>{$('saved').textContent='';sample();render()};
 $('remember').onclick=()=>{try{localStorage.setItem('yoto.style31',JSON.stringify([pick.value,symbolPick.value,motion.value]));$('saved').textContent='Saved in this browser'}catch{$('saved').textContent='Storage unavailable. This session only.'}};
 
+const catalogue=[["Animals", "panda 熊猫 熊貓", "TExMMC8ucnJyoqGh2tra////wMDA+Pj4CIkKoAiAiIvN3LiIiL3d3d6IC9zv3s3gr8qe6Yzb76icyJj+zImv+5nu76rJnKr+vd+5m/3bC/3LvN3gAAvu7uAAAAAAAAAA"], ["Animals", "rabbit 兔 bunny bunnies rabbits", "tsPIrLi96cTCxrm8nKap7O/w0NTYgIWHAAiQCZAAAJqwCrAAAIqwmrAAAIqwirAAAAqwupAAAAiIiAAAAAzNnAAAAO/9z+AAAJ7b3pAAD87vvc8AAM3b3cAAAAjd2AAA"], ["Animals", "bear 熊 bears teddy", "gFhQil5Vg1lRfVVMvINZkGRUhltSUj04CJqKqImAvMmZmZzLvdju7o3bDqmaqZrgie/5n/6Yju+8y/6arq3P/NrqqYzO7MiajY3MzNjYCJnc3ZmwAAqIiOAAAAAAAAAA"], ["Animals", "koala 树袋熊 考拉", "TVJUfn5/r6+vsrOzm5SVube4qKmp0b6/AAAAAAAAAIiauYiACcmt3pzJz/u6u7/+v96q6+v9D9yYjJ3QAL7IjO3gAKu5jt0AAO3cyt4AAA6t2+AAAAAAAAAAAAAAAAAA"], ["Animals", "tiger 老虎 tigers", "/o4A5XkIWkgwpmwrels68t3E7KZK44sdCIiaoAiAiJi6q4iIiIicy4iIC7q4iauwDJuYiLvA3L6svOnOyu3ard7M3L3ard7N3ousyujtDo7rvojgAAjd3oAAAACP+AAA"], ["Animals", "lion 狮子 獅子 lions jungle 丛林", "gVlOhltRb09Qi2BPonNB8bUPyZsy9cg5AAiAiQAACom5mYoADMu4u8wAjd3e3d2AjN7t3tyAjN3f/dygi93qzduACb3678mACJv/+5kAALnP6bAAAAiLiQAAAAAIAAAA"], ["Animals", "dog 狗 puppy bingo dogs puppies", "hGBUeFBGvYBx++jGl2FV2KyU//XR8tm4AAAAAAAACJq7u6mAjI3rvvyMyI3ru7ycyM+7vdqczK2O+Z3MDP/9qq8AAL75n+sAAAu6z7AAAAANrgAAAAAAAAAAAAAAAAAA"], ["Animals", "cat 猫 貓 kitten kitty cats", "+bci+70h+8JC/9Ji/8UgV0IM0Jgk5LIxCJAAAAmACroAAIuwCruIiKuwCrmYiMuwCMzJnMyQDM3sz97AD83u796gD8mN2IzwD8zt3YzwAJzImcwAAAmZmYAAAAAAAAAA"], ["Animals", "mouse 老鼠 mice hickory", "ra+vq62tqaqq0ri3+qmosrKynZ+gamxtAAAAAAAACJgAAJiAq8ugCry6nMyIiczNq8vd3bzKCN2t2o2AAO7+7+oAAP6P+u8AAPraqJ8AAACNuAAAAAAAAAAAAAAAAAAA"], ["Animals", "hamster 仓鼠", "8aBY97+d35lc/ahr/tm5im5W7Kdr36BpCIAAAAiAiZgAAKmYiZiIiImYCIiJmIiAAIi8y4gACL3sz6uAq438ytiAi46cyeiwiLyd3Mu6iPnd3/+6CvzMzJ+gAPzAnM8A"], ["Animals", "pig 猪 豬 piggy pigs piggies", "+Mqr+NCu8r6l/+O8/tez/tKw5aKYnmJhCJCIiAmQq4jLvNi66q3d3dquDozd3cjgDdjczY3Ai+/aiv64i67v/uq4i87//6ywDM7//6vQCMu5m7wAAAmd2ZAAAAAAAAAA"], ["Animals", "cow 牛 cows moo", "1KFXvYpW3b6T9ejV+9Gt59O/8d3JeWVTAACACIAAmpiIvI29nMmZ27u9CZmZrtvgAJn57/sAAJn6vdsAAKzO6+0AAMr8z6wAAMz6r6wAAMvszrwAAAzMzMAAAAAAAAAA"], ["Animals", "monkey 猴 monkeys", "t4hasINW36Rm57h7xZxp+MeEjmtK1oxPAAAAAAAAAACImAAAAAiIiIkAAJq8i6gACc3d3dyQzIvrvrjIq5vMy9m6jM2v/9zICc2v/9yQAJy7u8kAAAmZmZAAAAAAAAAA"], ["Animals", "horse 马儿 小马 pony horses", "7aZglGRJ/bBf0pNbe1JD/7Nh+rxzAAAAAAAIAAAAAACasAAAAMzIjMAAAAm625AAAN2Y2pwADeqYrbzA7u3diqnA7u2oitkAuwAI2tvAAAANqtjAAACO3d2QAAAKqqgA"], ["Animals", "unicorn 独角兽", "xqGw29va6XGh5kmL7FeV7O/s4eLj0cvEAAAAAAAAAICQAAAAAKiYvAAADLjYy7AAAI6fzLsAANiNiswACdmZmssA/t3fmsyw7fn/6MywAAAO6aywAACd7toAAACeme8A"], ["Animals", "sheep 绵羊 小羊 lamb baa", "2dnZzs7O6Ojo////qqqq+/v7vr6+jY2NAAiAAAAACau6wAAAy7u72pwAzsqYq7vAmf78mruQiv/qu7vcyP/tu7u+y6jbu9uwCbu7u7vgAM27uokAAM6enPwAAAAMAAAA"], ["Animals", "goat 山羊 goats", "sIRXtYdZfldLo3hXj2ZQropixKeGU0VFAAiAgAAAAAmZAAAAAKu8AAAAAMzaoJgADu7cuJAADe78mZgAANqomZgAAPqZmZgAAACZmcwAAADMu/8AAAD/qgAAAAAA8AAA"], ["Animals", "fox 狐狸", "eVI834w56VsT7WsZ/WAR+1oL48Gu7O/tAIgAAAgAAImgAJkAALvN3bugAMvMzMsAAMzMzMwAAMy9yqzADdqNyK3Q7umsyp7u///s3v//AP/4j/8AAAAIjgAAAAAAAAAA"], ["Animals", "elephant 大象 elephants", "u7u7vLy8wsLAubm5zMvGs7Ozv7+/mJiYCJAKkAAAurucywAA2uyp7gAA3q/bq9AAqq/dvcsAqqzf2agACN/prqvQCA/OiM0AC9/N/+sAAA7P/5oAAA2wAAAAAAAAAAAA"], ["Animals", "giraffe 长颈鹿 長頸鹿", "wXY924s68Z4d8pcv5ZUt6I0z7oEX8acQAAgAAAAAAJqgAAAACJsAAAAAAAuQAAAAAAy5AAAAAADdnAAAAACZu5AAAAC9q6AAAADqCggAAADvD+AAAADvD+AAAADvDwAA"], ["Animals", "zebra 斑马", "PT9Bf4CAk5SVdXZ2h4iJaWtsVVZXYGJjCJmgAAAAALzAAAAADcncAAAAju+bCP+AgA7L3ZnQAAjbrL/KAACZyb+tAAD6y+6eAADqoA6dAADswLmgAAD8wA7QAACO8AAA"], ["Animals", "rhino 犀牛", "ZpunbqWxap+rbaOveK65Y5ijXY2XRHZ/AAAAAAAAAAgIgAkAAAqbm7yQgNmbubuajt3bq7uo/p7qipuK2ene3Y7ZCuD/3O/aAAD+qf/MAAAOzAAAAAAAAAAAAAAAAAAA"], ["Animals", "hippo 河马", "mnFdqIFrfVVFhl1NsYhxoXljkWpXvY56AAAAAAAAAAAAAAAAAAgJq6sAAIjNu7ugC97N7u6OCNjMmZnAqqj///yQ6L7/z/zAAADN0ACQAADdkAAAAAAAAAAAAAAAAAAA"], ["Animals", "kangaroo 袋鼠", "wHBTx3RX1npY3oRhumtNjFxN0HZVqGZRAAAAAAAAAIkAAAAAAKsAAAAADLAKqgAA2O7ri+AAAAupnrAAAACP+vkAAADw2Y+AAAAAD+AAAAAA2AAAAAAA8AAAAAAAAAAA"], ["Animals", "squirrel 松鼠", "gVhPsoJivo9qn21WyaKC6reOjV1SyJVqAAAAAAAAAImgAAAAC7zQAAAA6cyQAAjovMyboA7gnd36zAjgCt2vnMC4CZ+s/6DoCw/cr7i4AA/d/+6AAJmv+QAAAAAAAAAA"], ["Animals", "hedgehog 刺猬", "glhNiV1Sd1BEkWRXm2tctYt4+tOz6rWdAAAAAAAAAAAAiaAAAKmYmYgACom7uZmADNvdy8mKzv38zMuavv7aicy6D+7/24yQAP/u7tugAP/wD+AAAAAAAAAAAAAAAAAA"], ["Animals", "raccoon 浣熊", "nJycoKChl5iZkJKUp6enXmJneXt+RUpQAAAAAAAAAAAAAAAAAAAImYAACruMmcgAC8nJm5jQu4qZvsrrAIy+7ardAKz9D97/DQDwDw8AAAAAAAAAAAAAAAAAAAAAAAAA"], ["Animals", "wolf 狼", "srKyr6+vqamptbW1vb2919fXnp6eZmZmCJAAAAqwDNypms3QCNy7u82wCsiJmJygAIroiqgACs/7v/ygq47ojujKqLzIjMuKCc3e7dugAArf/ZAAAADO6wAAAAAMwAAA"], ["Animals", "deer 小鹿 reindeer", "wYZp3KSBoWRP235axnFQy3VTynpZyXNSAIAAAAAAAIgIgAAAAJkJkAAAAAmpkAAAAKm8AAAAAAC93dgAAA27u7gAAADev+AAAADNqt0AAADMCg0AAADMCg8AAADPAA8A"], ["Animals", "dinosaur 恐龙 恐龍 dinosaurs t-rex", "kZMkkKMffI4bqagtlKYfbnwajZ0iVWITAAAAAAAAiaoAAAAAu4yQAAqgC7mt3QDejKqeqqq5AA3OycnAAP/snMAAAADYyQAAAAAPCQAAAAAP3AAAAAD/7OAAAAAAAAAA"], ["Animals", "sauropod 长颈龙", "BKpIDLFKV7ZEIrBIp8dEJr5RA508ArFKAIAAAAAACaoAAAAAvMAAAAAArAAAAAAAygAAAAAADIAAAAAADNiZgACAAMnd2QCIAM2IiYCJAOm62L3QAO/cr7AAAO8AD4AA"], ["Animals", "crocodile 鳄鱼 alligator", "eIw6dIo6ZHUucoI2cYY5a30yW2YdjpFFAACIiQAAAAiKuMAAAA0AqIsAAKAAmYsAAAAJjIwAAAAKjJnAAAANiZ3gAA7riM7gAO3KycsAAKyKna0ADf//sA4AAP+gAAAA"], ["Animals", "snake 蛇", "p5E2tcZJv9NM0OBboLE3y9hgxsxiz9N3AAiaAAAAAKmJoAAAAKvJoAAACIqqoAAAAADb4AAAAA+/AAAAAPvZAAAAAPrsyfAAAN38z74AAOrvn6zMAA2/q77wAACpmZAA"], ["Animals", "turtle 乌龟 海龟", "aHg2dok7VWEsYnAzvc9GssNEnq5BxthKAAAAAAAAAACJmaAAAAq7u7sAAMmLqJuw3c3puJiu2OjJuJuNzp35qqrg3NzNmZ3wDPz//MzADP0N/AAAAPAAzQAAAAAAAAAA"], ["Animals", "frog 青蛙 frogs", "scYZv9wZt9EYoZslslkcu9gZtMwZuLcZAAAAAAAACJkAAJmACruoirugCsyZmcygDbuO6PvQ7dm+653e7r///7uO7fzMzM/eCdr//63QCNmd2ZqAAA7u7uAAAAAAAAAA"], ["Animals", "chick 小鸡 chicks", "9bQE+7gD/7gD/8YC/7wD9qoE0YwK+p0BAACJmAAAAAq6y6AAAA3sztAAAKjv/owAAIu927gACMqcyayA29rKqq24/9uqqr3/AAnLvJAAAADZnwAAAADwDwAAAAAAAAAA"], ["Animals", "chicken 母鸡", "/WNc9JRY1byu3NbV5OTk6u3t4d/f3VdWAACIiIAAAACIiIAAAImrqQAAAIqKzeAAAJj/vNsAmZn4ze4AAIis7s2wAIjt7c3gAIru7O7QAA3szszbAAqsrbugAAAKCgAA"], ["Animals", "rooster 公鸡", "sTUi2Yo02ndN/LcJKFUnOV0rpXNGpF1QAIiAAAAACIiAAAAACauQAMwAmquwDd3AqruwzczArpmq7d0AD/qqrc0AD/qqrQAAAP/u4AAAAJ7+AAAAC7ALAAAAAAC7AAAA"], ["Animals", "duck 鸭 鴨 ducks duckling ducklings", "JKJLz6JcqZRwWVZDiFtRT3ddnHBj2GMqAAiIAAAACYiIAAAAmaiIAAAAAAuLAAAAAAqqqgzQAM6qqqrgAMzqqq7gAMzKqs7QAAzMzM0AAAD88AAAAA/w8AAAAAAP8AAA"], ["Animals", "penguin 企鹅", "UFBRhnxuuKB7Oz1ASUpMeWhM7Nel/PnwAACIgAAAAJqLzAAAAAyL3QAAAA3dqgAAAN7q2MAAAJ7ujIAAAJ//3IwAAI//nIwAAL7/q4wAAAn/+owAAACu/5sAAACpmQAA"], ["Animals", "owl 猫头鹰", "Z0hAclFDimpXvYpv7at335tsln507L6YCIAAAAAACJqJiZgAALy4vNAACs6t7sAAANu5u8AAALzZ3LAACL/8/+gACb///7gAAL/8/7AAAKzMzaAAAAq7uoAAAJ7q7pAA"], ["Animals", "bird 鸟 鳥 birds", "MqjUOLnnMbfoNLHerJFsOrXiG4O2N7ThAAAAAAAACJmAAAAACouQAAAAzeibAJmYzK+5u5mYCp/bn58AC5uN+bAAAJnoq+AAAAre7gAAAADMAAAAAAAMAAAAAAAAAAAA"], ["Animals", "parrot 鹦鹉", "yk45C7JM1bMVbKZCP8hiq88nw9QYedVwCIiQAAAAqIiQAAAAqryZAAAArZmZAAAACZm+AAAADMvu0AAADMvu4AAAD//u7QAAAP/+7ZAAAA//3skAAKoKAJkAAKqqoAAA"], ["Animals", "swan 天鹅", "3vH41OXtsbe92uvz6vv/wdzly+Lr2OnxCIkAAAAACrwAAAAAqtwAAAAAAIsAAAAADsAAAAAADOD7v9uQmPvMje/v+I7v3b27+O3d3tnOnMvt3YyQAL+7m/kAAAAAAAAA"], ["Animals", "flamingo 火烈鸟", "smOD6Xei8Xup+IG0/Ieo+X6k5kiJ9WafAIiZAAAAAICqAAAAAACgAAAAAAqgsAAAAAoKvNAAAAq83d4AAAC6//4AAAAAngAAAAAA4AAAAAAO8AAAAAAAkAAAAAAJkAAA"], ["Animals", "butterfly 蝴蝶 butterflies", "Z19TeXx5l3tXeWZMxX4nm201R0hIvHEXAAAAAAAAAAAACAAJAAAAAAmqmwAAAKrJmp2O68/ZCv/L6P+wCc/77dvgAI28zcygAAjf2/+QAAmv+NiAAACIgAAAAAAAAAAA"], ["Animals", "bee 蜜蜂 bees", "hIx3YHyFxK48+78CYG9lUUMe+KAEjXxTAAgAmQAACAAJmQAAAKqZmQmQC7uokMmQ2926nJnA692+qIyvC7u+77/6C77u7arQAM+q7/vQAIiZgPAAAACAkAAAAAAAAAAA"], ["Animals", "ladybug 瓢虫", "cXRwcFVYRzEwkjk78B8hdyYn/h0evSMlAAAAgAAAAAAACAAAAAmYgAAAgIqqvAAACYqt77kAC/7M+vuACauv2u8ACc+vzf8Aie7fyvsAAL6t7uAAAIzO7AAAAAAAAAAA"], ["Animals", "caterpillar 毛毛虫 bug", "XmknusUanrYju9YZsbMeoqYgd4Ijg5oqAAgAAAAACZoAAAAAvNsAAAAAm7uQAAAADM7gAAAADN7gAAAACtjgAAAADM/gAAAAD7yPj+AAAKnN74+AAAqpnM/QAAAAAKmQ"], ["Animals", "snail 蜗牛", "e1RDrXtepWRJ78CV5LWM1596k1Q9dEg4CIiAAAAACZmQoAAAC7zZmqAAAN2a744AALye//6gDNzK+IjgDMzZ//6QDLue/+jQDLva7+oAALu83cAAAMvLAAAAAAAAAAAA"], ["Animals", "ant 蚂蚁 ants", "ZWlsUVNVSEhIQEFCXmJmdnl7WFxfaG1vAAAAAAAAAAAAAAAAAIAAAAAAmrwAAAAAy7zQDdgA747d7Y+ADv6Zns+PAAqqqf+IDQsACu7+AAoACgAAAKAKAAAAAAAAAAAA"], ["Animals", "spider 蜘蛛 itsy", "XWFlcXR2Y2draWxwfn5+gICAhIODSUtNAAAIiAAAAACJq4AAAACLq4AAAM2ru74ADN6Yit3AwN74+ezAANz/++DQDA2quQ0AAAAADg0AAMAADQAAAAAAAAAAAAAAAAAA"], ["Ocean", "whale 鲸鱼 鲸", "U7DLY5mibJ+obaewW6Gyu9fYpcbGgra/AACAgAAAAACIgAAJAAAIAAq6AAAAAACwnKqruwCa3vu6q7q67d7pm6u6D+7vu7vwAA3d2/3gAADu37AAAAALAPAAAAAAAAAA"], ["Ocean", "dolphin 海豚", "NbLfNK7aNbXjOb7tLKjYKJ/OL4i0lNnzAAiYoAAACbuozNuQC+6t3NwAm+2qzYgACMv/+6oA3NDu/6gAAAAOD7kAAAAAD7kAAACYC5AAAAALqAAAAAAJAAAAAADJAAAA"], ["Ocean", "fish 鱼儿 小鱼 魚", "g9W0R8vQFaOw0uKLcZ1LubAf1cgk/NseAAAAAAAAAACJqaAAAAqJiaAAAKiZiZAKCYiIiYqqC83ru4iM3t7rvu69D/7rv/7dAP///+ANAA7u7dAAAAAN0AAAAAAAAAAA"], ["Ocean", "shark 鲨鱼 鯊魚 sharks", "p5ualJSUjo6PmJiYp6mpx7m55eXl2tbVAAAAAIkAAAiqm8AAC6rbqbugnMjt3J3avf3+7s3rAI7u7u/sAAAAgN7sAAAAAM7QAJuMucwAAAALsAAAAAAJAAAAAAAKAAAA"], ["Ocean", "octopus 章鱼", "+3t39qCa/mJg/V5ayktD8ldR/YmD/WpmCAAAAAAACYAACruAAIDK26rqAODbzK/s8JqtzN3gjYi6q82QDoqqrd6QAAvv/4kACv6f3o+AAJAI0JkAAAAOgAAAAAAAAAAA"], ["Ocean", "crab 螃蟹", "9l4B8lQD/mkA/mAB2V8I6DMR7EwH5UIKAAAAAAAAAAiQCYAAAAqQC6AAAJrADKkAAN0MwO0ACe+qqP+Qmfirup3oCPmru++ACO+ruv6AAAD4iAAAAAAAAAAAAAAAAAAA"], ["Ocean", "lobster 龙虾", "8hkc5hgb7B0d+C8g+h4b9jsh9Ewl718xAAAAAIAACIAAAIgACJAJAJgACKAJALgACMAJALgAALvbneAAAA/czwAAAA/s3wAAAA///wAAAAAO0AAAAAC+0AAAAAC+2AAA"], ["Ocean", "shell 贝壳", "8PHxzc3N5OPj29zdubm45tPF47mX4t/ciasAAAAAmYmIAAAAypmKyIoAmsupzdiAq8qp7u6LuZqpze7bDLqrzt7rDKr6nO7rALr/q87bALj/+qmQAAuIi7iJAAALAAug"], ["Ocean", "ocean 海洋 大海 波浪 sea waves", "rMvfcLnX1OTu////IHyxWqTIJ5bDHGyiAACIiIAAAJq7u4wACbupi4AACrqN6bgAm6ndAN0Ai7u5AAAAi4md4AAAiM7u7gAAnc7u7sAA/PzMzMzwAAAA///wAAAAAAAA"], ["Ocean", "island 海岛", "bHs0b30126xUsXwtOZi9vsqiI6jvRs35AAAAgAAAAAAJiIAAAAiZmQAAAACJqZgAAAiZuwAAAAiICwAAAAAACwAAAAALuwAAAM2qqqwADvqqqt/gDv/9///gAA7u7uAA"], ["Ocean", "beach 沙滩 夏天 夏日 summer seaside", "qaeS9qB00cum7G9g7FA+/+vQ9sSHHcrvAAAIAAAAAAmqq8AADL2c3bwADN287dvAy928ndsAC6q7sAAAAAAPAAAAAA//igAAD//6rpkA/6iqnpmQ/eme7umQAO7u7uAA"], ["Sky & garden", "sun 太阳 太陽 阳光 sunny sunshine", "88Ug+74S+8ET/dIiyIkY/LQG86gI+boOAACACAAAAACZmgAAAKq7u6oAAKu7i7kAirjN7IqoCb7N7OrwD57e7e3wit3szt2oANre7f0AAK3d3doAAACv+gAAAACACAAA"], ["Sky & garden", "moon 月亮 月儿 月光", "+up4//eP/upZ+uFYup5O+ddJ//Jc9Mk+AAAAiQAAAAAAqZAAAAAACZkAAAAACJmAAAAACJmwAAAAvMjQAAAN7PrQAAANq97wAAD8y74A2rvruu8ADe6u6vAAAA//8AAA"], ["Sky & garden", "star 星星 小星 星光 twinkle stars", "884y9dM0/do3/uxG/d86/Nc1/dg19sYbAAAIkAAAAAAKsAAAAACMuwAAAADeuwAAi8ytrMrICc7e7v/wAIru3v8AAA3u3qAAAIysysAAAJvQDbkAAIkAAJgAAAAAAAAA"], ["Sky & garden", "rainbow 彩虹", "/VYW/38G+bQO59cjicdRHLzUnX+uAAAAAAAACIiAAAAIiJmQAACImaqgAAiZqruwAImau8zACImrvN3QCJq7zd7giJq83e4AiZu83gAAiavN3gAAiavN0AAAiavN0AAA"], ["Sky & garden", "cloud 云朵 白云 clouds cloudy", "5+zw4unt5Oru8Pb64ebq2OTp4+ruu83TAAAAAAAAAAAAiaAAAAAIirwAAAzLmpsAAMuJqqsADe6aqpiQ24qqqqq8/d2oya2fD//d3d/wAADw//8AAAAAAAAAAAAAAAAA"], ["Sky & garden", "rain 下雨 雨滴 雨天 rainy raining", "2ePn5Ozv4Ons6/T2zNzft8zPV8Lyg8nmAAAImqAAAAALmbgAAAqrqpoAAIuamqkACZmZmZiQy4qMjMy83d3d3d3dAAAAAAAAAO4O4A4AAOAP4A4AAADgDgAAAA/gDgAA"], ["Sky & garden", "storm 雷雨 thunder", "2uPm5Oru4+jt6/H0vtDO0da3+9AqecPhAAAImqAAAAALubgAAAmrqpoAAIuamqsACZmpmaiQi4jMyMyczMzd3dzMAAAO4A8AD/Du7g8AAAAA4AAAAA8A4AAAAA8AAAAA"], ["Sky & garden", "snowflake 雪花 snow winter 冬天", "xuX2ps/slsjpns7vkMHjr+D8oNT1qtbzAAAIkAAAAACrrAAAAAsNsAsACOsIkI2gDevpnu7AAMCtiQAAAAD9iwAACNmfnu3ACPoI8N2gAAru4PsAAACrqgAAAAAPoAAA"], ["Sky & garden", "snowman 雪人", "S0FDZGBh0NDQ7u/v6ejlrKqm39/f2traAACIgAAAAACIgAAAAAiZmAAAAAq8ugAAAArc2gAAAA6trgAACIzKvAgAANv965AAAMv96+AAAPz96/AAAPvMu/AAAAr/4AAA"], ["Sky & garden", "umbrella 雨伞", "l4H4dnTmbmTxVkf1aFryQVnXJUnHQG+AAAAAAAAAAACJqwAAAIiKrLsACIiqrLuwiIiqqru7nZre7b7uAA4AAOAAAAAAAAAAAAAAAAAAAAAP8AAAAAD/8AAAAAD/AAAA"], ["Sky & garden", "wind 大风 刮风 windy", "p9z2rOL9u+r90PH+yOr7b8j1kNn6rOn+iYqgAAAAmru7AAAAmbvAAAAAmsqgAAigm63ZAO76m67fAN7sm5mu3d7Au5meAO6wyqqoAOuwmAAAAAAAgAAAAAAAAAAAAAAA"], ["Sky & garden", "sunrise 日出 早安 morning", "7oxl/Z5X/75V/9R1+vG/0+PFgtPMN77WiIiZmZiIiJmqqpmIiaqqqqmYmau7u7qomrvMzLqpmrzMzMupmrzMzMuqu7zMzMu97d3N3N3e7u7cze7u/+7u3u7v////////"], ["Sky & garden", "sunset 日落 晚霞 evening", "sVtjx2dV235MrU1T7rNvmzdIiSA+bw42iIiIiZmIiJmamamYuJyqqqqpuay7rMyquaq4rMzK2srdqszN27u7qZrN27u7nevN7dvdjuvO7e3dvu//7d7//u//7u//////"], ["Sky & garden", "night 夜晚 星空", "SmyCU4GMLGKPJ1CBeKCUJj1sHDNnGStbiaqqqqqqqamZmamquMyYyaya25ytjMzJ2Jm9icmb2My+mLme2ImNiInN2NiojdnO7eiNjdie3ei9vt7/3d7+/d/v7u//////"], ["Sky & garden", "earth 地球 world", "ptqmZ8qzQa/Te96LJoXm1NynFm/5D17tAAiam7AAAMqbu7gADKm7md2AzJiqnd2Ayt3djdma6Y3d2NzM6buN3Z7v7Km7uK7v/uy7ue7gD+6buc7wAP7IvO8AAA/8z/AA"], ["Sky & garden", "planet 行星 太空 space planets", "wtXP19S27M+VjbvQp8rR9N6q8tOZ+bmEAAAAAAAAAAAAAAAAAACJqgvLAAne7ZjAAAqq7dwAAA3u2YAAAM3ZifAADIiJ7wAAu7AP8AAAAAAAAAAAAAAAAAAAAAAAAAAA"], ["Sky & garden", "comet 彗星 流星", "VmVuWHGAYYOabJW0kq/MsdDrXqrd0er7AAAAAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAJmYAAAACruYAAAAvMuQAAALzcqQAADt/LAAAA7/2wAAAA/94AAAAA3eAAAAAA"], ["Sky & garden", "volcano 火山", "zXBW5MK64ZB/1EIykltMeG5pTFBSQ0dLAACJmpAAAJmpmpkAAJmpqqAACwioqrsAALCIgAAAAAC4uwAAAAu7uwAAAMiLzMAAANjN7M8ADd3d/s8A7u3v7u7wAP////AA"], ["Sky & garden", "mountain 高山 大山 mountains", "q66uiI6QwMDBmKOWubm6ZH9ltLyTnK1kAAAAAAAAAAAIkAAAAAAKsAAAAAC8rQAAAADIyQAAAAzMi4AAAAqIjKkAAIi4zLnQCp2ay93d7vvMvZ3dAP///f/wAAAAAAAA"], ["Sky & garden", "forest 森林 woods", "AqpDAqI+Ap05Apk2Ao8sAYkpAoglQ3A6AAAIAAAAAACIkAAAAAqZiwAAAAzJzQAAAKmZmKAAAO7tzMAACpq6iYsADrnJusAAubrNq7jA7Li5qM3gAA7/7QAAAAD/AAAA"], ["Sky & garden", "tree 大树 树木 trees", "i8ArhroqkMcsZKEiW5chca4mbXk2d1lFAACIiQAAAAqoipAAC82IiIkAup2IiLqQupmIm9qwyY27y53AC97O68vADL7v7MwAAMz//wAAAAAP8AAAAAAP8AAAAAAP8AAA"], ["Sky & garden", "palm 椰子树", "bn01ank0kqA9dYQ4f485c301xnUiAAAAAAAIkAAAAAAKALgAAAzMm4kACquNuwAADAiKq4uAAKyKrYiAAMm57gAADMCgDgAAAADADuAAAAAADuAAAAAADuAAAAAADuAA"], ["Sky & garden", "seedling 发芽 种子 grow seed", "lsE4scxZk7o4nsRBwtdqjLgulr45oc09AAAAAAiaAAAAALyaC7jQDsn+6czO3JjwCPucnP+gAL//m4AAAACtigAAAAAArgAAAAAADgAAAAAAqAAAAAAA6AAAAAAA6gAA"], ["Sky & garden", "grass 绿草 小草", "WpYgXJkhV5EfdbAnYp8jWJMgaqclU40eAAAAAAiaAACIALzNqADpC+mAztC4DpkA683I/9AAy5gK/r7KC70NqZnQAL2gAAAAAAqA6+mAAA3a7M7qANoAqIgACgAAAAAA"], ["Sky & garden", "autumn 秋天 枫叶 fall", "4h8f1hEi+T8b90wX6Swd/mQS+1QW/m8NAAAIAAAAAACakAAAAACLwAAAAAy9vAAAiJDv4MyAmrvv6+qQCO3v79gACa3//agADL3//ewAAAuwuwAAAAAJAAAAAAAJAAAA"], ["Sky & garden", "clover 幸运", "dKohi78rjscrYZwancY0hropgLQnrdQ7AAiQCoAAALnN3OsACKn8z6qADaz93/rQAO3Znt4ADZzN3PoADqz4j8/gAInIjK4AALybCasAAAAAsAAAAAAAuwAAAAAACwAA"], ["Sky & garden", "sunflower 向日葵", "9rcA/bMC/r0A5YEOkEszaUxEloofsKUTAACAgAAAAAiJqAAAAIq7uaAACKvN26gAAJzd3JAACJzd3JgAAKvNy6AAAIibuYAAAAmqqAAAAA7v7gAAAA7u7gAAAAAOAAAA"], ["Sky & garden", "tulip 郁金香", "61me8Xan9Ias74Sp84qp2qOJerE/lcNDAACIiQAAAAmZmrAAAAzJvLAAAAqrmqAAAAuqqqAAAAuquqAAAA2qqrAAAO/b0A8AAA7/4P4AAAD//+AAAADv/wAAAAAP4AAA"], ["Sky & garden", "blossom 樱花 春天 spring", "97bS/LbU/8nl/bzY/sLe/LnW8Zu55nugAACImAAAAAirupAAAAjN2pAAC6mcyZywjLzu7svIm9zv/svZirj//4upCN7v/+2AAMuu6ryACavd3drQAL2tmqgAAAjADbAA"], ["Sky & garden", "rose 玫瑰", "ngQQrwgY4Rsw4hItzhAk2A0mxwseTIAoAAiavMAAAIi967AAAMiZ7MkAAL2Zmc4AAAu+ncAAAAu77sAAAAu73sAAAA27vuAAAAD5/wAAAAD//wAAAAAP8AAAAAAP8AAA"], ["Sky & garden", "flower 花朵 小花 flowers garden 花园", "+70C9rYA/8YC/cAk+79L9Kgy8pFMAAAAAACAmZAAAJqpmqAAAJq7u4mQmpvM3LqAmrzu7supmLzszuuQCb3s7uuJmrzu7supCqvO7LmpCJi7u6kAAAqpmokAAAmZCAAA"], ["Sky & garden", "bouquet 谢谢 謝謝 thank thanks 感谢", "1TxwzoiD0Ls2xJ803Wp1jZ0el6sdipAmAIkACAAAAJmauM0ADMmqrM4ADJmarM7QALu/+74AAL7u/+4ACIi+7/4AAMjN7t0AAPv97qkAAAAA0JoAAAAAAA7wAAAAAA8A"], ["Sky & garden", "cactus 仙人掌", "k7MnhbMof7cmfbIllLgsiMUpkLwtdq4jAAAIAAAAAACakAAAAACrkAAACMi6uNgADtyayd4ADKue+dwADKzry9AACKmfurAAAP3vkAAAAAr+wAAAAADNgAAAAAAK8AAA"], ["Sky & garden", "mushroom 蘑菇", "+UUK/F8s4qF6/nNE+1Mb6r6c8ta6//r2AAiavIAAANvv+7sADNmuq/+wi9mMme+on/2O/pucn/uf/7nsibzN/pycAIzMmcwAAAqqqgAAAA7t2gAAAA7u7aAAAA3d2gAA"], ["Travel", "car 小汽车 汽车 cars", "6h4WyT87fk9OtY6Pmcvc0QMS4AIRsCAiAAAAAAAAAAAAAAAAAACJqpgAAAm8zMuAAIm8zMyYuYjZmZmLuN3u7u7p7are7vqtD8v+3qy/AKoAAAqgAAAAAAAAAAAAAAAA"], ["Travel", "taxi 出租车", "maSYvaM7qrmWwdm94Lwj/t8erIc2c2hYAAAAAAAAAAAAiAAAAAAJiJAAAACruLrAAAm7uLuQ3dzJmZnMvd2e7s3c3P+czO/t3oid3euJAP8AAA/wAAAAAAAAAAAAAAAA"], ["Travel", "bus 巴士 公交 公車 公共汽车 wheels", "y9GvyqpuiY6Hiqq7cGtlppRrmMbfjmdPAAAAAAAAAAAAAAAAAIiZmQAACrrKqqqg3uvu7u7tru7r6769mqvqqqqpnZnpmZmZ+szP/8r/DMAAAMwAAAAAAAAAAAAAAAAA"], ["Travel", "trolley 无轨电车", "f4uGeJyBxNfatMauj5uMdnJdobWQhK9kAAAAAAiAAAAAAAAAAAAAmQAACqqrqqqgCMjIiMzL3Kyrq6uuiqurq6uuvMiIiMjLu+////////////3/2N///9jfDdAAAA3Q"], ["Travel", "police 警车 警察", "Ymx0rZ+XbFZWfn17TE1N1dLMNTY3QEJEAAAAAAAAAAAAAAAAAAAImgAAAAC6zLkAANzs7+jQ3du5mZnZmKiLm4rKz//r2O///9vsz82+AKoAAAigAAAAAAAAAAAAAAAA"], ["Travel", "ambulance 救护车", "4UBL2MTB2tze6efdtqano8XWW4KsclldAAAAAAAAAACIgAAAAAiaqqq6AAzJqt26AM3dve6rAN3duu6rm5zJmcyZyIiIiIiI/vy7u5/+/8/Lq//PAPAAAA/wAAAAAAAA"], ["Travel", "firetruck 消防车 消防员 fire_engine", "na2w/yUd/DMu2HJx1qupxkVGinh3ziEkAAAAAAAAAACIiIiAAJq4zIiADd2qqquwDoiZmZmQDd2pmaqgypmZrMzAy//by/+pjujsz47bAO4AAO4AAAAAAAAAAAAAAAAA"], ["Travel", "truck 卡车 货车 trucks", "4ZM17qExzdPW3qxevaGKuBosu5Blk2pTAAAAAAAAAAAIiIiIAAAImZmYAKqomZmYAKqrmZmYDKqrmZmYqqqrmZmYqt3eiIu43d3czM/M3czcwPzwAP8AAP/wAAAAAAAA"], ["Travel", "tractor 拖拉机 farm 农场", "GqZVS0RGqMvMWJ+AV05QPWJIjV0yvJZUAAAAAAAAAAAAiIiAAACQqqqwAADKuqqwAAu7qqqwDbiIqr2ADduNq5nNyezJ3e/pzv7Lyf/5DP6QCe/pAJkAAJyQAAAAAAAA"], ["Travel", "construction 工地 挖掘机 excavator", "+aY/yLt24b0HSkUqs44gNTIkcmk7wqg7CIAAAAiAiYAAAAiQCqAAAAqgurzNq+q6rLrcza3Krv663M772rzNq++6rrrcy63KDvAAAA6QCZAAAAmQCZAAAAmQAAAAAAAA"], ["Travel", "bicycle 自行车 bike", "jpOVamtwi6SnZpyifoCCbJGWd3l6cYGEAAAAAAAAAAiQAAAAAACgCZAAAACwCgAAAAuwCwAADI3QDdjAwNrrv60MwIDAraoM6ADoDgAODs4AAOzgAAAAAAAAAAAAAAAA"], ["Travel", "scooter 滑板车", "doqSaXJ3oKarGXPNX4ioMHKzGmK7KojdAAiZAAAACaoAAAAAAKAAAAAAAKAAAAAAALAAAAAAALAAAAAAAAAAAAAAC7AAAAAAC7AAAAAAjN4AAKqAjY6///2AiIAAAAiA"], ["Travel", "motorcycle 摩托车", "sK6wkFheREpGeDM5lXt68B4mtCY3Qjs1AAAAAAAAAAAAAAAAAAgAAAAAAJqwAAAADLvd4KuwDd3b+s4ADt3bqpqc/MvfqciMqM/d6YjPD/AAAA/wAAAAAAAAAAAAAAAA"], ["Travel", "train 火车 火車 railway trains", "rJp3N0dJWFtRXE9OSoBg5zoxsEZFxmU6AAiIgAAAAIiIgAAACZkAAAAAAJkACruqAMAADd3dAJkADdDdAMzMzt3dCpnMz93/AJnJmv//ALyru5u5Dru7/+/+3uvg7g7g"], ["Travel", "subway 地铁 metro", "FBodBQYHLj1ES2Jstb3Gb2lqin+BpT85AAiIiYAAAIq7u6gACKzN3MqAqbzO3MqQidzMzMqYifzu7s+Yif///++Yqv////+qu77rvuuwC7iIiYuwALu7u7sAAAvbvrAA"], ["Travel", "rocket 火箭", "0Us+wywopbKvpiIg0NmpoJSMc5alXmVwAAAAAAiJAAAACoiLAAAArNmbAAAKzq2wAADqr+7wCbiuqu8Aub2urvAAC92e7wAADMvf8AAADIzbkAAADMyYkAAAAAAJAAAA"], ["Travel", "airplane 飞机 飛機 aeroplane plane", "YpCqq6+xAGCmAGmtA2qq1dTTw8TEJnWkAAAAAACJq6wIkA3oAMu8+d3QAA/Kje4AAAAI3egAAAAN3vyQAADt6KyAzMmeAMsACo6QAAugAJjAAAywAArAAACwAACgAACg"], ["Travel", "helicopter 直升机", "VVxik4pc9MQguqVX/9Qe7bUpz7ZQ6KkRAAAAAAAAAAAAAAAAAACIAAAAAACJmAAKAAC8zQDqAJvr2qqwC7u5rADuDezMzQAAAA8NAAAAAP8P8AAAAAAAAAAAAAAAAAAA"], ["Travel", "boat 小船 划船 sailboat row", "xHVd+nlO/pd0r1lA60waxJyPwdrcqqqoAAAAgAAAAAAJgAAAAACqvAAAAAmZvAAAAKqqvMAAAKmqvMAACamYjMAACqqtvMwAmZmYiYgAmQ7//wAA/////90ADu7u7u7g"], ["Travel", "ship 轮船", "kFZZM2V5MWBypL3Hbn+MwtXcmrK9S15tAAAIgAAAAAAJoIgAAAC8wJkAAN3b6+6wAN3b7uvgAN3e7r6wDLu7u7veiIiIiMzs////////qZmZmZmZCpmZmZmaAAAAAAAA"], ["Travel", "canoe 独木舟", "5qdUv3dCzohCwnxBpFw9qWBAt2xDoFw8AAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAmpqZuqm8ud7u2o3fDczNz4rAAAAAAIgAAAAAAAgAAAAAAAAAAAAAAAAA"], ["Travel", "traffic 红绿灯 交通", "QD8/Q0JDQ1JHkkI8OTxAaG1NnLNIAAAAAAiaqYAAAAiruoAAAAy7u8AAAAibuYAAAAid2oAAAAze7cAAAAze7cAAAAie6YAAAAit2oAAAAje7YAAAAit2oAAAAiaqYAA"], ["Travel", "home 房子 回家 house", "42Qru2U/xH9azMKo9PPnt62h1+DYf4dVAAAIgAAACZCKqAAACZiruoAAAIm8y6gACKvMzLmAirzMzMuYDe66ru7QDe65m+7QDe65m+7QD925q93wD//d3//wAADd3QAA"], ["Travel", "castle 城堡", "uCsch01CiWphr6adkIuExLqwpp2VmpWOAAAIgAAAAAAIgAAACICZqgCACAC5ywCACAC6zQiAmZDrvgmZzMDruwz8zP3d3dzADuu8++/gC+v6r76wC+vJrLuwDv7JrO6w"], ["Travel", "city 城市 小城", "cc33ecLbi9PwbJ6ldKy5WoySS3yDP2NtiIiIiIiIiImaiIiIuZnMqoiI2am9qqqo3Km7mqqs3Kzemcqu27u7zMmevLu7zdye27u9vdvO3dvd3u7v7d7u7u//////////"], ["Feelings & people", "smile 微笑 笑起来 笑起來 smiling", "8bEm88Qt+88u+9Yw8Kgt/eExh2gd2J0pAAiJmIAAAIqqqqgACKq7u6qAyrq926usip7pvujYis/5v/+4jMvd3dzMjM+92/zMyq/u7uqvCLuf+NuAAIq926gAAAiIiPAA"], ["Feelings & people", "laugh 大笑 哈哈 laughing", "7qsd9cox/sk0/uI8pIInq6lbck4tfsW3AAiZmYAAAKqpmqgACIi7u4yACMyLuMyAid7JnO2w39u5m739/9u7u73//87t3uz/CK7u7sqAAIuqqqgAAAiIiIAAAAAAAAAA"], ["Feelings & people", "happy 快乐 开心 開心", "8rIl8scp+s07/t4vaEMn36wvwJAh+tU9AAiImIAAAIqpmagACLu7u7uAibm7u5u4i5zJvM24i57p/u24ifu7u7+4ie3//9642+zMzM6+CL7O7OuAAIuqqrgAAAiIiOAA"], ["Feelings & people", "hug 拥抱 抱抱 hugs", "6qog77cv+MIv/Msx/dc42J0ii2cf/edSAAiamYAAAIvLy7gACMmc3tyACr7q3Zmgm5nMzO3Am53d7urImp3u7bqwC8q6u6qwjP+Yif/4j/+4i//4Cf+IiP+gAAAAAAAA"], ["Feelings & people", "love 爱你 愛你 幸福 爱我", "9UA5tDwm9L0v9Mks/+Ax338y3Ksq0lUzAAAAAACJAAq7uoiIAKy8ytiICsmb6Z2ACr7rvuug6trMzMqg3Yisy9+giIiZmZqwiI++7t3gDdrMzYiAAAq7zYiAAAAO4IiQ"], ["Feelings & people", "sad 伤心 哭 crying", "8rMl+9gv/9Et3KIc/+AwgWUbx8VQrLBlAAiIiIAAAImqqpgACJusmrmAurvMzL2biovcy7iois3czdyoiu+MyImoiv/LvMmouv/d3YmrCP/4m4mwAO+pqagAAAiIiLAA"], ["Feelings & people", "angry 生气 mad", "+FwG/HgU/pEh9qsz+78961sPg10d55ksAAiJmIAAAImqqpgACKq7u6qAiavMzLqdirzMzMuoir78zO+tir/vzuutir/vzuutiav+77qdCK/u7vrQAImbup0AAA2N3dAA"], ["Feelings & people", "sleepy 困了", "9LMgdWpY/84t27E4/Ncu9c01v5ZF/uUxAACIiACZAIiqu5mZCMrNnu3gCqzMvMqAis////yoiu7vvu7Iirm/zu3Iis////yoit+5m82gCKzpnsqAAIqqqqgAAAiIiIAA"], ["Feelings & people", "surprise 惊喜 惊讶", "8Lko9ckt6q0i/NAt0Jkm+tcs/+E7Z04TAAiIiJAAAIqbuaoACMyd2cyAq7iO6Iu6q9/+7/26ie/+7/26i93d3d26q97e7e26q72MyNu6Cr3P/NugAKuf+LoAAAqKqqAA"], ["Feelings & people", "cool 酷", "768i9swt/9wwsYQb17EmOyUMa04USjEPAAiIiIAAAJqqqqkAC8zJnMyw3v3///397v/bv/3/vd3cn93ei+7KrO64ianu7sqgCKnLvJqAAIqqqpgAAAiIiIAAAAAAAAAA"], ["Feelings & people", "excited 兴奋", "6rMr+bgu9kw5/d407Z8ozHYy+s5FkkMtAAiZmYAAAKm5u5oADKqpmqrA2qqruqqqiaqruqrIianLvJqYieu7u76Yid7u7u28y/////28CL3939vAAIvu7rwAAAyIjMAA"], ["Feelings & people", "kiss 亲亲 kisses", "9LEm678q/c0t26sjzYcj+9cv/eQxq0ElAAiJmIAAAIqqqqgACLzd3d2Aisue7cvbit/+3/vYitzO28vrit7pvoyIit3p+8/8iq3u+8//CNrb+8/wAIqqnasAAAuIiLAA"], ["Feelings & people", "baby 宝宝 寶寶 宝贝 宝貝", "elw1+MUo/88o/9Yp/cgoxpoq8Loi/csnAACIgAAAAJmpiLAACbzdjb4ADKrY36wAmsyrrMoAm6rMyqqQm+36reuQ69j++Nvg6sn++crgDK/d36kACbudm7AAAAn6yQAA"], ["Feelings & people", "girl 女孩 姐姐 妹妹", "ZUU6Wj0zVDkxTzUwuY8v/tEodVY547AlAAiIiIAAAIiZmYgACIqqqqiACJqruqmACKu8y7mACKjN3JuADszN3MzgDN7N3O3AD9/93/3wCc38z9yQmY/f/fiZmaDd3QqZ"], ["Feelings & people", "boy 男孩 哥哥 弟弟", "X0E3VzsyTzUwdFQ2toot1aYs/9Qn+MQmAAiIiAAACIiZmIgACJqpmpsAiKqZqaiAi8mqmqiAne3LzMyAj9z+/N+Az8v/+87A3tzv7N7QD+/Mzu8AAP7c3vAAAA/u7wAA"], ["Feelings & people", "mother 妈妈 媽媽 mama mommy mummy mom", "ako7XkA1UzgxRy4wjm4x8L4p/tAnwZUwAAiIiAAACIiamYgACJqqupgAiaq6yLmAmqjN7YqQqP/u39ywv9ze2P+wv9zu7N+wvO7t7u+wvO3//eywms7f3sqQCbz+/LkA"], ["Feelings & people", "father 爸爸 daddy papa dad", "ZUY7VzsyUDYzl3Qy+8on5LMq0aAm/9EoAACIiAAAAIiZmYgAAImpmpgACJmqqpmACrze7cugCu3f/d6gCNu8y76ADsvv/rzgDf/8z//QAM/bvfwAAAz+78AAAADP/AAA"], ["Feelings & people", "grandma 奶奶 外婆 grandmother", "sLK5zsOju6Vw3LVM98k1/cUfqok5/9AlAACIiAAAAAiIiYAAAIiIiIgAAIiruogACJzd3cmACLzN3MuACs6/++ygDf7v/u/QDf3d3d/QAP++6/8AAA/O7PAAAAD//wAA"], ["Feelings & people", "grandpa 爷爷 外公 grandfather", "+8Yi/84p7tFt/s0j+cAe6b9A1q5EqoEtAAiIiIAAAImZmZgACrmYiZugqonMzJiqrbjIjIvardrpna3a6d/pnv2ey8/pnvy8DJy8y8nAAJzv/skAAImP+JgAAAi7u4AA"], ["Feelings & people", "family 家人 全家", "4eHh7u7uxsbG1NTUUVFRAAAAHBwcgoKCiZmIiIiKiZq4iKiKic3LjNyaiO3avd2Kif75n++aiszPrMyrn93c/d3LnN3O7N3LnN3O7N3Ln+7MzO77iLisyouKq6qruqq6"], ["Feelings & people", "friends 朋友 friend friendship", "Xj5gZWJgy5owh21u98MiXBbuMLuIZ4N9AIiACIgAAJqQCasAAKygCsoAAKywAMwADdvQDv4AC93aru7wDN3czu7AwI/czv8MALvwC7sAAP+wD/8AAPDwDw8AAJCQCQkA"], ["Feelings & people", "crown 王冠 king 国王", "8psz/NNE88c3+sEq/cgq/agvZbR21aw9AAgAAIAAkAgJoIAKsAgKwIALqg2LuNCgCYiLuIiQCZjczYmQDsrK/KzgDtjO7IjgC83O7LuwC5m7y8ywAJm7u7wAAAAAAAAA"], ["Feelings & people", "princess 公主", "+9I1uYdImW0616Qy+8gt8rsyxJY6VTg4AAAIgAAACAmrupCADIm8y5jACYnJmJiQAN3bvb0AAJrszLoAAKnszroAD+usyr7wD+y8y87wAKzLvMoAAP6O6O8AAP+syv8A"], ["Feelings & people", "prince 王子", "98gzwZMymm41464s/cUk/tUvu6pF18VBAAAIgAAACAmrupCADNmYiZ3ADt6O6O3gAIu/u7gAAJzMzMkAAKmcyboAAJms2pkAALi8y4wAAM3JnNwAAAzZncAAAADM3AAA"], ["Feelings & people", "fairy 仙女", "7E8W9Xck6Z4vjfbu8cEsjujTut7L68lDAACJgAAAAACKkAAAu7CsoL3gu72srbuwC7+Zn+8AAOyYn8AAD86YnuAADb7Kzr0AAADMwAAAAADAAAAAAAzAAAAAAAwAAAAA"], ["Feelings & people", "mermaid 美人鱼", "6WJBzEEr9pYg8LUi/MUd9YgS934g+HIwAACIAAAAAAmqkAAAAAm7kAAAAAC7AAAAAAzMwAAAAAzMAAAAAADMAAAAAA3dAAAAAA7vAAAAAA/48AAAAA/w7dAAAADu3QAA"], ["Feelings & people", "robot 机器人", "l5SdjJ6nkaWujKOtmau0wSsrx8zPpXF2AAAIgAAAAAAIgAAAAAAAAAAACauZmbqQCsqsyqyQ2J7pnumN2J7pnumN2LzP/MuN2KuoirqN2L7u7uuNCKzMzMqAC8u7u7yw"], ["Feelings & people", "ghost 幽灵", "19jX4uLi3Nvc7/Hx09DPs6GfycrHuTFhAACJqgAAAAq5m6AAgAzZjrgImJ7Zzriqq67OjOq8Dp///9ngAJ7//ZwAAKvP+Z4AAKusysAAAAmZjuAAAACqzIgAAAAO7u4A"], ["Feelings & people", "alien 外星人", "qrnArbzCsMDIucrTgH51X1E9pbK3PiUHAAiJmAAAAKuZq5AACaiZmLgAi4qZmpuAjNyZrN3g7f/Lz//grP/a3/2QCN/bz94ACL7OzLgAAIvd2ZAAAAi6ugAAAADqgAAA"], ["Daily life", "toothbrush 刷牙 brushing", "1efq7H0Mzq9z6VsB7VIA72IA9YsA/5UAAAAAAAiAAAAAAIiJAAAAAIirAAAAAKrAAAAADcwAAAAO/QAAAADv0AAAAA79AAAAAO/QAAAADvsAAAAA77AAAAAA2wAAAAAA"], ["Daily life", "tooth 牙齿 teeth", "3+Xo3OHl2N/iyt/n9vn63ubq5+3v4ujrAImpq4AACsy7vckACezp7MkACfj///kACej4iOkAAOiP+OoAAJ74joAAAI7wrIAAAIyQCPAAAIyQCIAAAKygCIAAAA8ACqAA"], ["Daily life", "bath 洗澡 泡澡 bathtime", "pLvFlqisvs7WnsPW0eHo3ebq+vv78PHyAAAAAIiQAAAAAJkAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAvKuwCQCQDe3Ku7u7DO//3czbCu/u7u/gAKrd3NqgAJAAAACQ"], ["Daily life", "soap 洗手 肥皂 wash", "yJuy7bTG/7jD9sHM9dXc/KG484qu+46vAAAAAAAAAACImgAAAACLzK0AAIu8y6vQDqzMuqq+66u6qrzf7aqqqt7e/fqq3uuADd/f7ZgAAP3/+IAAAA7uAAAAAAAAAAAA"], ["Daily life", "shower 淋浴", "uru7kJCRw8XGsbOzSJS2aImYL3STZabDAAAAAACIAAAAAAmoAAmKqouQAAzZi6gAAODNmLgAAAwN2YgAAOAPzZgAAADADNsAAA4AwMAAAAAODgAAAAAAAAAAAAAAAAAA"], ["Daily life", "potty 厕所 toilet", "z9/npsXR4eru/v39uMvU8PP2jLPBvNXiAAAACIkAAAAACrwAAAAACrwAAAAACrwAAAAACrwAAAAACNkACZ7unP4ACru7r/AAAK2on+AAAA2oiQAAAKu7rwAAAMjMyQAA"], ["Daily life", "bed 床上 睡觉 睡覺 晚安 摇篮 bedtime lullaby sleep goodnight", "un1jsmhFj6OvrdjrNaLdFJPlEo/fen2JAAAAAAAAAAAAAAAAiQAAAAAAiQAAAAAAiKAAAAAAi7u8zMzMi7ve3d3eiKr/////kAAAAAAJAAAAAAAAAAAAAAAAAAAAAAAA"], ["Daily life", "clock 闹钟 起床 wake", "5T830CQg2zIt3GZh79XQ9fX0+P391rKwAImQCogACImbuaqQCoqLuKmQAJvN3LkAAL3u7tsACv3N78+QCM77/NyACM7szuygCf7e7e8AAIze7cgAAAv8z7AAAA8IgPAA"], ["Daily life", "shirt 衣服 dressed", "tefvYsHmst7lv+zxtuPpuOTqtuTrt+TqAAiZmYAACrupmrugm8ze7cy5mLzt3suJCazf/cqQAA3//9AAAA3//9AAAAjP/IAAAA3P/NAAAAvf/bAAAAysysAAAAAAAAAA"], ["Daily life", "dress 裙子", "FGC5Ely3FGO+EFOtE2K8FmnIFGXAKYDTAAgAkAAAAAqbwAAAAAzewAAAAA3/0AAAAA//8AAAAArq4AAAAM2u3AAAAK7O7QAAANmOjaAADNuOvNgADKvdmdgAAADNsAAA"], ["Daily life", "shoes 鞋 shoe", "G2iWjrPJIYK9A3/FQqLUAG+2Ap/qyNTaAAAAAAAAAAAAAAAACAmgAAAAuIzJkAAAvY2pnAAA3d3djeAAq93bvu7g//mt7u7qD//5q7rJAAAP+ZkAAAAAAAAAAAAAAAAA"], ["Daily life", "socks 袜子", "wc/U6I+JzOfq1fP1yePmvNzjdL/lAAAAAAiIAAAAAAmZAAAAAAmZCIiAAAq8CZmQAAytCZmQANveC7vADbzeDLqA28vACs7g7b0Ayq7g7tAMqqAAAADuqgAAAAAO4AAA"], ["Daily life", "hat 帽子", "H4vnHITgG3vSIJLvH5TxL5/1ec3/Y737AAAAAAAAAAAAiaAAAAC7zMmQAAvYzMnJAAvLzMmJAA27zMmJAO7v3Ym5r+7u7viZoA/+7uAAAAAP/wAAAAAAAAAAAAAAAAAA"], ["Daily life", "backpack 书包", "919H1TItjF5K+4Vd6l9J8zsypTEz80M1AImqALAADLqqqLyQDMiIvNrgD/3fiw6Z/4u9/OCZ/4u/+eCZ/d3d/e6Z+Lu4/+7u+7u7nZ6q+IzMnfqq+7u4n5oAD////QAA"], ["Daily life", "school 上学 学校", "pCEQ4ZZQuLqN1siX5LRmq2BHh7iXkZ9/AAAIgAAAAACJmAAAAAiaqYAACIm7u5iAiIy7us3dyqzLvMqsrqzJnMrqysze78ysrqz+787qysz+78ys//ne75//AAAAAAAA"], ["Daily life", "broom 扫地 clean tidy", "nFg5ol49/uKA9sZX97BZ+9Zp78BQ3aIPAAAAAAAIAAAAAACQAAAAAAkAAAAAAJAAAAAACQAAAAAAkAAAAACrAAAAAKzbAAAA7arAAAAA/qrgAAAAD7sAAAAAAP8AAAAA"], ["Daily life", "wave 再见 你好 hello goodbye bye", "yq1g9bUZ3Zof+78g/cQhz4gc/9Ep/8omAAAAAIAAAAkJoIAAAAugsAAACaDNzQCQAL2amQyQCgvbvtygCarP677QALn++f7QgAzv+/7QCAD++/8AAACe7uoAAAAAmaAA"], ["Daily life", "clap 拍手 clapping", "2r5l8q8b+LYd5pMF76QS/8gm/MIi/9AqAAAAAACAAAAAAIAAAAmrwAAAAKravAoAAK7Pm87MAKms2q3LCema79+bAKme/d+rAKrv3d+rCAr93d+rAADv//2wAIAKqZsA"], ["Daily life", "finger 手指 fingers", "7q8f/MIiy4Qf6ake9rgd6KAX2pEX/88oAAAACAAAAAAACQAAAAAACaAAAAAACaAAAAC8uaAAAMib2aAAAIzryKAAAN7o2aAAAJze3LAAAM/M/+AAAAn/+AAAAAC7sAAA"], ["Daily life", "feet 脚丫 walking walk toes", "FWa9FWO3FmjCFme/F2vHGG/OGXPWF27MCJiKAAAAmYm6AAAACs2AAIAADs2gyJmAvc6gCMyJD88ACu3wCs8ACtzbC92wC9zwAM6wAPygAA8AC92gAAAACu4AAAAACNgA"], ["Daily life", "ear 耳朵 ears", "/tAp+8Ul9LQd3o0QzngQ9a0T5poW8acUAACJmAAAAAirupAAAInN26kAAI7N3b8AAIrLme4AAJjuue8AAJ/dvq0AAIy9vvAAAKy+qgAAAKqooAAAANiPAAAAAA/gAAAA"], ["Daily life", "eyes 眼睛 eye", "2Nzf6+7v////3eLkzdPW/f39mZ+iOjo6AAAAAAAAAIgAAIgACaqQCaqwy52sy52s743b772o7/ip7/io7/nb7/mozIqszIqsCaqQCaqwAIgAAIgAAAAAAAAAAAAAAAAA"], ["Daily life", "nose 鼻子", "/son+70c97UU/9Qp/80q/8Yf5ZcPxW8RAAAIkAAAAACrugAAAACrugAAAACrugAAAACcygAAAACcyQAAAADczQAAAA6MiOAAAKuIiL4AAK2Mzd4AAA/t3vAAAAD+7wAA"], ["Daily life", "mouth 嘴巴", "8U6Q6EmK70mN61mVzqOyfjRJsU1wKBQOAAAAAAAAAAAAAAAAAAiJmIAAAKibuYkACIzMzLigmd3u7t2Ajv/////oCK7u7uiAAIi7u4gAAAmZmZAAAAAAAAAAAAAAAAAA"], ["Daily life", "head 肩膀 膝盖 shoulders knees", "4aojpGgl98YoX0Ew+ogU1YYh8ncI7m4DAAiJmKAAAKi7u4oADMm7u7zADMu4qJzADNnarY3A7NiaqY3O7tqqqq3u7pit2onu7JuKqLnO/uDYjQ7vD+7u7u7wD//////w"], ["Music & play", "dance 跳舞 科目三 跳不停 dancing", "fSMOz4AX6bUllT8Y0CsBzBcA3UEDpCQCAAiAAAAAAAmYoAAAAImrqgAAAIyckAAAAK3sAAAAAKDdAAAAAAnezPgAAADe/f8AAADM+f8AAA7u+ZAAD87v8KAACP/vAO4A"], ["Music & play", "sing 唱歌 话筒 microphone singing karaoke", "laqxmJucmr3Gg4SFZmZnW11ePDw8UVFRAAAACJmQAAAAComLAAAAmKibAAAAqYqMAAAMqLmAAADMyJwAAA3L7QAAAM/v8AAADc/vAAAADP/QAAAA3+AAAAAADwAAAAAA"], ["Music & play", "piano 钢琴", "SUlJAwMDfYaKJiYm7/X3////3enussvWiIiIiIiImZmZmZmZqrmrupuqzYnbvZjc7YnLvJje7YnbvZje7YjIjIje7arKrKre7e7e7e7e7c7e7eze7c7czeze////////"], ["Music & play", "guitar 吉他", "t7Wc3cSl+E4840A29T4w8I183ubUr1hVAAAAAACIAAAAAAmYAAAAAJgAAACrCYAAAArAmAAAAAzdgAAADK3usAAAvN7umgAAy/jpuwAAuv/tAAAADKrbAAAAALuwAAAA"], ["Music & play", "drum 鼓声 drums", "0mhbx8yzvaSS/vXTu4h55urYm8TR6zcpgAAAAAAICAAAAACAAICZmQgACam7u5qQm7zbvcu5m7vLvLu+7d3d3d3uqK7u7uqKr/iI+I/6r/qP/K/+6oyP+MiuAO6qqu4A"], ["Music & play", "violin 小提琴", "63JK6Ylc82tAZltax3FSiXdw83pPx2RDAAAAAACJAACaAAvMAAAJoNywAAAA7dAAAACo2AAAAArtzqAAAPicqYAAuImKrAoAvcj/AA4AvcqPAA2wD+rvAAAAAIjwAAAA"], ["Music & play", "trumpet 小号", "jnc535Ux98Qm+8op+8cp9MEm/N1U97gwAAAAAACIAAAAAACQAAAACauwAAAAnMDQAAAJzNrQAAALvayg2+7sCr0An+69vdAACZvQAAAAAJ+wAAAAAA/QAAAAAAAAAAAA"], ["Music & play", "saxophone 萨克斯", "/dMq+sMk+8cpp3tL8pUc+LYm/+Jq/MsrAAAAAIkAAAAACYqwAAAAyQC73MwAyQAA3M2smgAADugMkAAADunZoAAADvqoAAAADvqJAAAADo+AAAAAD/qQAAAAAAAAAAAA"], ["Music & play", "music 音乐 音樂 音符 melody notes", "UGh0UWp2UWt2VG15UGp1V3J+Umx5XHmGAAAAAAAAAIAAAAAAAJoAAACwAMAAAADYAIAJAACADuAJoACQn7AJAA3ArcAJAL+QAADaALsAAA36AAAAAArgAAAAAAAAAAAA"], ["Music & play", "headphones 耳机", "eHh4YWFhXl5eTU1NQ0NDbW1tUlJSWFhYAAiZqQAAAIm8upAADewADLkA2gAAAA+QrAAAAAyg7AAAAAzgsNAAANDg+o8AD4kAyY4ADomwv4/Ayo+wC43AvYsAAJgACJAA"], ["Music & play", "football 足球 soccer", "i42O7u/v09TUPEFErq+v////ZmlrR0xPAAiZqLAAALzd3KkAC+zMj62Qvp2vu+rYit3f/7jPyt2vu+meyJqKzs3Yj/id2c2e/7jd2YrOD/+t2P+AAOzI6/8AAAqqj/AA"], ["Music & play", "basketball 篮球", "xGAyiUwv9W4ypVQu/HEy5Gcws1gu214jAAiaqrAAAMiM2+gADsmomKzQ3riLzKrAzZ7qju6O64nr6IiLuribzKrPzb3oncrfyI2827/wCaq9quuwANyOza8AAAD57wAA"], ["Music & play", "tennis 网球 ball", "2/MsJYDpV5PUmrfHr8HBFW3ZSnCfAAAACIAAAJkAiIgAmrugiIgJrMzJCIAKy8vJAACbzMy9AACbzMygAACazLrQAA3ZmdAAAA3QAAAAAO4AAAAADuAAAAAADgAAAAAA"], ["Music & play", "swim 游泳 swimming", "485I4LEzJtH8m6mVpH5ph9302lkXadPuAAAAAAAAAAAAAAAAAAAACJAAAAAAmZgKC8je64mQy7iO7LmQu8nP3u/w/92qr/AAAAoN8A0AAAAN3d0AAAAAAAAAAAAAAAAA"], ["Music & play", "run 跑步 running", "UkdO1IUz67ot6ZQfenp6bm9wX19fRWSgAACIAAAAAACYgAAAAACpAAAAAAALAAAAAAq7sAAAAAC7qgAAAAAKkAAAAADM0AAAAADN7u8AAAzA7gAAAAwAAAAAAP8AAAAA"], ["Music & play", "jump 跳跃 jumping", "+cUk9LYW9b4e8qwLo3hMY1FL64MbqIxKAAAACAAAAAAAiAAAAAAAmgAAAAAAsAAAqpAAwAAAALvNwAAAAAAM7gAAAAAA7ukAAAAA6u2KAAAAv80AAAAAgAAAAAAAoAAA"], ["Music & play", "kite 风筝", "7EQv9bIm/JQMpHLBo4fUmpfo94sPj8KVAAiaAAAAAIipmgAACIiqqgAAvM2argANDd26oAzAAM3KoA0AAA3eoA0AAADZ4A8AAAALAP0AAAAAn/AAAAAAkAAAAAAAAAAA"], ["Music & play", "balloon 气球 balloons", "9UM280M2+1xQ6T4y9EM2+0U48kE19kQ3AACJqwAAAAzdqrAAAO2e+pAAAOjM6fAAAO+cydAAAL3szMAAAAz+7eAAAADdjbAAAAAP6wAAAAAAsAAAAAAAAAAAAAAAAAAA"], ["Music & play", "teddy-bear 泰迪 玩具熊", "m1g6o109n1s7p2A+rWNBj1A1tWtA2JU5AAiZmqAAAAi8zLgAAADY7aAAAAnLzYAAAADpjqAAAArv/qAAAJz//rkAALm+/psAAInbncgADs2+zdzgDvyamr/gAOsAAM4A"], ["Music & play", "yoyo 悠悠球", "+WRk052fwAkc2gcm5jND8FJbyRYk/11dAAiZiqAAC83YneoAC8//zcrgvI//jLqgvI///b7gvY///bzAvI//jb7QC9iI/LrQC7zcy+oJALu7qqAJAAAJmZAAAACZAAAA"], ["Music & play", "puzzle 拼图", "u9sbs8wifsAsjMwkUr8zQK9dC7VJEalNAAAIAAmQAACIkAiAAACZiZiAAAAJiIkAq7C5m7sAqqq7u6rADczMzMzNAN7MwA3gDu7u4AAADu3e7vAAD9AN7wAAAAAA0AAA"], ["Music & play", "paint 画画 painting colors colours 颜色", "751T76NX9qRZ96tj5MOD64NNm4Nj1YhAAImZoAAACLqMyoAAi92ImLkAit2Ziu6A+cyqn/+w+e6aoAq4CO6aqIq4D7rMz/+PAPrMyAAAAA+Lu7AAAAAP//AAAAAAAAAA"], ["Music & play", "book 读书 故事 故事书 story stories reading", "5Ozu5eTk1t3gt7jA8PPz2uPmtIeJtlJRAAAAAAAAAAAAAAAACImamZmAvIjdyYzOvJmtiZnOvJmtiZnO7JmqiZnO7JjdyZnO7au6q7re///+7///AAAAAAAAAAAAAAAA"], ["Music & play", "pencil 铅笔 writing", "+mdlx8SBs3l0s9nF/d1f/MEV1aRi/aIICIAAAAAAiIkAAAAAiKuwAAAACrvNAAAAAL7dwAAAAA/93AAAAAD/3dAAAAAP/dwAAAAA/93AAAAAD/3AAAAAANy6AAAAAACq"], ["Music & play", "alphabet 字母 abc abcs phonics", "iq2+lLjIjK+/j7HBUX+QscnVz93jAAAAiZmKqqi8vZuqqqi8maqKuqq8u4jbioi8renu2N7cvu7t7u3cnu7t7u3cve3e6t7ciIiIiIisu6qqqqq8ibmZmZmczMzMzMzM"], ["Music & play", "numbers 数字 数数 counting count", "iKy9lbfGj7LCjK+/UH6PqMTQYo+g0d7kiZqLuIusrZ2rvduumZ/Yrf2+qY/Yu/m+uo/Yv/muuomordmuu5/buN2+u5/6if2Ouo35v/++qN/5rf++ia3amJmezMzMzMzM"], ["Music & play", "triangle 三角形", "vi8w8kI22Tcx5j8z+3Nn+0g79kM27T8zAAAIgAAAAAAJoAAAAAC8mAAAAADMmwAAAAnN6YAAAKzP7rgAANzp7pgACsz+6e+ADcmZmZmgvd3d3d3Yv7u7u7u4AAAAAAAA"], ["Music & play", "square 正方形 blue 蓝色", "GXXRJoDXGnbSGXbSGXjUEVSvGXbRE166iZmKu7jNqZmKu7jNmYi7u7jNrOq7u7jN7Ou7u7jN7Ou7u7jN7Ou7u7jN7Ou7u7jN7Ou7u7jNvOu7u7jNjLzMzMvN393d3d39"], ["Music & play", "circle 圆形 red 红色", "1TYx80M28kE1/FRI9EM1+UM49UQ39EM2AAiaqIAAAJu7zdgACbvq+s2Ai7qv/57Yq+rv///YrK7////orZ/////Yra/////YDcn//53QCtypnO2AAI3d3dgAAACIiAAA"], ["Music & play", "heart 爱心 心形 pink 粉红 粉色", "Zw0tgw85kxFB1SxusyFZ5Dl770OE5jt9AIAAAAgACImACZiACampmZqQiqvKq8qgCt7rvuuQCu/f//ugCt//3fsAAL7f/+wAAA3v/rAAAADe6wAAAAANsAAAAAAAAAAA"], ["Food", "apple 苹果 apples", "rx8jsYU+/k8Xu1Ef5iEi/1QX+kIZ/1EXAACACZAAAACImZAAAAq5m8AADZqIjq4A6Zqu/drA2fr/+v/A3a/////Aqv///97Arf///9zAD/r/2swACt3a7MAAAAzMzAAA"], ["Food", "banana 香蕉 bananas", "/eew/Nt7//G0+t6o+8ZH7JEb+7Yk/asrAACJAAAAAAirAAAAAAuqkAAAAACokAAAAACIsAAAAAC7nAAACKzMy70AusDv+awAiQDv/qzQsA7v8JsAAO7/AMsADe/wAAAA"], ["Food", "orange 橙子 橘子", "Ym0o/oUD/44AxIMT/5AA/6sd/IsB/I0AAAAACIiAAAAIiIiAAAmriIgAAM3LvpwADN3Kyp7gndzsqsme7dnKqs6f7cqqqsrv7KqqzOnODMr/6q7ADszMnMzgAA/v/vAA"], ["Food", "watermelon 西瓜", "qsNT5qd12dR+/nd8/Wt1+WRxz19lka08AAAAAAAACJAAAAAACrzQAAAAid68wAAAi97cu8wAi83u7syYidzO7duv+s3Mzbr/CKu7ua+PAIqqqIjwAAD///gAAAAAAAAA"], ["Food", "strawberry 草莓", "krAXmbwW4Q4l5FA8/jEr9h8h13dL7i4oCAAAAAAACAiYigAACJmYvMAACJmIi70AiZme/N3QmJiLzs7Qi4v73czQDb++ztzQDezMzM6gAN3r28+gAAqq26qgAAAACqoA"], ["Food", "cherry 樱桃", "RWgbYpMzWIMrzwcg5DxAugwd3BIoqgsZAAiIiIAACYiKmgAAAJmaAAAAAAAJAAAAAAkAkAAAAAkAkAAAAAkACrAAAMzbzOsADczO3usAD+7r278AD7u9/dAAAP/wAAAA"], ["Food", "grapes 葡萄", "i39wqWq4lFamvIXNYSh+cjmKgkeXlmahAIgAAAAAAIAAAAAAAIAAmaAAAIibqaAAAIybraAAALne27oADrmr67oACuz7rd6QC6zO2e2QAAucydzgAACe7sqQAAAAueqQ"], ["Food", "pineapple 菠萝", "LHgwSIYpXpElbpki/rwh+rUhyK0h/rMjAACAiAAAAAiIiaAAAAqbmgAAAJq5u5AAAAqpqwAAAAu7uwAAAAze7AAAAAz8/MAAAA/P3NAAAAz//NAAAA38/QAAAADMwAAA"], ["Food", "peach 桃子", "hqY78ZtY/49S/55h/XY+/F4u8j8s6BswCIiACIiAAImZiZiACru7rKugq7u6vcu6q7qqvNq6yqu7rO3M3KqqzO3d7czMze3eDt3d3u3gAP7u7/4AAA////AAAAD//wAA"], ["Food", "pear 梨子", "lowyscoWvtQs0ulDwdshuNIXt88etc8VAAAIAAAAAAAIgAAAAAAJkAAAAACryQAAAAC73gAAAAm67JAAAJu/q8kAAOuv2q4AAOvt3+4AAP393ckAAAzMzMAAAADZnQAA"], ["Food", "kiwi 奇异果", "jYktoagzlJ0ppM0ox9hOpLg3kmI+l2o9AACJmaAAAIm7u7kACLuYiquAC7qMzauQq6jMyavem63M2Kuem6nNjdv+i6iKu7r+Cbu7u57+DpnZn+/wAO7/7v/gAADu7vAA"], ["Food", "carrot 萝卜", "bZYhcJwiTIYqKXcv/pIRxYEl+4IU7nsbAAAAAAAAAAAACJiAAAAACJmQAAAACpmYAAAAC6iqAADM2guwAA7MzwAAAAzM8AAAAMz/AAAADu8AAAAA/wAAAAAAAAAAAAAA"], ["Food", "corn 玉米", "XJMoU5Er7cEz/a8l/r8o1qslRYYse5olAACJAKvLAACJmszMAACJrMvLAAiayrywAIirq7vYAJ28u9jgDtzM3+mID7zNiY4ADczYieAAD9+I4AAAiZiOAAAADgAAAAAA"], ["Food", "broccoli 西兰花", "Z5ckcpshX5ElSIgsK3gwMYAymbghtc4aCJiAmZAAmZmZmYoAiJqqiIvAqKitirzQqqvbjc3AzenO7LqgDO7vq5mdAP///5rcD//+i73c///szd3Q//4ADMwADuAAAAAA"], ["Food", "egg 鸡蛋 eggs", "96Vf7aBc8qBb/L129aFc8Z5a7p5Z7JpZAACJoAAAAAi7jAAAAJu82OAAALuNrcAAD7varY4AD7jaqt8ADt2qqt4ADqqqqq4ADo3P+s4AD43v3Y8AAPj/yOAAAA+u7gAA"], ["Food", "bread 面包 toast", "9bA+5oYa6585975q//HS/ubA2nwXtl4RAAiIiIAACaiIiIiAq7qaiIiKvMzaqIrvrc3Mue//C83c3v/wC83c3v/wC83N7+6QC8zN7p6QDr3NnpngAAq9me4AAAAJ7gAA"], ["Food", "pancakes 煎饼", "0n0rzGwa3ZA4+rJA+cFp+86B7qRC+9ycAAiYqIAAC7nNypmAy8rtuJi7+6qImZi837uqyZjfvP3L7o3b+7zd3Kjvz8u76Zr83N///+i8D8u7vprAAP/93eqAAAAAqJkA"], ["Food", "pizza 披萨", "9a9G9qVE7ZEr9ZZe/s2J9X1A6mEs+blaAAAAiIkAAACIiZkAAAiKu7wAAIiczesACpq8y98ACpvty7wAAKnr/uwAAAr8zbvgAACp3cvgAAAA68+wAAAAD82wAAAAAPqQ"], ["Food", "burger 汉堡", "6Y0j1ocs6pcy6a889KI24KM61cQ0mW5XAAiamJAACYuqqskACKqtrYiArIioqoyg3Mqqisyw7azMzM3g7u7u7u7g/ajumd3w//2Iiv/wDf/+7/vADLu7u7wAAAvMzLAA"], ["Food", "fries 薯条", "9cdP+NRv9r0/+s1T9YFE/jgp7xki/ikjAAAIgAAAAAkJmpoACaupqLgACbq7uqigAJm4mpsAAMuLmY0AAM3IjN4AAA393/AAAA3//+AAAA3//+AAAAzf/+AAAADf/wAA"], ["Food", "rice 米饭 吃饭", "y97foMPH7/Du/////Pz7s9LWgaivos3TAACIiAAAAJq7u6gAAKu7usvQCLy7vKyO6ry7uqzO6Lu7y8uumZiIiNn/DfmZmZ+AD43/3fjwAP3f/d8AAAn5n5AAAADu7gAA"], ["Food", "noodles 面条", "sWxC+bBpeUoy9fX27eLZ2s+mubGG/MWvAAAAAAiIAAAJiIgAAACJioiIAAAJAAAAALvJnNoAzNmZnaqu/YiJmeqN/97vz83/DM/////ADLu7u7vAAAy7u8AAAADu7QAA"], ["Food", "milk 牛奶 喝奶", "s7OxycjFmpqav7+6497H/fro9/DS8enCAAiIiAAAAJqqqpAAAJmbmbAAAIyZmYAAAL3d3rAAAJ3d3ZAAAL3//rAAAI3//oAAAA3v/wAAAAz//wAAAAzv/AAAAAC6gAAA"], ["Food", "cookie 饼干 cookies", "4IpJ6plTyHg//b9o9KNak1QyumYoqlYQAACJmAAAAKqbu5gACM2rudiADLnIyNyw67qNm7zO+Z2ru87e+tmbzMqu+ojaytyP/onazdjvD+rMmK7wAP/q7v8AAAD//wAA"], ["Food", "ice-cream 冰淇淋 冰激凌 ice_cream", "+eG4++nM9NOh/vLY8cF78q5O76Av6JQnAAAIAAAAAAAJoAAAAAC4wAAAAAuaiAAAAAuZigAAAJmqqKAAALuZmMAAAMzMzQAAAA7u7gAAAA7u4AAAAA7u4AAAAAD/8AAA"], ["Food", "lollipop 棒棒糖 candy", "tOCjsXzArp636dWa9LqB4n+lu7qT8ZqXAAiZoAAACLvM2oAAC86aveAAq+3PnNwAq6yv29sAnKzpj+sAr+3L+bAACfiqq8AAAJ3M/8AAAAAAAAwAAAAAAADAAAAAAAAM"], ["Food", "chocolate 巧克力", "elRJbEg/0qCm5OTkk19a3wwnty46zQYdAAiAAAAAAAiIAAAAAIiIgAAACImIirAAmIiYu7AACYnLus0AAJirvv3QAAq6zd3aAADv/d2gAAAP3doAAAAA/aAAAAAADLAA"], ["Food", "honey 蜂蜜", "vmURrlgR+Lok86IT348R2HgU3oIU3n0UAAAAAIkAAAAAAJkAAKuJmaAAALrMy6sADbq+qr4ADrvN6r0ADrrP/L0AD77//L0ACP/u/LgAAJiInuAAAI2Jn9AAAA///wAA"], ["Celebrations", "birthday 生日 cake", "36pQ4W1a772P55Bw+9e2/evH+a1y/cGAAAAAAAAAAACIgAAAAACIgAAAAAmpqQAAAJvKqZAAC7rczOkADdmrq+0ADdrLqs0ACt3d3d8ACK78+vgACO7u7ugAAA6I7gAA"], ["Celebrations", "gift 礼物 present", "8zks86M69SMg5W0p6lsp9Lo20Asi44YkCJoAC4oADJqJjIoADMqIqqgA2+7o7uzwmajd3Ozwmazd/+zw2ayfu+zw2azf++zw3azZ++zwmazf++wAAKvZ++AAAACf8AAA"], ["Celebrations", "santa 圣诞老人", "40E60Com79yt8vDr9fbuzpSE/f7+8chnAACJmQAAAAiIiJAAAAq8y9gAAL7Lu+oAAKr//60AAK+f+PoAAMr//64AAL692+sAAM7LvOwAAK7MzOoACI3u7tiACZmKqJmQ"], ["Celebrations", "christmas 圣诞 聖誕 christmas_tree", "r75GFKk/VK5Ebo9HHY0qX2pAF5s3AoYkAAAIgAAAAAAIgAAAAACasAAAAADKrAAAAAndmOAAAA+96sAAAOi8q7kAAPqqjLwAAJ68yO4AD/6/mp/wAA/9z/AAAAAN0AAA"], ["Celebrations", "bell 铃铛 jingle bells", "4q0g7rkj/ehx/dE2+sgt+8QhwZQnakosAAAIgAAAAACZiAAAAAqrzZAAALqtyNAAAKq9yZ0AAKrNyY0AAKrcyY0AAKvdyYkADLu7zN3QyqnojonAzv/+7//sAO7u7u4A"], ["Celebrations", "halloween 南瓜 pumpkin", "ZTsK8XsA+YMA/osA3HEC+X4A5XgCoW4PAAAIAAAAAAAIgAAAAJq8y6kACb2t2tvQm62pmtq+msjN3Iy5ms/s/vy5m+zP/M656+iIiI6+Cb7MzJuQAAqpmtAAAAAAAAAA"], ["Celebrations", "easter 复活节", "/7cA8K0L3pEK+7kN+sQl39bA3d7e6OntAACIiAAAAACZiIAAAAiqiagAAAiIqagAALiIiIsAmIjIi4iJnN3tztzJD/7u7u/gAP/u7u8AAO/+7/4AAADu7gAAAAAAAAAA"], ["Celebrations", "lantern 灯笼 元宵", "YUVFuB4etycn3jEp7UgmziYm/JEfAAAAAACIiAAAAAmqqpAAAJu7y7kAAJvMzLkAANzu7s0AANzu7s0AANzu7s0AANzu7s0AAJvMzLkAAJ28y7kAAAmt2pAAAACIiAAA"], ["Celebrations", "new-year 新年 春节 恭喜 红包 lunar_new_year", "+xcK/hkJzw8S/RIK/i8J/HwE/V8G4BMOAIiIiJoAAImbuZoAAIucy5oAALze7poAAI7u7eoAAM7d3uoAAM3d3uoAAL7czcoAAInu7LoAAIm5i5oAAImZmZ8AAP////oA"], ["Celebrations", "firecracker 鞭炮", "6o4d/Lci2h0g3zsZ6WIX/BUJ/RwOyhE1AAAAAAAAAAAAAImIAAAKuImQAACcusmYAAC5ywgAAA3bwAAAAN7a8AAADe3vAAAADd7wAAAAztrwAAAAvO8AAAAADrAAAAAA"], ["Celebrations", "fireworks 烟花", "DiFEKlB8FDxrf4KTZm2XSmGccGOcVVejiJqqmpmIirvNvLvIqtvsz+yam+zP/c6ay93///7JnN/7v+7am+/t3/25m+3v/tm5q7/d/+7JnM3tneuoiM25q5uoiKqaqaqI"], ["Celebrations", "dragon 龙年 舞龙", "esRfJ5lEY5A+DYw8EbhRM7ldC5xCBKlJAACAAAAAAJmaqwAAAJnJuwAAAI3JvgiAAMiqmw2AAOCIyQ8AAP3fkAnwDt3gqZnwAI2gn/8ADt2Zz+8AAP3c8AAAAAAPAAAA"], ["Celebrations", "dumpling 饺子 水饺", "+tee/OCo9ceH/Nyi/ue0+M2P//DG+c+SAAAAAAAAAACJqpAAAAq8i83QCZie7MvJCM7p/4zpCs6N3duQu+yv/Y0AvOjd2NAAqcj4/QAA/OnfAAAAnJAAAAAAAAAAAAAA"], ["Celebrations", "mooncake 月饼 中秋 mid-autumn", "3IMi0HEe1XoeyWQYw1oRt0oM55Qp9qs2AACJqQAAAIm8u52wCoyoubywmNjpqe26mZirm5zJ7py7vJzI6t3MzN3O7qzNvNj+r/6oiO/6CP7////gAIjv/+iQAAqKqKAA"], ["Celebrations", "bamboo 竹子", "dcgQh8Uefqg28CohiYwdbaQvz8EtZL1wAAiAAAAAAAmACqAAAAvA0JgAAJvN2ekAAMvdCeAACIje4OiAAA3e4O/wAA3Q6w/wAAoACwAAAA0AAAAAAAoAAAAAAAoAAAAA"], ["Celebrations", "scroll 弟子规 三字经 唐诗 诗词", "sn1J7cKL/deg+9Ob9M2X9tGc8smT/uKtCJq6q6oAiIqc3p/QCJrOu+/QAArMzM/QAArO6+rQAArO7u/QAAvLvM/QAAq+6ZuQAAmt3MrwAIif///6AIjqqqr9AAAAAAAA"]].map(([category,words,data],i)=>{
+ const tags=words.split(' ').map(w=>w.replaceAll('_',' '));
+ return {id:'theme-'+tags[0],category,tags,name:tags[0]+' · '+tags[1],data}
+});
+const allThemes=new Map(catalogue.map(x=>[x.id,x])),vault=new Map(),storyCache=new Map();
+const skies=['75dafa 5cb782 368263','ffb6cc b499e3 8868bb','55559e 7165be 393677','91ecdd 3fa0db 456dc1','f7c078 87c95d 499774','b8a0f0 7982ce 54559a','82dbff 38b6ce 1979ab','ffa885 e5758d b65083'];
+function storyGIF(theme,seed){
+ const raw=Uint8Array.from(atob(theme.data),c=>c.charCodeAt(0)),bytes=[],put=(...x)=>bytes.push(...x),str=s=>put(...Array.from(s,c=>c.charCodeAt(0)));
+ str('GIF89a');put(16,0,16,0,243,0,0);
+ const water=theme.category==='Ocean',night=['moon','night','sleepy','bed','star','planet','rocket'].includes(theme.tags[0]);
+ const sky=water?[3,6][seed%2]:night?[2,5][seed%2]:seed%8;
+ for(const c of ('342446 fff8e6 ffd147 ff5883 '+skies[sky]+' 69cf72').split(' '))put(...c.match(/../g).map(x=>parseInt(x,16)));
+ put(...raw.slice(0,24));put(33,255,11);str('NETSCAPE2.0');put(3,1,0,0,0);
+ const base=Array(256).fill(4);
+ const dot=(x,y,c)=>{if(x>=0&&x<16&&y>=0&&y<16)base[y*16+x]=c};
+ for(let x=0;x<16;x++)for(let y=11+((x+(seed>>4))%5>>1);y<16;y++)dot(x,y,y===15?6:5);
+ const flip=(seed>>3)&1,prop=(seed>>5)&3;
+ for(let side of [0,1]){
+ const x=side?14:1;
+ if(!water&&!night){
+ dot(x,14,7);dot(x,13,7);dot(x,12,side?3:2);dot(x-1,12,1);dot(x+1,12,1);dot(x,11,1)
+ }else{dot(x,14,1);dot(x-1,14,1);dot(x,12,2)}
+ }
+ const pixels=[];
+ for(let k=0;k<144;k++){
+ const c=(raw[24+(k>>1)]>>(k%2?0:4))&15;if(!c)continue;
+ const x=2+k%12,y=2+Math.floor(k/12);
+ for(const [dx,dy] of [[0,1],[0,-1],[1,0],[-1,0]])dot(x+dx,y+dy,0);
+ pixels.push([x,y,c])
+ }
+ for(const args of pixels)dot(...args);
+ const corner=(x,y,c)=>{if(base[y*16+x]===4)dot(x,y,c)};
+ if(prop===0){corner(12,0,3);corner(14,0,3);corner(13,1,3)}
+ if(prop===1){corner(12,0,2);corner(13,0,2);corner(14,0,2);corner(13,1,2)}
+ if(prop===2){corner(12,0,1);corner(13,0,1);corner(14,1,1)}
+ if(prop===3){corner(12,0,1);corner(14,0,1);corner(13,1,2)}
+ for(let f=0;f<6;f++){
+ const p=base.slice(),t=[0,1,2,2,1,0][f],spark=(x,y,c)=>{x=flip?15-x:x;if(base[y*16+x]===4)p[y*16+x]=c};
+ const key=theme.tags[0];
+ if(water||['bath','soap','swim','shower'].includes(key)){
+ spark(0,7-t,1);spark(1,3-t,1);spark(0,4-t,1)
+ }else if(theme.category==='Music & play'||['sing','dance','laugh','bird'].includes(key)){
+ spark(0,3-t,2);spark(1,2-t,2);spark(1,3-t,2);spark(1,4-t,2);spark(0,4-t,2)
+ }else if(['rain','snowflake','storm','umbrella'].includes(key)){
+ spark(0,1+t,1);spark(15,5+t,1);spark(0,7+t,1)
+ }else{
+ spark(1,1,1);if(t){spark(0,1,2);spark(1,0,2)}if(t===2){spark(2,1,1);spark(1,2,1)}
+ }
+ spark(15,9,f===0||f===5?4:f<3?1:2);spark(0,0,[4,1,2,3,2,1][f]);
+ const ink=(x,y,col)=>{p[y*16+x]=col};
+ const eyes={rabbit:[6,9,9],baby:[5,10,8],smile:[5,10,6],bear:[5,10,6],cat:[5,10,7],monkey:[6,9,7],star:[6,9,7],sun:[6,9,7],panda:[6,9,6]};
+ if(eyes[key]){
+ const [l,r,y]=eyes[key];
+ for(const x of [l,r]){
+ ink(x,y,f===3?base[y*16+x+(x===l?1:-1)]:0);
+ ink(x,y+1,0);
+ if(f===3)ink(x+(x===l?-1:1),y+1,0);
+ if(key!=='panda')ink(x+(x===l?-1:1),y+2,3)
+ }
+ if(['star','rabbit','bear','sun','baby'].includes(key)){ink(7,y+2,0);ink(8,y+2,0)}
+ }
+ if(['hug','love','heart','kiss','bouquet'].includes(key)){
+ const y=4-t;ink(12,y,3);ink(14,y,3);ink(13,y+1,3);if(t>0){ink(13,y,3);ink(12,y+1,3);ink(14,y+1,3);ink(13,y+2,3)}
+ }
+ if(['dance','drum','sing','guitar','piano','music'].includes(key)){
+ const y=6-t;ink(12,y,1);ink(13,y,1);ink(13,y-1,1);ink(13,y-2,1);ink(14,y-2,1)
+ }
+ if(['train','car','bus','taxi','police','truck','firetruck','tractor','bicycle','boat','duck','beach'].includes(key)){
+ for(let i=0;i<16;i++)ink(i,15,(i+f)%6<2?1:6)
+ }
+ put(33,249,4,4,35,0,0,0,44,0,0,0,0,16,0,16,0,0,4);
+ let buf=0,bits=0,data=[];function code(n){buf|=n<<bits;bits+=5;if(bits>=8){data.push(buf&255);bits-=8;buf>>=8}}
+ p.forEach((v,i)=>{if(i%14===0)code(16);code(v)});code(17);if(bits)data.push(buf);put(data.length,...data,0);
+ }
+ put(59);return new Uint8Array(bytes)
+}
+function storyFile(t,seed=0){
+ if(t.file)return t.file;
+ const id=t.id+'|'+(seed%128);
+ if(!storyCache.has(id)){
+ if(storyCache.size>600)storyCache.delete(storyCache.keys().next().value);
+ storyCache.set(id,createIcon(storyGIF(t,seed),t.name+'.gif'))
+ }
+ return storyCache.get(id)
+}
+const titleWords=t=>String(t).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+function scoreWord(text,w){
+ const word=titleWords(w);if(!word)return 0;
+ if(text===word)return 1000+word.length;
+ return (/[\u3400-\u9fff]/.test(word)?text.includes(word):(' '+text+' ').includes(' '+word+' '))?word.length:0
+}
+function curated(title){
+ const text=titleWords(title);let best=0,pick;
+ for(const x of vault.values()){
+ for(const word of [...(x.file?[x.name]:[]),...(x.keys||[])]){
+ const n=scoreWord(text,word);if(n>best){best=n;pick=allThemes.get(x.id)||x}
+ }}
+ return pick
+}
+const songRules=[[/baby shark|鲨鱼宝宝/i,'shark'],[/听我说谢谢你|聽我說謝謝你/,'bouquet'],[/小城夏天/,'beach'],[/你笑起来真好看/,'smile'],[/有你就幸福/,'hug'],[/科目三/,'dance'],[/head.*shoulders/i,'head'],[/wheels.*bus/i,'bus'],[/twinkle.*star/i,'star'],[/happy birthday/i,'birthday'],[/弟子规|弟子規/,'scroll']];
+const preTags=catalogue.flatMap(t=>t.tags.map(w=>[titleWords(w),t])).sort((a,b)=>b[0].length-a[0].length);
+function storySubject(title){
+ for(const [r,key] of songRules)if(r.test(title))return allThemes.get('theme-'+key);
+ const text=titleWords(title);
+ return preTags.find(([w])=>/[\u3400-\u9fff]/.test(w)?text.includes(w):(' '+text+' ').includes(' '+w+' '))?.[1]
+}
+function autoStory(s,chosen){
+ const seed=(hashArt(titleWords(s.title))+37*(s.variant||0))>>>0;
+ const t=chosen||storySubject(s.title)||catalogue[seed%52];
+ return storyFile(t,seed)
+}
+let shelfDB,libraryBusy=false,libPage=0,libURLs=[];
+const libNote=msg=>$('libMsg').textContent=msg;
+function dbShelf(){
+ return new Promise((resolve,reject)=>{
+ const db=indexedDB.open('YotoPersonalIcons318',1);
+ db.onupgradeneeded=()=>db.result.createObjectStore('icons',{keyPath:'id'});
+ db.onerror=()=>reject(db.error);db.onsuccess=()=>resolve(db.result)
+ })
+}
+async function storeShelf(entries){
+ if(!shelfDB)throw Error('Browser storage unavailable. Enable site storage and reopen.');
+ const next=new Map(vault);for(const e of entries)next.set(e.id,e);
+ if(next.size>1000)throw Error('This library holds up to 1,000 saved entries.');
+ await new Promise((resolve,reject)=>{
+ const tx=shelfDB.transaction('icons','readwrite');tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error);
+ for(const entry of entries)tx.objectStore('icons').put(entry)
+ });
+ for(const e of entries)vault.set(e.id,e);
+}
+async function libraryAction(fn){
+ if(libraryBusy||busy)return;
+ libraryBusy=true;$('shelfControls').disabled=true;
+ try{await fn();paintShelf();render()}catch(e){libNote(e.message)}finally{libraryBusy=false;$('shelfControls').disabled=busy}
+}
+function savedEntry(id){
+ const t=allThemes.get(id);return vault.get(id)||{id,name:t.name,keys:[],fav:false}
+}
+function readKeys(t){return [...new Set(t.split(/[,，;；\n]/).map(x=>x.trim()).filter(Boolean))].slice(0,30).map(x=>x.slice(0,100))}
+async function personalFile(f,name){
+ await validateMedia(f);
+ const digest=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
+ const id='gif-'+Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+ return {id,file:f,name:name.slice(0,150)||'Icon',keys:[],fav:false}
+}
+function addMine(s){
+ return libraryAction(async()=>{
+ const entry=await personalFile(outputIcon(s.icon),s.title),old=vault.get(entry.id);
+ if(old){entry.keys=[...new Set([...old.keys,s.title])].slice(-30);entry.name=old.name;entry.fav=old.fav}
+ await storeShelf([entry]);libNote('Saved '+s.title+' on this device.');say('Saved to My Icons · '+s.title)
+ })
+}
+function trackPicker(){
+ const picker=$('libTrack'),prior=picker.value;picker.replaceChildren();
+ songs.forEach((s,i)=>picker.add(new Option((i+1)+'. '+s.title,String(i))));
+ if(prior&&songs[+prior])picker.value=prior;picker.disabled=!songs.length;
+ $('libTarget').textContent=songs.length?'Assign to draft track':'Open a draft to assign icons';
+}
+function paintShelf(reset=false){
+ libURLs.forEach(x=>URL.revokeObjectURL(x));libURLs=[];
+ const grid=$('libGrid');grid.replaceChildren();if(!$('myIcons').open)return;
+ if(reset)libPage=0;
+ const q=titleWords($('libFind').value),scope=$('libScope').value;
+ const items=[...catalogue,...Array.from(vault.values()).filter(x=>x.file)].filter(t=>{
+ const v=vault.get(t.id);
+ return (!scope||scope==='mine'&&t.file||scope==='fav'&&v?.fav||scope===t.category)&&(!q||titleWords([t.name,...(t.tags||[]),...(v?.keys||[])].join(' ')).includes(q))
+ });
+ const pages=Math.max(1,Math.ceil(items.length/12));libPage=Math.min(libPage,pages-1);
+ $('libCount').textContent=items.length+' icons · '+(libPage+1)+' / '+pages;
+ $('libBack').disabled=!libPage;$('libNext').disabled=libPage+1>=pages;
+ for(const t of items.slice(libPage*12,libPage*12+12)){
+ const saved=savedEntry(t.id),card=batchEl(grid,'div'),img=batchEl(card,'img');
+ img.alt=t.name;img.src=URL.createObjectURL(outputIcon(storyFile(t)));libURLs.push(img.src);
+ batchEl(card,'strong',t.name);
+ const fav=batchEl(card,'button',saved.fav?'★ Favourite':'☆ Favourite');
+ fav.setAttribute('aria-pressed',String(saved.fav));
+ fav.onclick=()=>libraryAction(async()=>{await storeShelf([{...saved,fav:!saved.fav}]);libNote('Favourites updated.')});
+ const use=batchEl(card,'button','Use icon');use.disabled=!songs.length;
+ use.onclick=()=>{const s=songs[+$('libTrack').value];if(!s||busy)return;s.icon=storyFile(t);s.mode='shelf';s.shelfName=t.name;render();libNote(t.name+' → '+s.title)};
+ const opts=batchEl(card,'details');batchEl(opts,'summary','Keywords & GIF');
+ const input=batchEl(opts,'textarea');input.value=saved.keys.join(', ');input.placeholder='Aliases, 别名';input.ariaLabel='Keywords for '+t.name;
+ batchEl(opts,'button','Save keywords').onclick=()=>libraryAction(async()=>{await storeShelf([{...saved,keys:readKeys(input.value)}]);libNote('Saved keywords for '+t.name)});
+ batchEl(opts,'button','Save GIF').onclick=()=>saveBlob(outputIcon(storyFile(t)),safeName(t.name)+'.gif')
+ }
+}
+$('myIcons').ontoggle=()=>paintShelf();
+$('libFind').oninput=$('libScope').onchange=()=>paintShelf(true);
+$('libBack').onclick=()=>{libPage--;paintShelf()};$('libNext').onclick=()=>{libPage++;paintShelf()};
+for(const cat of new Set(catalogue.map(x=>x.category)))$('libScope').add(new Option(cat,cat));
+$('libBackup').onclick=()=>libraryAction(async()=>{
+ const files=new Map(),entries=[];
+ for(const {file,...record} of vault.values()){
+ if(file){record.path=record.id+'.gif';files.set(record.path,file)}
+ entries.push(record)
+ }
+ if(!entries.length)throw Error('Save a GIF, favourite or keyword first.');
+ files.set('my-icons.json',jsonFile({version:1,entries}));
+ saveBlob(await zipLocal(files),'My-Icons.zip');libNote('Backup requested. Built-in illustrations are already bundled with the uploader.')
+});
+$('libFiles').onchange=()=>libraryAction(async()=>{
+ const selected=Array.from($('libFiles').files);$('libFiles').value='';
+ const incoming=new Map();
+ for(const f of selected){
+ const files=/\.zip$/i.test(f.name)?await unzip(f,true):[f];
+ const manifest=files.find(x=>x.name==='my-icons.json');
+ const gifs=files.filter(x=>/\.gif$/i.test(x.name));
+ if(manifest){
+ const data=JSON.parse(await manifest.text());
+ if(data.version!==1||!Array.isArray(data.entries)||data.entries.length>1000)throw Error('Invalid My Icons backup.');
+ for(const e of data.entries){
+ let entry;
+ if(allThemes.has(e.id))entry={id:e.id,name:allThemes.get(e.id).name};
+ else{
+ const gif=gifs.find(x=>x.name===e.id+'.gif');if(!gif)throw Error('Incomplete backup.');
+ entry=await personalFile(gif,String(e.name||'Icon'));if(entry.id!==e.id)throw Error('GIF checksum mismatch.')
+ }
+ incoming.set(e.id,{...entry,fav:e.fav===true,keys:readKeys(Array.isArray(e.keys)?e.keys.join(','):'')})
+ }
+ }else for(const gif of gifs){
+ const entry=await personalFile(gif,clean(gif.name)),old=incoming.get(entry.id)||vault.get(entry.id);
+ incoming.set(entry.id,old?{...old,keys:[...new Set([...old.keys,entry.name])].slice(-30)}:entry)
+ }
+ }
+ if(!incoming.size)throw Error('No 16 × 16 GIFs or backup entries found.');
+ if(!confirm('Merge '+incoming.size+' entries into My Icons? Matching entries use the imported favourites and keywords.'))return;
+ await storeShelf([...incoming.values()]);$('libScope').value='';$('libFind').value='';libPage=0;libNote('Merged '+incoming.size+' entries. Choose Personal GIFs to see imports.')
+});
+async function loadShelf(){
+ try{
+ shelfDB=await dbShelf();
+ const records=await new Promise((resolve,reject)=>{const r=shelfDB.transaction('icons').objectStore('icons').getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
+ for(const x of records){if(x.file)await validateMedia(x.file);vault.set(x.id,x)}
+ paintShelf();if(!busy)render()
+ }catch{libNote('Saved icons unavailable. Check site storage in this browser. Built-ins still work.')}
+}
+
 function match(s){
  const style=$('stylePick').value;
  if(style==='M')return asset('M'+$('logoPick').value);
 
  const k=norm(s.title),a=icons.filter(i=>norm(clean(i.name))===k||stem(i.name)===stem(s.file.name));
  if(a.length)return a.at(-1);
+ const personal=curated(s.title);
+ if(personal?.file)return personal.file;
+ if(style==='T'||personal)return autoStory(s,personal);
  const chinese=[/猴/,/星星|小星|星光|夏天|闪亮|閃亮/,/小狗|狗狗|汪汪/,/划船|小船|小舟/,/鸭|鴨/,/丛林|叢林|狮子|獅子/,/宝宝|寶寶|孩子|小朋友|跳舞|科目三|笑起来|笑起來/,/巴士|公交车|公車|公共汽车/,/睡觉|睡覺|晚安|摇篮|搖籃|床上/,/手指|指头|指頭/,/爱你|愛你|幸福|谢谢|謝謝|爱心|愛心|粉红|粉紅/,/圣诞|聖誕/];
  const theme=themes.find((x,i)=>x[1].test(s.title)||chinese[i].test(s.title));if(!theme && ['H','S'].includes(style)){
  const seed=Array.from(k).reduce((n,c)=>(31*n+c.codePointAt(0))>>>0,0);
@@ -1217,6 +1588,7 @@ function saveBlob(blob,name){const a=document.createElement('a');a.href=URL.crea
 $('missing').onclick=()=>{const titles=[...new Set(studioTracks().filter(s=>songs.length?!s.icon:!match(s)).map(s=>s.title))];saveBlob(new Blob([JSON.stringify({style:$('stylePick').selectedOptions[0].text,motion:motion.value,request:motion.value==='still'?'Create a ZIP of transparent or scenic single-frame 16x16 GIFs matching the selected style, named after the song titles.':'Create a ZIP of original Storybook pixel art GIFs for these song titles. Use each title as filename with .gif, omit unsafe punctuation. 16x16, 6 full frames, 350 ms each, loop forever, under 2000 bytes. Fixed scenic backgrounds, subtle motion.',titles},null,2)]),'Missing-icons.json')};
 $('search').oninput=()=>{for(const li of $('tracks').children)li.hidden=!li.dataset.query.includes($('search').value.toLowerCase())};
 function render(){
+ trackPicker();paintShelf();
  previews.forEach(u=>URL.revokeObjectURL(u));previews=[];$('tracks').replaceChildren();
  const seen=new Set();let missing=0;
  const visible=studioTracks();studioSources();
@@ -1239,8 +1611,15 @@ function render(){
  if(s.icon){const img=el('img');img.src=URL.createObjectURL(outputIcon(s.icon));previews.push(img.src);img.alt=s.icon.name}
  const sel=el('select');sel.ariaLabel='Icon';sel.add(new Option('Automatic','auto'));sel.add(new Option('Yoto default','none'));
  for(const [name,,kind] of themes)for(const prefix of ['H','S'])sel.add(new Option((prefix==='H'?'Head · ':'Square · ')+name,prefix+kind));for(const key of logos)sel.add(new Option('Logo · '+key,'M'+key));icons.forEach((f,j)=>sel.add(new Option(f.name,String(j))));
+ if(s.mode==='shelf')sel.add(new Option('My Icons · '+s.shelfName,'shelf'));
  sel.value=s.mode==='logo'?s.logo:s.mode==='manual'?String(icons.indexOf(s.icon)):s.mode;sel.disabled=busy;
- sel.onchange=()=>{if(/^[MHS]/.test(sel.value)){s.mode='logo';s.logo=sel.value;s.icon=asset(s.logo);render();return} s.mode=['auto','none'].includes(sel.value)?sel.value:'manual';s.icon=s.mode==='manual'?icons[+sel.value]:null;render()};
+ sel.onchange=()=>{if(sel.value==='shelf')return;if(/^[MHS]/.test(sel.value)){s.mode='logo';s.logo=sel.value;s.icon=asset(s.logo);render();return} s.mode=['auto','none'].includes(sel.value)?sel.value:'manual';s.icon=s.mode==='manual'?icons[+sel.value]:null;render()};
+ btn('Choose icon',()=>{$('myIcons').open=true;$('libTrack').value=String(i);paintShelf();$('myIcons').scrollIntoView()});
+ if(s.icon)btn('Save to My Icons',()=>addMine(s));
+ if(s.mode==='auto'&&pick.value==='T'&&s.icon&&!icons.includes(s.icon)&&!curated(s.title)?.file){
+ if(!storySubject(s.title)&&!curated(s.title))el('small','Animal suggestion · no title match');
+ btn('Another scene',()=>{s.variant=(s.variant||0)+1;render()})
+ }
  if(s.mode==='auto'&&s.icon&&[...cache].some(([k,v])=>v===s.icon&&!bank[k]))btn('Change sky',()=>{s.variant=s.variant?0:1;render()});
  if(s.icon)btn('Save GIF',()=>saveBlob(outputIcon(s.icon),s.file.name.replace(/\.mp3$/i,'.gif')));
  if(s.converted)btn('Save MP3',()=>saveBlob(s.file,s.file.name));el('br');btn('Play',()=>{const player=$('listen');player.pause();URL.revokeObjectURL(player.src);player.src=URL.createObjectURL(s.file);player.play().catch(()=>say('Cannot play this audio.'))});
@@ -1250,7 +1629,7 @@ function render(){
  sample(visible);$('totals').textContent=visible.length?visible.length+(songs.length?' draft tracks':' prepared tracks')+' · '+missing+' missing icons':'No tracks yet. Prepare recordings or choose MP3s above.';
  $('missing').disabled=busy||!missing;$('search').oninput();controls()
 }
-async function unzip(f){if(f.size>LIMIT||f.size<22)throw Error('ZIP size unsupported');const b=new Uint8Array(await f.arrayBuffer()),v=new DataView(b.buffer);let e=b.length-22;while(e>=Math.max(0,b.length-65557)){if(v.getUint32(e,true)===0x06054b50&&e+22+v.getUint16(e+20,true)===b.length)break;e--}if(e<Math.max(0,b.length-65557))throw Error('Invalid ZIP');let p=v.getUint32(e+16,true),n=v.getUint16(e+10,true),total=0,out=[];if(n>500||v.getUint16(e+4,true)||v.getUint16(e+6,true))throw Error('Unsupported ZIP');for(let i=0;i<n;i++){if(p+46>e||v.getUint32(p,true)!==0x02014b50)throw Error('Invalid directory');const flags=v.getUint16(p+8,true),method=v.getUint16(p+10,true),size=v.getUint32(p+20,true),raw=v.getUint32(p+24,true),nl=v.getUint16(p+28,true),xl=v.getUint16(p+30,true),cl=v.getUint16(p+32,true),off=v.getUint32(p+42,true);if(p+46+nl+xl+cl>e)throw Error('Invalid entry');const pathName=new TextDecoder().decode(b.slice(p+46,p+46+nl)),name=pathName.split('/').pop();p+=46+nl+xl+cl;if(pathName.startsWith('originals/'))continue;if((!/\.(mp3|gif)$/i.test(name)&&!/^cover\.(jpe?g|png|webp)$/i.test(name)&&name!=='playlist.json')||name.startsWith('._'))continue;if(name==='playlist.json'&&raw>65536)throw Error('Manifest too large');if(/^cover\./i.test(name)&&raw>8*1024*1024)throw Error('ZIP cover too large');total+=raw;if(total>LIMIT||flags&1||off+30>b.length||v.getUint32(off,true)!==0x04034b50)throw Error('Unsupported ZIP entry');const start=off+30+v.getUint16(off+26,true)+v.getUint16(off+28,true);if(start+size>e)throw Error('Invalid ZIP data');let data=b.slice(start,start+size);if(method===8){const reader=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();let chunks=[],len=0;try{while(true){const r=await reader.read();if(r.done)break;len+=r.value.length;if(len>raw||len>LIMIT)throw Error('ZIP expansion limit exceeded');chunks.push(r.value)}}finally{await reader.cancel()}data=new Blob(chunks)}else if(method!==0)throw Error('Unsupported compression');if((data.size??data.length)!==raw)throw Error('ZIP size mismatch');out.push(new File([data],name,{type:/\.gif$/i.test(name)?'image/gif':'audio/mpeg'}))}return out}
+async function unzip(f,library=false){if(f.size>LIMIT||f.size<22)throw Error('ZIP size unsupported');const b=new Uint8Array(await f.arrayBuffer()),v=new DataView(b.buffer);let e=b.length-22;while(e>=Math.max(0,b.length-65557)){if(v.getUint32(e,true)===0x06054b50&&e+22+v.getUint16(e+20,true)===b.length)break;e--}if(e<Math.max(0,b.length-65557))throw Error('Invalid ZIP');let p=v.getUint32(e+16,true),n=v.getUint16(e+10,true),total=0,out=[];if(n>(library?1001:500)||v.getUint16(e+4,true)||v.getUint16(e+6,true))throw Error('Unsupported ZIP');for(let i=0;i<n;i++){if(p+46>e||v.getUint32(p,true)!==0x02014b50)throw Error('Invalid directory');const flags=v.getUint16(p+8,true),method=v.getUint16(p+10,true),size=v.getUint32(p+20,true),raw=v.getUint32(p+24,true),nl=v.getUint16(p+28,true),xl=v.getUint16(p+30,true),cl=v.getUint16(p+32,true),off=v.getUint32(p+42,true);if(p+46+nl+xl+cl>e)throw Error('Invalid entry');const pathName=new TextDecoder().decode(b.slice(p+46,p+46+nl)),name=pathName.split('/').pop();p+=46+nl+xl+cl;if(pathName.startsWith('originals/'))continue;if(library){if(name!=='my-icons.json'&&!/\.gif$/i.test(name)||name.startsWith('._'))continue;if(raw>(name==='my-icons.json'?16000000:65536))throw Error('Icon entry too large')}else if((!/\.(mp3|gif)$/i.test(name)&&!/^cover\.(jpe?g|png|webp)$/i.test(name)&&name!=='playlist.json')||name.startsWith('._'))continue;if(name==='playlist.json'&&raw>65536)throw Error('Manifest too large');if(/^cover\./i.test(name)&&raw>8*1024*1024)throw Error('ZIP cover too large');total+=raw;if(total>LIMIT||flags&1||off+30>b.length||v.getUint32(off,true)!==0x04034b50)throw Error('Unsupported ZIP entry');const start=off+30+v.getUint16(off+26,true)+v.getUint16(off+28,true);if(start+size>e)throw Error('Invalid ZIP data');let data=b.slice(start,start+size);if(method===8){const reader=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();let chunks=[],len=0;try{while(true){const r=await reader.read();if(r.done)break;len+=r.value.length;if(len>raw||len>LIMIT)throw Error('ZIP expansion limit exceeded');chunks.push(r.value)}}finally{await reader.cancel()}data=new Blob(chunks)}else if(method!==0)throw Error('Unsupported compression');if((data.size??data.length)!==raw)throw Error('ZIP size mismatch');out.push(new File([data],name,{type:/\.gif$/i.test(name)?'image/gif':'audio/mpeg'}))}return out}
 async function validateMedia(x){if(!x.size)throw Error('Empty file');if(/\.gif$/i.test(x.name)){const b=new Uint8Array(await x.slice(0,10).arrayBuffer());if(x.size>65536||b.length!==10||!/^GIF8[79]a$/.test(String.fromCharCode(...b.slice(0,6)))||b[6]!==16||b[7]||b[8]!==16||b[9])throw Error('GIF must be 16 × 16 and at most 64 KB');rememberStill(x,new Uint8Array(await x.arrayBuffer()))}else if(!/\.mp3$/i.test(x.name)&&!/^cover\.(jpe?g|png|webp)$/i.test(x.name)&&x.name!=='playlist.json')throw Error('Unsupported file')}
 function parsePackage(m,all){if(!m||m.version!==1||typeof m.title!=='string'||!m.title.trim()||m.title.length>150||!Array.isArray(m.tracks)||!m.tracks.length||m.tracks.length>150)throw Error('Invalid playlist manifest');const files=new Map();for(const f of all){if(files.has(f.name))throw Error('Duplicate package filename');files.set(f.name,f)}const seen=new Set(),tracks=m.tracks.map(t=>{if(!t||typeof t.audio!=='string'||!/\.mp3$/i.test(t.audio)||!files.has(t.audio)||seen.has(t.audio))throw Error('Missing or duplicate track audio');seen.add(t.audio);if(t.icon!=null&&(typeof t.icon!=='string'||!/\.gif$/i.test(t.icon)||!files.has(t.icon)))throw Error('Missing track icon');if(t.title!=null&&(typeof t.title!=='string'||!t.title.trim()||t.title.length>150))throw Error('Invalid track title');return {file:files.get(t.audio),icon:t.icon?files.get(t.icon):null,title:t.title||t.audio.replace(/\.mp3$/i,'')}});if(all.filter(f=>/\.mp3$/i.test(f.name)).length!==tracks.length)throw Error('Unlisted audio in package');let cover=null;if(m.cover!=null){if(typeof m.cover!=='string'||!/^cover\.(jpe?g|png|webp)$/i.test(m.cover)||!files.has(m.cover))throw Error('Missing package cover');cover=files.get(m.cover)}return {title:m.title.trim(),tracks,cover}}
 $('files').onchange=async()=>{busy=true;render();try{const selected=Array.from($('files').files);let all=[],total=0;for(const f of selected){const batch=/\.zip$/i.test(f.name)?await unzip(f):[f];for(const x of batch){total+=x.size;if(total>LIMIT||all.length>=302)throw Error('Import limit exceeded');await validateMedia(x);all.push(x)}}const manifests=all.filter(f=>f.name==='playlist.json');if(manifests.length){if(manifests.length!==1||selected.length!==1||!/\.zip$/i.test(selected[0].name)||manifests[0].size>65536)throw Error('Choose one complete playlist ZIP');const pack=parsePackage(JSON.parse(await manifests[0].text()),all);if((songs.length||icons.length||coverEnabled||$('title').value.trim())&&!confirm('Replace the current draft with this playlist package?'))return;const bitmap=pack.cover?await decodeCover(pack.cover):null;resetCover();edition=Math.floor(Math.random()*4294967296);coverBitmap=bitmap;styleCover.value=bitmap?"custom":"0";applied.cover=styleCover.value;coverEnabled=!!bitmap;drawCover();songs=pack.tracks;icons=all.filter(f=>/\.gif$/i.test(f.name));$('title').value=pack.title;if(!bitmap){styleCover.value='0';showArt()}else drawCover();say('Playlist package ready: '+songs.length+' songs. Review title, order, icons and cover, then tap Create playlist.')}else{const existing=[...songs.map(s=>s.file),...icons];if(total+existing.reduce((a,f)=>a+f.size,0)>LIMIT||all.length+existing.length>200)throw Error('Import limit exceeded');const covers=all.filter(f=>/^cover\.(jpe?g|png|webp)$/i.test(f.name));if(covers.length>1)throw Error('ZIP contains multiple covers');if(covers.length&&!coverEnabled)await setCover(covers[0]);icons.push(...all.filter(f=>/\.gif$/i.test(f.name)));songs.push(...all.filter(f=>/\.mp3$/i.test(f.name)).map(file=>({file,icon:null})));if(songs.length&&!coverEnabled&&!suppressArt)showArt();say('Imported '+songs.length+' songs. Review order and icons.')}}catch(e){say('Import stopped: '+e.message)}finally{busy=false;$('files').value='';render()}};
@@ -1945,6 +2324,6 @@ async function inspectCard(id){
 }
 $('inspectGroup').onclick=()=>inspectCard($('groupList').value);
 $('inspectId').onclick=()=>inspectCard($('cardInput').value.trim());
-render();
+render();loadShelf();
 if(location.protocol==='file:'){$('checkHelp').textContent='Local preview only. Sign-in requires the registered hosted address. No account is connected.';$('login').parentElement.hidden=true;$('status').textContent='Local preview · Try MP3s and save GIFs here. Yoto sign-in requires hosting at your registered address.'}else callback().catch(e=>{$('loginNote').textContent=e.message;say(e.message)}).finally(controls);setInterval(controls,1000);
 </script></body></html>

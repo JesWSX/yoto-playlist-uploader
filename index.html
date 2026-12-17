@@ -13,7 +13,7 @@
 #tryTitle{overflow-wrap:anywhere}#tryCanvas{width:38%;height:auto;border-radius:8px}
 #tryOn img{width:32px;height:32px;margin:2px;background:#e8e4eb;border-radius:4px}
 #tryOn .trackTry img{width:48px;height:48px}.trackTry{border-bottom:1px solid #eadfda}
-#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.15.2 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
+#tryOn label{display:block}#tryOn [hidden]{display:none!important}</style></head><body><h1>♫ My Yoto Uploader</h1><p>Little songs, happy memories · Version 3.16 · Icon studio</p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><section><h2>My Yoto Library</h2>
 <details open id="sharedPanel"><summary>Shared with me · Find a playlist</summary>
 <p id="checkHelp">Sign in for read-only checks before scanning. Use a linked Make Your Own card and Chrome on Android. No group needed.</p>
 <fieldset id="checkPanel"><legend>Read a card</legend>
@@ -49,7 +49,9 @@
 <header><strong id="previewHeading">Playlist preview</strong><button id="cancelTry">Cancel</button></header>
 <h3 id="tryTitle"></h3>
 <div id="chosen"><canvas id="tryCanvas" width="638" height="1011"></canvas><div><b id="summaryTry"></b><div id="firstTry"></div><small id="countsTry"></small></div></div>
-<h3>Cover</h3><div class="gridTry" id="coversTry"></div>
+<div id="tryType" style="margin:1em 0"><label>Title font size · <output id="tryPx">Auto</output><input style="display:block;width:100%;padding:0;min-height:36px" id="trySize" type="range" min="20" max="180" value="96"></label>
+<label>Title position <select id="tryPos"><option value="auto">Style default</option><option value="top">Top</option><option value="middle">Centre</option><option value="bottom">Bottom</option></select></label>
+<button type="button" id="tryReset">Auto fit</button><small style="display:block">Long titles wrap and shrink to fit the artwork.</small></div><h3>Cover</h3><div class="gridTry" id="coversTry"></div>
 <section id="variants"><h3>Four cover ideas</h3><div id="paperTools" hidden><label>Paper scene <select id="paperPick"><option value="-1">Original paper collection</option><option value="0">Christmas Songs</option><option value="1">弟子规</option><option value="2">Five Little Monkeys</option><option value="3">Sing Along with Caitie</option><option value="4">Under the Sea</option><option value="5">Bedtime Stories</option><option value="6">Dinosaur Adventures</option><option value="7">Nursery Rhymes</option><option value="8">唐诗三百首</option><option value="9">The Solar System</option></select></label><button id="rematch">Match title again</button><small id="paperMsg"></small><label id="subWrap">Optional subtitle<input id="paperSub" type="text" maxlength="65"></label></div><div class="gridTry" id="alternatives"></div><button id="newBatch">Generate again</button>
 <select id="tone" aria-label="Palette"><option value="0">Natural</option><option value="1">Warm</option><option value="2">Cool</option><option value="3">Rose</option></select>
 <label>Cover title<input id="draftTitle" type="text" maxlength="100"></label><button id="keepText">Update title, keep artwork</button>
@@ -62,7 +64,9 @@
 <h3 id="tryListTitle">Track preview</h3><div id="tryList"></div>
 <footer><small role="status" id="tryNote">Only the draft changes. Upload is separate.</small><button id="applyTry">Apply to playlist</button></footer>
 </dialog>
-<fieldset id="coverPanel"><legend>Cover studio</legend><label>Cover style <select id="artStyle"><option value="0">国风 · Jade and gold</option><option value="1">Japanese Kawaii</option><option value="2">Pastel Storybook</option><option value="3">Colourful Cartoon</option><option value="4">Pixel Art</option><option value="5">Minimalist Typography</option><option value="6">Layered Paper Storybook</option><option value="7">Classic Fairy Tale</option><option value="custom">Custom Upload</option></select></label><div id="photoTools" hidden><label>Choose or replace photo <input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp"></label><label>Layout <select id="coverMode"><option value="crop">Fill / crop</option><option value="fit">Fit entire photo</option><option value="design">Pastel designer</option></select></label><label>Background <select id="coverColor"><option value="#f9e2dc">Peach</option><option value="#dceee4">Mint</option><option value="#e9def5">Lavender</option><option value="#f9efc9">Butter yellow</option></select></label><label>Decoration <select id="coverDecor"><option value="notes">Music notes</option><option value="stars">Stars</option><option value="none">None</option></select></label><label>Zoom <input id="coverZoom" type="range" min="1" max="3" step="0.05" value="1"></label><label>Horizontal position <input id="coverX" type="range" min="-1" max="1" step="0.05" value="0"></label><label>Vertical position <input id="coverY" type="range" min="-1" max="1" step="0.05" value="0"></label></div><label>Cover title <input id="coverTitle" type="text" maxlength="100" placeholder="Uses playlist name if blank"></label><button id="designCover">Preview cover</button><button id="saveArt">Save JPG</button><button id="removeCover">Remove cover</button><canvas id="coverCanvas" width="638" height="1011" hidden style="width:190px;max-width:100%;height:auto;border-radius:12px;display:block"></canvas><p id="coverStatus" role="status">No cover selected.</p><small>Photos are processed locally. Uploaded artwork may be accessible by media URL; avoid sensitive photos.</small></fieldset><fieldset id="splitter" style="min-width:0"><legend>From one recording</legend>
+<fieldset id="coverPanel"><legend>Cover studio</legend><label>Cover style <select id="artStyle"><option value="0">国风 · Jade and gold</option><option value="1">Japanese Kawaii</option><option value="2">Pastel Storybook</option><option value="3">Colourful Cartoon</option><option value="4">Pixel Art</option><option value="5">Minimalist Typography</option><option value="6">Layered Paper Storybook</option><option value="7">Classic Fairy Tale</option><option value="custom">Custom Upload</option></select></label><div id="photoTools" hidden><label>Choose or replace photo <input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp"></label><label>Layout <select id="coverMode"><option value="crop">Fill / crop</option><option value="fit">Fit entire photo</option><option value="design">Pastel designer</option></select></label><label>Background <select id="coverColor"><option value="#f9e2dc">Peach</option><option value="#dceee4">Mint</option><option value="#e9def5">Lavender</option><option value="#f9efc9">Butter yellow</option></select></label><label>Decoration <select id="coverDecor"><option value="notes">Music notes</option><option value="stars">Stars</option><option value="none">None</option></select></label><label>Zoom <input id="coverZoom" type="range" min="1" max="3" step="0.05" value="1"></label><label>Horizontal position <input id="coverX" type="range" min="-1" max="1" step="0.05" value="0"></label><label>Vertical position <input id="coverY" type="range" min="-1" max="1" step="0.05" value="0"></label></div><label>Cover title <input id="coverTitle" type="text" maxlength="100" placeholder="Uses playlist name if blank"></label><div id="liveType" style="margin:1em 0"><label>Title font size · <output id="livePx">Auto</output><input style="display:block;width:100%;padding:0;min-height:36px" id="liveSize" type="range" min="20" max="180" value="96"></label>
+<label>Title position <select id="livePos"><option value="auto">Style default</option><option value="top">Top</option><option value="middle">Centre</option><option value="bottom">Bottom</option></select></label>
+<button type="button" id="liveReset">Auto fit</button><small style="display:block">Long titles wrap and shrink to fit the artwork.</small></div><button id="designCover">Preview cover</button><button id="saveArt">Save JPG</button><button id="removeCover">Remove cover</button><canvas id="coverCanvas" width="638" height="1011" hidden style="width:190px;max-width:100%;height:auto;border-radius:12px;display:block"></canvas><p id="coverStatus" role="status">No cover selected.</p><small>Photos are processed locally. Uploaded artwork may be accessible by media URL; avoid sensitive photos.</small></fieldset><fieldset id="splitter" style="min-width:0"><legend>From one recording</legend>
 <p>Use a recording you own or have permission to convert. The YouTube link opens the video so you can check its chapters. Audio comes from the file you select.</p>
 <label>Reference link (optional)<input id="sourceLink" type="text" placeholder="https://youtu.be/…"></label>
 <a id="watch" target="_blank" rel="noopener noreferrer">Open video for chapters ↗</a>
@@ -901,7 +905,7 @@ $('title').oninput=()=>{controls();drawCover()};
 const styleCover=$('artStyle'),sheet=new Image();
 function customMode(){return styleCover.value==='custom'}
 function syncArt(){
- $('photoTools').hidden=!customMode();
+ $('liveType').hidden=customMode(); $('photoTools').hidden=!customMode();
  $('saveArt').disabled=!coverEnabled||(customMode()?!coverBitmap:(!sheet.naturalWidth||!extraArt.naturalWidth||(Number(styleCover.value)>=6&&!jacket.naturalWidth||styleCover.value==="6"&&paperMissing())));
 }
 function showArt(){
@@ -936,39 +940,15 @@ function paperIndex(title){return paperScenes.findIndex(x=>x[1].test(title))}
 function paperMissing(){return paperSheets.some(x=>!x.naturalWidth)}
 function renderPaper(g,a,title){
  const id=a.paper,[name,,left,right,top,bottom,cut]=paperScenes[id],im=paperSheets[id<5?0:1];
- const dark=[5,8,9].includes(id),sky=['#faedd5','#f7ead4','#ffe6bb','#faead6','#d3ebe8','#343558','#fcf2d7','#fff0dc','#0b4749','#0b3049'][id];
- const sub=a.sub||'',mode=a.scene;
- g.save();
- if(mode===0&&title===name&&!sub){
- g.drawImage(im,left,top,right-left,bottom-top,0,0,638,1011);
- }else{
- const split=Math.round((cut-top)*1011/(bottom-top));
- g.fillStyle=sky;g.fillRect(0,0,638,1011);
- g.save();if(mode===2){g.translate(638,0);g.scale(-1,1)}
- const trim=mode===1?12:0;
- g.drawImage(im,left+trim,cut,right-left-trim*2,bottom-cut,0,split,638,1011-split);
+ const dark=[5,8,9].includes(id),mode=a.scene;
+ g.save();g.save();
+ if(mode===2){g.translate(638,0);g.scale(-1,1)}
+ const w=right-left,h=bottom-cut,crop=Math.min(w,h*638/1011);
+ g.drawImage(im,left+(w-crop)/2,cut,crop,h,0,0,638,1011);
  g.restore();
- const fade=g.createLinearGradient(0,split,0,split+45);fade.addColorStop(0,sky);fade.addColorStop(1,sky+'00');g.fillStyle=fade;g.fillRect(0,split,638,46);
- const ink=dark?'#ffdf94':['#16503b','#104e47','#80321a','#9a3327','#104464'][id%5];
- const y=mode===3?1011-split:0;
- if(mode===3){g.drawImage(im,left,cut,right-left,bottom-cut,0,0,638,y);g.fillStyle=sky;g.fillRect(0,y,638,split)}
- g.fillStyle=ink;g.textAlign='center';g.textBaseline='middle';
- const height=split-(sub?65:30),width=mode===1?510:560;
- for(let size=100;size>=16;size-=2){
- g.font=(mode===2?'italic ':'')+'bold '+size+'px Georgia,"Noto Serif CJK SC",serif';
- const lines=[];let row='';
- for(const token of title.match(/[A-Za-z0-9’'-]+|./gu)||[]){
- if(row.trim()&&g.measureText(row+token).width>width){lines.push(row.trim());row=''}
- row+=token}
- if(row.trim())lines.push(row.trim());
- if(size>16&&(lines.length*size*1.1>height||lines.some(l=>g.measureText(l).width>width)))continue;
- lines.forEach((l,n)=>g.fillText(l,319,y+height/2+14+(n-(lines.length-1)/2)*Math.min(size*1.1,height/lines.length),width));break
- }
- if(sub){g.font='28px system-ui';g.fillText(sub,319,y+split-25,550)}
- if(mode===1){g.strokeStyle=ink;g.lineWidth=2;g.strokeRect(19,y+8,600,split-16)}
- }
+ if(mode===1){g.strokeStyle='#fff4d5';g.lineWidth=3;g.strokeRect(19,19,600,973)}
  if(a.palette){g.globalCompositeOperation='soft-light';g.fillStyle=['','#ffaf62','#65bfff','#dc83c7'][a.palette];g.fillRect(0,0,638,1011)}
- g.restore();$('coverStatus').textContent='Layered paper · 638 × 1011 pixels'
+ g.restore();overlay(g,6,title,mode===3?820:183,a.sub||'',dark?'#ffdf94':'#194536');$('coverStatus').textContent='Layered paper · 638 × 1011 pixels'
 }
 paperSheets[0].onload=function(){URL.revokeObjectURL(this.src);drawCover();if(pending)paintTry()};
  paperSheets[0].src='./v3/paper-a.webp';
@@ -1025,54 +1005,44 @@ function paintArt(g){
  if(i===6&&paperScenes[painting(i).paper])return renderPaper(g,painting(i),title);
  g.save();g.imageSmoothingEnabled=i!==4;
  sceneArt(g,i);
- g.textAlign='center';g.textBaseline='middle';
- if(i>=6){
- const classic=i===7,limit=classic?493:545,area=classic?225:175;
- g.fillStyle=classic?'#ffefd4':'#154b39';
- for(let size=classic?98:96;size>=14;size-=2){
- g.font=(classic?'500 ':'bold ')+size+'px Georgia,"Noto Serif CJK SC",serif';
- const lines=[];let row='';
- for(const word of title.match(/[a-zA-Z0-9’'-]+|./gu)||[]){
- if(row&&g.measureText(row+word).width>limit){lines.push(row.trim());row=''}
- row+=word
- }
- if(row.trim())lines.push(row.trim());
- if(size>14&&(lines.length*size*1.1>area||lines.some(l=>g.measureText(l).width>limit)))continue;
- lines.forEach((line,n)=>g.fillText(line,319,(classic?440:119)+(n-(lines.length-1)/2)*size*1.1,limit));break
- }
- g.restore();$('coverStatus').textContent='Cover ready · 638 × 1011 pixels';return
- }
- const family=i===4?'monospace':i===1||i===3?'system-ui':'"Kaiti SC","STKaiti","Noto Serif CJK SC",serif';
- const chars=Array.from(title);
- g.fillStyle=['#ffdc82','#733321','#214d36','#fff075','#fff4c4','#271e18'][i];
- g.strokeStyle=['#284f47','#ffeedd','#fffbe4','#942313','#053372','#271e18'][i];
- g.lineJoin='round';g.lineWidth=i===0?2:6;
- if(i===5&&chars.length<=8&&/^[一-鿿]+$/.test(title)){
- const step=Math.min(190,740/chars.length);g.font='bold '+Math.floor(step*.86)+'px '+family;
- chars.forEach((v,k)=>g.fillText(v,292,490+(k-(chars.length-1)/2)*step))
- }else{
- let size=[145,112,112,106,103,115][i],lines=[],width=i===3?415:550;
- for(;size>=16;size-=2){
- g.font='bold '+size+'px '+family;let line='';lines=[];
- for(const token of title.match(/[a-zA-Z0-9’'-]+|./gu)||[]){
- if(line&&g.measureText(line+token).width>width){lines.push(line.trim());line=''}
- line+=token
- }
- if(line.trim())lines.push(line.trim());
- if(lines.length*size*1.15<=(i===5?510:230)&&lines.every(l=>g.measureText(l).width<=width))break
- }
- const step=Math.min(size*1.15,(i===5?500:230)/lines.length);
- lines.forEach((l,k)=>{const y=(painting(i).scene===0?[167,210,197,183,132,490][i]:i===5?385:143)+(k-(lines.length-1)/2)*step;
- if(i!==5)g.strokeText(l,319,y,width);g.fillText(l,319,y,width)})
- }
+ overlay(g,i,title,i===7?440:i===5?490:185);
  g.restore();$('coverStatus').textContent='Cover ready · 638 × 1011 pixels'
+}
+function overlay(g,i,title,y,sub='',ink){
+ const v=pending||typePrefs,vertical=i===5&&/^[一-鿿]{1,8}$/.test(title);
+ const family=i===4?'monospace':i===1||i===3?'system-ui':'Georgia,"Kaiti SC","Noto Serif CJK SC",serif';
+ const font=n=>(i===7?'500 ':'bold ')+n+'px '+family;
+ const width=i===7?500:550,limit=vertical?890:sub?600:675;
+ let size=v.size||(vertical?Math.floor(740/title.length*.86):[130,112,112,106,103,115,100,98][i]),lines;
+ for(;size>=8;size--){
+ g.font=font(size);lines=[];let row='';
+ for(const word of title.match(/[A-Za-z0-9’'-]+|./gu)||[]){
+ if(vertical){lines.push(word);continue}
+ if(row.trim()&&g.measureText(row+word).width>width){lines.push(row.trim());row=''}
+ for(const ch of word){
+ if(row&&g.measureText(row+ch).width>width){lines.push(row.trim());row=''}
+ if(row||ch.trim())row+=ch
+ }}
+ if(row.trim())lines.push(row.trim());
+ if(lines.length*size*1.18<=limit)break
+ }
+ const step=size*1.18,half=lines.length*step/2;
+ const mid=Math.max(half+40,Math.min(971-half-(sub?55:0),({top:135,middle:505,bottom:876})[v.pos]||y));
+ g.save();g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+ g.fillStyle=ink||['#ffdc82','#733321','#214d36','#fff075','#fff4c4','#271e18','#154b39','#ffefd4'][i];
+ g.strokeStyle=ink==='#ffdf94'||[0,3,4,7].includes(i)?'rgba(23,18,35,.78)':'rgba(255,248,228,.9)';
+ g.shadowColor=g.strokeStyle;g.shadowBlur=8;
+ function draw(t,cy,n){g.font=font(n);g.lineWidth=Math.max(2,n*.055);g.strokeText(t,319,cy,width);g.fillText(t,319,cy,width)}
+ lines.forEach((l,k)=>draw(l,mid+(k-(lines.length-1)/2)*step,size));
+ if(sub)draw(sub,mid+half+24,30);
+ g.restore()
 }
 sheet.onload=()=>{URL.revokeObjectURL(sheet.src);drawCover()};
 sheet.onerror=()=>{$('coverStatus').textContent='Artwork unavailable. Select Custom Upload.'};
 sheet.src='./v3/classic.webp';
 syncArt();
 
-function resetCover(){design=null;suppressArt=false;coverGeneration++;coverBitmap?.close();coverBitmap=null;coverEnabled=false;$('coverFile').value='';$('coverTitle').value='';$('coverMode').value='crop';$('coverZoom').value='1';$('coverX').value='0';$('coverY').value='0';drawCover()}
+function resetCover(){typePrefs={size:0,pos:'auto'};typeUI('live',typePrefs);design=null;suppressArt=false;coverGeneration++;coverBitmap?.close();coverBitmap=null;coverEnabled=false;$('coverFile').value='';$('coverTitle').value='';$('coverMode').value='crop';$('coverZoom').value='1';$('coverX').value='0';$('coverY').value='0';drawCover()}
 function drawCover(target){const preview=target?.tagName==="CANVAS";if(!preview)syncArt();const c=preview?target:$('coverCanvas'),g=c.getContext('2d');c.hidden=!coverEnabled;c.style.display=coverEnabled?'block':'none';g.clearRect(0,0,638,1011);if(!coverEnabled){$('coverStatus').textContent='No cover selected.';return}if(!customMode()){paintArt(g);return}const mode=$('coverMode').value;g.fillStyle=$('coverColor').value;g.fillRect(0,0,638,1011);if(coverBitmap){const w=coverBitmap.width,h=coverBitmap.height,top=mode==='design'?235:0,area=mode==='design'?550:1011,scale=(mode==='fit'?Math.min(638/w,area/h):Math.max(638/w,area/h))*Number($('coverZoom').value),dw=w*scale,dh=h*scale;g.save();g.beginPath();g.rect(0,top,638,area);g.clip();g.drawImage(coverBitmap,(638-dw)/2+Number($('coverX').value)*Math.abs(638-dw)/2,top+(area-dh)/2+Number($('coverY').value)*Math.abs(area-dh)/2,dw,dh);g.restore()}if(mode==='design'||!coverBitmap){g.fillStyle='#655477';g.textAlign='center';g.font='bold 54px system-ui';const title=pending?pending.text:artTitle();let lines=[],line='';for(const word of title.split(/\s+/)){if(line&&g.measureText(line+' '+word).width>550){lines.push(line);line=word}else line+=(line?' ':'')+word}if(line)lines.push(line);lines.slice(0,4).forEach((t,i)=>g.fillText(t,319,65+i*54,550));const decor=$('coverDecor').value;g.font='76px system-ui';if(decor!=='none'){g.fillText(decor==='stars'?'★  ✦  ★':'♫  ♪  ♫',319,coverBitmap?900:530);if(!coverBitmap)g.fillText(decor==='stars'?'✦  ★  ✦':'♪  ♫  ♪',319,720)}}$('coverStatus').textContent='Cover preview · 638 × 1011 pixels'}
 async function decodeCover(f){if(!f||f.size>8*1024*1024||f.size<12)throw Error('Cover must be a JPG, PNG or WebP under 8 MB');const b=new Uint8Array(await f.slice(0,12).arrayBuffer());const jpeg=b[0]===255&&b[1]===216&&b[2]===255,png=b[0]===137&&b[1]===80&&b[2]===78&&b[3]===71,webp=String.fromCharCode(...b.slice(0,4))==='RIFF'&&String.fromCharCode(...b.slice(8,12))==='WEBP';if(!jpeg&&!png&&!webp)throw Error('Unsupported cover format');const bmp=await createImageBitmap(f);if(bmp.width*bmp.height>25000000){bmp.close();throw Error('Cover resolution too large')}return bmp}
 async function setCover(f){const gen=++coverGeneration;const bmp=await decodeCover(f);if(gen!==coverGeneration){bmp.close();return}coverBitmap?.close();coverBitmap=bmp;styleCover.value="custom";applied.cover="custom";coverEnabled=true;$('coverZoom').value='1';$('coverX').value='0';$('coverY').value='0';drawCover()}
@@ -1412,7 +1382,22 @@ $('scan').onclick=()=>buildTracks(true);$('prepare').onclick=()=>buildTracks(fal
 
 const dialogTry=$('tryOn');
 let tmpImage=null,tryUrls=[],pending=null,readId=0;
-function readPrefs(){return {style:pick.value,motion:motion.value,logo:symbolPick.value,cover:styleCover.value}}
+let typePrefs={size:0,pos:'auto'};
+function typeUI(p,v){
+ $(p+'Size').value=v.size||96;$(p+'Pos').value=v.pos;
+ $(p+'Px').textContent=v.size?v.size+' px max':'Auto'
+}
+for(const p of ['live','try']){
+ function update(change){
+ const v=p==='try'?pending:typePrefs;if(!v)return;
+ Object.assign(v,change);typeUI(p,v);
+ if(p==='try')paintTry();else showArt()
+ }
+ $(p+'Size').oninput=e=>update({size:+e.target.value});
+ $(p+'Pos').onchange=e=>update({pos:e.target.value});
+ $(p+'Reset').onclick=()=>update({size:0,pos:'auto'})
+}
+function readPrefs(){return {...typePrefs,style:pick.value,motion:motion.value,logo:symbolPick.value,cover:styleCover.value}}
 function setPrefs(v){pick.value=v.style;motion.value=v.motion;symbolPick.value=v.logo;styleCover.value=v.cover}
 let applied=readPrefs();
 function releaseTry(){tryUrls.forEach(x=>URL.revokeObjectURL(x));tryUrls=[]}
@@ -1432,7 +1417,7 @@ function paintTry(){
  $('tryTitle').textContent=$('title').value.trim()||'My favourite songs';
  $('tryMotion').value=pending.motion;$('tryLogo').value=pending.logo;$('tryLogoWrap').hidden=pending.style!=='M';
  const covers=$('coversTry'),styles=$('iconsTry'),list=$('tryList');for(const el of [covers,styles,list,$('firstTry')])el.replaceChildren();
- const big=$('tryCanvas');big.hidden=true;
+ $('tryType').hidden=!Number.isInteger(Number(pending.cover));typeUI('try',pending);const big=$('tryCanvas');big.hidden=true;
  for(const opt of [...styleCover.options,{value:'off',text:'No cover'}]){
  const active=pending.cover===opt.value;
  const b=tile(covers,opt.text,active,()=>{pending.cover=opt.value;paintTry()});
@@ -1513,7 +1498,7 @@ $('applyTry').onclick=()=>{
  if(!pending||busy||$('applyTry').disabled)return;
  if(pending.cover==='custom'&&tmpImage){coverBitmap?.close();coverBitmap=tmpImage;tmpImage=null}
  if(Number.isInteger(Number(pending.cover))){
- design={...painting(Number(pending.cover))};
+ typePrefs={size:pending.size,pos:pending.pos};typeUI('live',typePrefs);design={...painting(Number(pending.cover))};
  if(pending.text!==artTitle())$('coverTitle').value=pending.text;
  }
  suppressArt=pending.cover==='off';

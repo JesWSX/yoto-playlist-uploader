@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src http://127.0.0.1:48739 https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Studio · V4.3.0-dev</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-YotoUploaderV1'; style-src 'unsafe-inline'; connect-src http://127.0.0.1:48739 https://login.yotoplay.com https://api.yotoplay.com https://*.amazonaws.com https://*.yotoplay.com https://*.fooropa.com https://*.cloudfront.net; media-src blob:; img-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>My Yoto Studio · V4.4.0-dev</title><style>body{font:16px system-ui;background:#fff5ed;color:#39434d;max-width:600px;margin:auto;padding:20px}section{background:white;padding:18px;border-radius:18px;margin:14px 0}input,button,select{font:inherit;padding:10px;max-width:100%;box-sizing:border-box;margin:5px 0}button{background:#cde8df;border:1px solid #aac8bf;border-radius:10px}input[type=text]{width:100%}img{width:48px;height:48px;image-rendering:pixelated}li{margin:12px 0;overflow-wrap:anywhere}#status{white-space:pre-wrap}h1{color:#755b86}#studio img,li img{background:repeating-conic-gradient(#ddd 0 25%,#aaa 0 50%) 0 0/16px 16px}#tracks{padding:0;list-style:none}li{padding:14px;background:#fff7f2;border-radius:18px}li small{font-weight:bold;color:#72517a}li img{vertical-align:middle;margin-right:8px;width:64px;height:64px}li select{max-width:65%}button{margin-right:4px}input,select{background:white;border:1px solid #ccbfc9;border-radius:9px}audio{width:100%}hr{border:1px solid #f6ece8}h2{color:#755b86}#compare,#applyTry{background:#604974;color:white;font-weight:700;width:100%}
 #tryOn{color:#392f46;background:#fffaf4;border:0;border-radius:20px;width:min(570px,94vw);max-width:94vw;max-height:92dvh;box-sizing:border-box;padding:0 14px;overscroll-behavior:contain}
 #tryOn::backdrop{background:#24173399}
 #tryOn header,#tryOn footer{position:sticky;background:#fffaf4;z-index:1;padding:6px 0}
@@ -13,7 +13,7 @@
 #tryTitle{overflow-wrap:anywhere}#tryCanvas{width:38%;height:auto;border-radius:8px}
 #tryOn img{width:32px;height:32px;margin:2px;background:#e8e4eb;border-radius:4px}
 #tryOn .trackTry img{width:48px;height:48px}.trackTry{border-bottom:1px solid #eadfda}
-#artBrowser{scroll-margin-top:70px}#artGrid canvas{width:118px}#artBrowser button{font-size:15px}#tryOn label{display:block}#tryOn [hidden]{display:none!important}#splitter [hidden]{display:none!important}.batchCard{padding:12px;margin:12px 0;background:#fff8f2;border:1px solid #eadfd7;border-radius:14px;overflow-wrap:anywhere}.batchCard label{display:block;margin:10px 0}.batchCard input,.batchCard textarea,#batchMode{font:inherit;min-width:0;width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #cabfc5}.batchCard button{margin:4px 3px 4px 0;flex-shrink:0}.batchCard summary{margin:12px 0;cursor:pointer}#myIcons{background:#fffaf4;border:1px solid #e2d5ca;border-radius:16px;padding:12px;margin:12px 0;overflow-wrap:anywhere}#myIcons>summary{font-weight:bold;color:#654e74}#shelfControls{min-width:0;padding:0;border:none}#myIcons input,#myIcons select,#myIcons textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit}#myIcons button{font-size:14px;min-height:42px;padding:6px;margin:3px 0}#libGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr));gap:8px}#libGrid>div{background:white;padding:7px;text-align:center;border:1px solid #ebdfd5;border-radius:12px;min-width:0}#libGrid img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:6px auto;border-radius:8px}#libGrid strong{display:block;font-size:15px;min-height:42px}#libGrid button{width:100%}#libGrid summary{font-size:14px}#myIcons summary{cursor:pointer}#libMsg{color:#654e74}#myIcons pre{white-space:pre-wrap;font-size:11px}</style><style>#cloud{border-top:5px solid #68507c}#cloud button{margin:4px 2px}#cloud input[type=checkbox]{width:22px;height:22px;accent-color:#674e78}#rows>div{display:flex;align-items:center;gap:6px;border-bottom:1px solid #eee;padding:7px 0}#rows label{flex:1;overflow-wrap:anywhere}#rows{max-height:42vh;overflow:auto}#rows button{font-size:14px}#cloud audio{width:100%}#go{background:#654e76;color:white}#cloud h2{margin:6px 0}#cloud small{line-height:1.5}#cloud [hidden]{display:none!important}#cloud pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}#localPick{width:100%;background:#674f79;color:white}#cloud summary{margin:12px 0}#cloud button{overflow-wrap:anywhere}#cloud p{overflow-wrap:anywhere}nav[aria-label="Studio shortcuts"]{display:grid!important;grid-template-columns:1fr 1fr}nav[aria-label="Studio shortcuts"] button{min-height:48px;margin:0}#choices15{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px}#choices15 p{grid-column:1/-1}#choices15 button{overflow-wrap:anywhere;margin:0}#choices15 img{margin:auto}#drawer42{width:96vw;max-width:560px;border:0;border-radius:16px;padding:8px}#frame42{width:100%;height:72dvh;border:none}#drawer42::backdrop{background:#31253baa}</style></head><body><h1>♫ My Yoto Studio</h1><p>Little songs, happy memories · Version 4.3.0-dev · Baidu import</p><button id="topPicker" type="button" style="width:100%;background:#604974;color:white;font-weight:700;min-height:50px">Open phone picker ↗</button><nav style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px" aria-label="Studio shortcuts"><button data-go="recipePanel">Recipe ZIP</button><button data-go="assets15">Artwork</button><button data-go="splitter">Split audio</button><button data-go="tracks">Draft</button><button data-go="complete43">Full playlist ZIP</button><button data-go="recover15">Save or restore</button></nav><p id="phoneStatus" role="status" style="margin:6px 0;font-size:14px">Baidu · If the picker is already running in Termux, tap above. <a href="#cloud">Setup and imports</a></p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><div style="margin:12px 0"><label><input type="checkbox" id="rememberID" checked style="width:20px;height:20px;vertical-align:middle"> Remember public ID on this browser when signing in</label><button id="saveID" type="button">Save Client ID</button><button type="button" hidden id="forgetID">Forget ID</button><div role="status" id="idNotice" style="font-size:14px;margin-top:6px"></div></div><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><style>fieldset,section,details,#studio,#coverPanel{min-width:0;min-inline-size:0;max-width:100%;box-sizing:border-box}#studio15 label{display:block;margin:12px 0}#studio15 select{width:100%}#studio15 summary{padding:12px 0;font-weight:600;color:#604974}#studio15 details+details{border-top:1px solid #ddd}#notice15{overflow-wrap:anywhere}#choices15 img{max-width:100%;margin-bottom:8px}#choices15 button{font-size:14px}#choices15{align-items:stretch}#image43{image-rendering:auto}</style>
+#artBrowser{scroll-margin-top:70px}#artGrid canvas{width:118px}#artBrowser button{font-size:15px}#tryOn label{display:block}#tryOn [hidden]{display:none!important}#splitter [hidden]{display:none!important}.batchCard{padding:12px;margin:12px 0;background:#fff8f2;border:1px solid #eadfd7;border-radius:14px;overflow-wrap:anywhere}.batchCard label{display:block;margin:10px 0}.batchCard input,.batchCard textarea,#batchMode{font:inherit;min-width:0;width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #cabfc5}.batchCard button{margin:4px 3px 4px 0;flex-shrink:0}.batchCard summary{margin:12px 0;cursor:pointer}#myIcons{background:#fffaf4;border:1px solid #e2d5ca;border-radius:16px;padding:12px;margin:12px 0;overflow-wrap:anywhere}#myIcons>summary{font-weight:bold;color:#654e74}#shelfControls{min-width:0;padding:0;border:none}#myIcons input,#myIcons select,#myIcons textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit}#myIcons button{font-size:14px;min-height:42px;padding:6px;margin:3px 0}#libGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr));gap:8px}#libGrid>div{background:white;padding:7px;text-align:center;border:1px solid #ebdfd5;border-radius:12px;min-width:0}#libGrid img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:6px auto;border-radius:8px}#libGrid strong{display:block;font-size:15px;min-height:42px}#libGrid button{width:100%}#libGrid summary{font-size:14px}#myIcons summary{cursor:pointer}#libMsg{color:#654e74}#myIcons pre{white-space:pre-wrap;font-size:11px}</style><style>#cloud{border-top:5px solid #68507c}#cloud button{margin:4px 2px}#cloud input[type=checkbox]{width:22px;height:22px;accent-color:#674e78}#rows>div{display:flex;align-items:center;gap:6px;border-bottom:1px solid #eee;padding:7px 0}#rows label{flex:1;overflow-wrap:anywhere}#rows{max-height:42vh;overflow:auto}#rows button{font-size:14px}#cloud audio{width:100%}#go{background:#654e76;color:white}#cloud h2{margin:6px 0}#cloud small{line-height:1.5}#cloud [hidden]{display:none!important}#cloud pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}#localPick{width:100%;background:#674f79;color:white}#cloud summary{margin:12px 0}#cloud button{overflow-wrap:anywhere}#cloud p{overflow-wrap:anywhere}nav[aria-label="Studio shortcuts"]{display:grid!important;grid-template-columns:1fr 1fr}nav[aria-label="Studio shortcuts"] button{min-height:48px;margin:0}#choices15{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px}#choices15 p{grid-column:1/-1}#choices15 button{overflow-wrap:anywhere;margin:0}#choices15 img{margin:auto}#drawer42{width:96vw;max-width:560px;border:0;border-radius:16px;padding:8px}#frame42{width:100%;height:72dvh;border:none}#drawer42::backdrop{background:#31253baa}nav[aria-label="Studio shortcuts"] button{background:white;color:#533e66;border:1px solid #dfd4e3;border-radius:14px;font-size:16px;font-weight:600;box-shadow:0 2px 0 #eadfd9}nav[aria-label="Studio shortcuts"] button:active{background:#d0ebe6}#review15 input[type=number]{width:100%}#review15 details{background:#faf6fc;border-radius:12px;padding:0 12px}#review15 details button{min-height:44px}#quick44{position:fixed;bottom:12px;right:12px;z-index:3;background:#604974;color:white;padding:10px 14px;border-radius:30px;box-shadow:0 2px 8px #0002}body{padding-bottom:82px}</style></head><body><button id="quick44" hidden>↑ Studio</button><h1>♫ My Yoto Studio</h1><p>Android studio · Version 4.4.0-dev · Baidu import</p><button id="topPicker" type="button" style="width:100%;background:#604974;color:white;font-weight:700;min-height:50px">Open phone picker ↗</button><nav style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px" aria-label="Studio shortcuts"><button data-go="recipePanel">Match recipe</button><button data-go="assets15">Artwork library</button><button data-go="splitter">Split audio</button><button data-go="tracks">Review tracks</button><button data-go="complete43">Import full ZIP</button><button data-go="recover15">Saved drafts</button><button data-go="draftZip">Export full ZIP</button><button data-go="cloud">MP3 import</button></nav><p id="phoneStatus" role="status" style="margin:6px 0;font-size:14px">Baidu · If the picker is already running in Termux, tap above. <a href="#cloud">Setup and imports</a></p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><div style="margin:12px 0"><label><input type="checkbox" id="rememberID" checked style="width:20px;height:20px;vertical-align:middle"> Remember public ID on this browser when signing in</label><button id="saveID" type="button">Save Client ID</button><button type="button" hidden id="forgetID">Forget ID</button><div role="status" id="idNotice" style="font-size:14px;margin-top:6px"></div></div><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><style>fieldset,section,details,#studio,#coverPanel{min-width:0;min-inline-size:0;max-width:100%;box-sizing:border-box}#studio15 label{display:block;margin:12px 0}#studio15 select{width:100%}#studio15 summary{padding:12px 0;font-weight:600;color:#604974}#studio15 details+details{border-top:1px solid #ddd}#notice15{overflow-wrap:anywhere}#choices15 img{max-width:100%;margin-bottom:8px}#choices15 button{font-size:14px}#choices15{align-items:stretch}#image43{image-rendering:auto}</style>
 <section id="studio15">
 <h2>Build a playlist</h2>
 <p>For Smart Search, open the phone picker with helper 4.3.0. Older helpers still support manual browsing.</p>
@@ -2797,7 +2797,7 @@ const note=t=>$('notice15').textContent=t;
 function check(ok,msg='Invalid recipe or artwork pack'){if(!ok)throw Error(msg)}
 function fields(o,a){check(o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).every(k=>a.split(' ').includes(k)),'Invalid or unexpected manifest fields')}
 function title(t){check(typeof t==='string'&&t.trim()&&t.length<=150,'Check title length')}
-let recipe,files,source=[],received=[],bindings=[],pack=new Map();
+let endPreview=()=>{};let recipe,files,source=[],received=[],bindings=[],pack=new Map();
 async function run(fn){
  if(busy)return;
  busy=true;render();$('studio15').querySelectorAll('input,button,select').forEach(b=>b.disabled=true);
@@ -2850,7 +2850,7 @@ async function loadRecipe(f){
  }
  recipe=r;files=a;resolve()
 }
-function resolve(){
+function resolve(){endPreview();
  if(!recipe){note(source.length+' sources ready for a recipe.');return}
  const panel=$('review15');panel.replaceChildren();batchEl(panel,'h3',recipe.title);
  let count=0;
@@ -2862,16 +2862,47 @@ function resolve(){
   for(const [j,x] of source.entries())s.add(new Option((hit.includes(x)?'★ ':'')+x.path+' · '+(j+1),j));
   if(hit.length===1){count++;s.value=source.indexOf(hit[0])}
   const detail=batchEl(panel,'details');batchEl(detail,'summary','Edit audio · '+t.title);
+  let factor=1000;
+  const units=batchEl(detail,'select');units.setAttribute('aria-label','Time units');
+  units.add(new Option('Seconds','1000'));units.add(new Option('Milliseconds','1'));
   const values=['start_ms','end_ms'].map((k,j)=>{
-   const field=batchEl(batchEl(detail,'label',j?'End (ms)':'Start (ms)'),'input');
-   field.type='number';field.min='0';field.step='1';field.value=t.trim?.[k]??'';
+   const field=batchEl(batchEl(detail,'label',j?'End':'Start'),'input');
+   field.type='number';field.min='0';field.step='0.001';field.inputMode='decimal';field.placeholder=j?'10':'0';
+   if(t.trim)field.value=t.trim[k]/factor;
    return field
   });
+  const duration=batchEl(detail,'p'),preview=batchEl(detail,'button','Preview cut'),stop=batchEl(detail,'button','Stop');
+  const millis=f=>Math.round(f.valueAsNumber*factor);
+  const showTime=()=>{
+   const [a,b]=values.map(millis);
+   duration.textContent=values.every(f=>!f.value)?'Full track · leave both blank to keep it':a>=0&&b>a?'Length · '+((b-a)/1000).toFixed(3)+' s':'Enter a start and a later end.';
+  };
+  units.onchange=()=>{
+   const old=values.map(millis);factor=Number(units.value);
+   values.forEach((f,j)=>{f.step=1/factor;f.placeholder=j?String(10000/factor):'0';if(isFinite(old[j]))f.value=old[j]/factor});showTime()
+  };
+  values.forEach(f=>f.oninput=()=>{endPreview();showTime()});showTime();
+  stop.onclick=()=>endPreview();s.onchange=()=>endPreview();
+  preview.onclick=async()=>{
+   endPreview();
+   try{
+    check(s.value!=='','Choose an audio source first.');
+    const cut=s.edited().trim;
+    const audio=new Audio(),url=URL.createObjectURL(source[s.value].file);
+    const dispose=()=>{audio.pause();clearInterval(timer);URL.revokeObjectURL(url);if(endPreview===dispose)endPreview=()=>{}};
+    const timer=setInterval(()=>{if(!detail.open||!$('recipePanel').open||!detail.isConnected||(cut&&audio.currentTime>=cut.end_ms/1000))dispose()},40);
+    endPreview=dispose;audio.onended=dispose;
+    audio.onloadedmetadata=()=>{
+     if(cut&&cut.end_ms>audio.duration*1000+1){duration.textContent='Cut exceeds track length of '+audio.duration.toFixed(2)+' s.';dispose()}
+    };
+    audio.src=url;audio.currentTime=(cut?.start_ms||0)/1000;await audio.play()
+   }catch(e){if(e.name!=='AbortError')duration.textContent=e.message}
+  };
   const normalize=batchEl(batchEl(detail,'label','Normalize peak '),'input');normalize.type='checkbox';normalize.checked=!!t.normalize;
   s.edited=()=>{
    const track={...t,normalize:normalize.checked};delete track.trim;
    if(values.some(f=>f.value||f.validity.badInput)){
-    const [start_ms,end_ms]=values.map(f=>f.valueAsNumber);
+    const [start_ms,end_ms]=values.map(millis);
     check(Number.isSafeInteger(start_ms)&&Number.isSafeInteger(end_ms)&&start_ms>=0&&start_ms<end_ms,'Check start and end for '+t.title);
     track.trim={start_ms,end_ms}
    }
@@ -2904,6 +2935,14 @@ $('recipe15').onchange=e=>run(async()=>{
  const f=e.target.files[0];e.target.value='';await loadRecipe(f)
 });
 $('sources15').onchange=e=>run(async()=>{use(Array.from(e.target.files));e.target.value=''});
+if($('recipeSearch44'))$('recipeSearch44').onclick=()=>{
+ if(!recipe)return note('Choose a recipe ZIP first.');
+ const names=[...new Set(recipe.tracks.map(({source:s})=>[s.folder,s.filename].filter(Boolean).join('/')))];
+ const frame=$('frame42');
+ $('inline42').click();
+ const send=()=>frame.contentWindow.postMessage({kind:'recipe44',names},location.origin);
+ if(frame.contentDocument?.getElementById('queries'))send();else frame.addEventListener('load',send,{once:true})
+};
 $('copy15').onclick=()=>run(async()=>{
  check(recipe,'Load a recipe first');
  await navigator.clipboard.writeText([...new Set(recipe.tracks.map(({source:s})=>[s.folder,s.filename].filter(Boolean).join('/')))].join('\n'));
@@ -2928,7 +2967,7 @@ async function processTrack(file,t,i){
 $('apply15').onclick=()=>run(async()=>{
  check(recipe,'Load a recipe first');const selected=bindings.map(s=>{check(s.value!=='','Resolve every missing or ambiguous song');return source[s.value].file});
  check(songs.length+selected.length<=150,'Maximum 150 tracks');
- const tracks=bindings.map(s=>s.edited());const hashes=new Set();
+ endPreview();const tracks=bindings.map(s=>s.edited());const hashes=new Set();
  for(const f of selected){
   const hash=b64(await crypto.subtle.digest('SHA-256',await f.arrayBuffer()));
   if(hashes.has(hash)){if(!confirm('Duplicate source audio detected. Use it more than once?'))return;break}
@@ -3040,6 +3079,15 @@ function targets(){
  dest.value=prior!==''&&Number(prior)<songs.length?prior:'cover';show()
 }
 let urls=[];
+function score44(item,title){
+ const key=simple(title),words=folded(title).split(/[^\p{L}\p{N}]+/u);
+ if(!key)return 0;
+ const synonyms=[['moon','月亮','月光'],['star','星星','星空'],['sleep','goodnight','bedtime','晚安','睡觉','摇篮曲'],['bunny','rabbit','兔'],['woodland','forest','森林'],['monkey','monkeys','猴'],['bear','bears','熊'],['duck','duckling','ducks','鸭'],['music','musical','音乐'],['cat','kitten','猫'],['frog','frogs','青蛙'],['piano','钢琴'],['dragon','龙'],['dog','puppy','狗']];
+ const tags=item.tags.filter(k=>!/^v\d+$|^Collection /i.test(k)).map(simple).filter(Boolean);
+ const tokens=folded(item.id).split('-').concat(tags);
+ const related=synonyms.filter(set=>set.some(w=>words.includes(w)||(/[^a-z]/.test(w)&&key.includes(w)))&&set.some(w=>tokens.includes(w))).length;
+ return Math.max(0,...tags.map(k=>k===key?100:words.includes(k)?30:k.length>2&&key.includes(k)?10:0))+Math.min(60,related*20)
+}
 function show(){
  urls.forEach(x=>URL.revokeObjectURL(x));urls=[];
  const grid=$('choices15');grid.replaceChildren();if(!$('assets15').open)return;
@@ -3049,11 +3097,11 @@ function show(){
  const menu=$('category43'),old=menu.value;
  menu.replaceChildren(new Option('All collections',''),...groups.sort().map(k=>new Option(k,k)));
  if(groups.includes(old))menu.value=old;
- const ranked=[...pack.values()].filter(x=>!menu.value||group(x)===menu.value).filter(x=>x.cover===cover&&folded(x.tags.join(' ')).includes(folded($('filter15').value))).map(x=>({...x,score:Math.max(0,...x.tags.map(simple).map(k=>k&&k===text?100:k&&text.includes(k)?k.length:0))})).sort((a,b)=>b.score-a.score);
+ const ranked=[...pack.values()].filter(x=>!menu.value||group(x)===menu.value).filter(x=>x.cover===cover&&folded(x.tags.join(' ')).includes(folded($('filter15').value))).map(x=>({...x,score:score44(x,cover?$('title').value:songs[dest.value]?.title||'')})).sort((a,b)=>b.score-a.score);
  batchEl(grid,'p',!ranked.length?'No matching assets loaded.':ranked[0].score?'Suggested first · tap to preview':'No title match · choose manually');
  for(const x of ranked){
   const name=x.id.replace(/^v\d+-/,'').replaceAll('-',' ').replace(/\b[a-z]/g,c=>c.toUpperCase());
-  const btn=batchEl(grid,'button',name),img=document.createElement('img');img.width=cover?122:52;img.style.display='block';img.src=URL.createObjectURL(x.file);urls.push(img.src);btn.prepend(img);img.loading='lazy';img.alt=x.tags.slice(0,3).join(' ');btn.title=x.tags.join(' · ');
+  const btn=batchEl(grid,'button',(x.score>=20?'★ ':'')+name),img=document.createElement('img');img.width=cover?122:52;img.style.display='block';img.src=URL.createObjectURL(x.file);urls.push(img.src);btn.prepend(img);img.loading='lazy';img.alt=x.tags.slice(0,3).join(' ');btn.title=x.tags.join(' · ');
   btn.onclick=()=>{
    const modal=$('large43');$('image43').src=img.src;$('caption43').textContent=name;
    modal.showModal();$('use43').onclick=()=>{modal.close();run(async()=>{
@@ -3081,6 +3129,10 @@ $('category43').onchange=show;
  $('cancel43').onclick=()=>$('large43').close();
  dest.onchange=()=>{$('filter15').value='';$('category43').value='';show()};$('filter15').oninput=show;$('assets15').ontoggle=targets;targets()
 })();
+if($('quick44')){
+ $('quick44').onclick=()=>window.scrollTo(0,0);
+ addEventListener('scroll',()=>{$('quick44').hidden=scrollY<550},{passive:true});
+}
 document.querySelectorAll('nav [data-go]').forEach(btn=>btn.onclick=()=>{
  const target=$(btn.dataset.go);
  for(let e=target;e;e=e.parentElement)if(e.tagName==='DETAILS')e.open=true;

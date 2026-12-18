@@ -1,18 +1,18 @@
-# My Yoto Studio · Development 4.1.5
+# My Yoto Studio · Development 4.2.0
 
 Development V15 is the design baseline. The working uploader baseline is 4.0.7, Git blob 90e19224566c3df79c1d77e446d70e8c5dcb0cc8. The development branch is development/my-yoto-studio-v15. Keep main unchanged until Android acceptance and owner approval. Draft PR 2 was open and conflicted at review. This build retains the current page and adds shortcuts.
 
 ## Phone test without deploying
 
-Use the original intact My_Yoto_Studio_V15_Dev.zip from your Library. Keep your existing Debian, bdpan and Termux setup. Stop a running picker with Ctrl+C in its own Termux session. At the regular Termux dollar prompt, with the ZIP in Download, run
+Use the original intact Studio420.zip from your Library. Keep your existing Debian, bdpan and Termux setup. Stop a running picker with Ctrl+C in its own Termux session. At the regular Termux dollar prompt, with the ZIP in Download, run
 
-    python ~/storage/downloads/My_Yoto_Studio_V15_Dev.zip
+    python ~/storage/downloads/Studio420.zip
 
 Keep Termux running. Open http://127.0.0.1:48739/studio/ in Chrome on the same phone. Include /studio/ and the trailing slash. The address without /studio/ is the picker. This local build uses your existing bdpan access. It disables Yoto login and limits page connections to the same local origin. Use a trusted phone. Keep the current code private. Dismiss password saving. The helper expires after one hour. Close tabs and press Ctrl+C to stop. You can then run python ~/yoto4.py for the old helper, which is never replaced by the ZIP.
 
 1. Download Sample recipe at the top of the test page. Under Recipe ZIP, load that ZIP. It references 001. Five Little Monkeys.mp3. It contains no recorded audio.
-2. Tap Open phone picker, enter the private Termux code, then Show my songs. Expand Smart Baidu search and type Five Little Monkeys. Tap Find songs, Use these matches, then Send selection to uploader. Return to the original tab. Only previewing, saving or sending requests audio. For large collections, the first metadata scan can take time. Refresh index after cloud changes. Keep both tabs open.
-3. Check the matched source. Tap Add recipe to draft once. Verify the title, song, icon and cover. Try Artwork, load the pilots, select a destination and tap an image. Save a draft, reload and restore. Replacing a populated draft requires confirmation. Review other tracks and manually save a full ZIP before leaving. Browser storage is device and origin specific and can be cleared. Sign in first on the live uploader before importing the complete exported ZIP.
+2. Tap Browse Baidu here, enter the private Termux code, then Show my songs. Expand Smart Baidu search and type Five Little Monkeys. Tap Find songs, Use these matches, then Send selection to uploader. The picker closes on confirmed receipt. A separate-tab picker is also available. Only previewing, saving or sending requests audio. For large collections, the first metadata scan can take time. Refresh index after cloud changes. When using the separate-tab fallback keep both tabs open.
+3. Check the matched source. Tap Add recipe to draft once. Verify the title, song, icon and cover. Try Artwork, load Pixel V25, select a destination and tap an image. Save a draft, reload and restore. Replacing a populated draft requires confirmation. Review other tracks and manually save a full ZIP before leaving. Browser storage is device and origin specific and can be cleared. Sign in first on the live uploader before importing the complete exported ZIP.
 4. Try a Chinese name, duplicate title, missing source and nested folder. Folder search includes paths containing the query. Song search ranks exact names before normalized names and partial matches. Select alternatives for ambiguous names. Transfer order follows the input lines, with identical paths selected once. Use one recording for multiple recipe tracks by confirming reuse. For long MP3s, Split received recordings sends the last phone batch to the existing splitter.
 5. On the phone check scrolling, audio preview, interrupted transfer recovery and Android tab switching. Report only the failed step and visible message. Hide codes, account details and URLs containing identifiers.
 
@@ -22,9 +22,11 @@ The separate importer accepts recipe.json and relative GIF/JPEG paths in a ZIP. 
 
     {"version":1,"title":"晚安","cover":"cover.jpg","tracks":[{"title":"小星星","source":{"filename":"小星星.mp3","folder":"儿歌"},"icon":"icons/star.gif","trim":{"start_ms":100,"end_ms":800},"normalize":true}]}
 
-Folder, icon, cover, trim and normalize are optional. Folder is relative to bdpan. Local selections without folder metadata can be assigned manually. Exact path hints prevent automatic matches from other folders. Trimming uses milliseconds. Normalization scales peak amplitude to 95 percent and re-encodes to MP3. Modified sources are limited to ten minutes each. The draft stages all tracks before appending and preserves current artwork and titles. A repeated source triggers confirmation. Sign-in and upload remain separate. Complete ZIP import still uses playlist.json.
+Folder, icon, cover, trim and normalize are optional. Folder is relative to bdpan. Local selections without folder metadata can be assigned manually. Exact path hints prevent automatic matches from other folders. Trimming uses milliseconds. Normalization scales peak amplitude to 95 percent and re-encodes to MP3. Modified sources are limited to ten minutes each. The draft stages all tracks before appending and preserves current artwork and titles. Expand Edit audio under a matched track to change the start and end in milliseconds or normalize the peak. A repeated source triggers confirmation. Sign-in and upload remain separate. Complete ZIP import still uses playlist.json.
 
 ## Extending the library
+
+The local phone build loads Pixel25.zip directly on demand. It contains 53 icons and 30 covers from V25. The hosted development index keeps a lightweight pilot. To import all 83 in the hosted build choose preview/Pixel25.zip from the extracted archive.
 
 Use assets.json at the ZIP root. The included Pixel_Pilot.zip demonstrates the structure. Provide a stable unique ID, type, relative path and search tags per asset. Include Chinese and English tags. Only include real files.
 
@@ -45,10 +47,10 @@ Automated checks ran in Chromium with local fixtures and a synthetic audio tone.
 | Mobile | Document width fit 320, 390 and 430 CSS pixels. A touch-enabled mobile viewport opened the ZIP launcher and imported the sample recipe. |
 | Authentication | Mock PKCE callback succeeded, upload scope omitted family access, public Client ID survived reload and the mock access token was absent from local storage. Wrong picker code was rejected. |
 | Smart Search | English and Chinese lookup, ambiguous title, nested folder matches, offline index, explicit refresh, interrupted audio transfer and retry passed. Exactly one requested file downloaded in the search test. |
-| Recipe | V15 validator accepted the sample. Browser rejected duplicate and unsafe ZIP paths, blocked missing matches and required resolution of duplicate filenames. Trim and normalization created an MP3. An existing manual icon survived append. |
-| Artwork | Pillow checked dimensions, timing, looping and size for included icons. The browser loaded 22 GIFs and three JPEGs. Filtering and applying a manual icon passed. |
-| Recovery | Saved a full draft, simulated quota failure, reloaded and restored the prior ZIP including artwork. Recovery is manual. |
-| Upload | Simulated one failed PUT followed by retry, a failed playlist POST without automatic repetition, then a separately initiated successful mock upload. No real playlist was created. |
+| Recipe | V15 validator accepted the sample. Browser rejected duplicate and unsafe ZIP paths, blocked missing matches and required resolution of duplicate filenames. Invalid manual trim ranges were rejected. Edited trim and normalization created an MP3. An existing manual icon survived append. |
+| Artwork | Pillow checked dimensions, timing, looping and size for included icons. The browser loaded the small pilot and the separate V25 pack with 53 GIFs and 30 JPEGs. The phone launcher passed an in-page search and transfer test without opening another tab. Filtering and applying a manual icon passed. |
+| Recovery | Saved a full draft, simulated quota failure, reloaded and restored the prior ZIP including artwork. Recovery is manual. Restore the latest snapshot before making new changes. |
+| Upload | Simulated one failed PUT followed by retry, a failed playlist POST without automatic repetition, then a separately initiated successful mock upload reusing both completed audio transfers. No real playlist was created. |
 
 ## Boundaries
 

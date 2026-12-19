@@ -39,14 +39,14 @@
 #moreU>summary{padding:11px;color:#61446e}
 </style><style>#cloud{border-top:5px solid #68507c}#cloud button{margin:4px 2px}#cloud input[type=checkbox]{width:22px;height:22px;accent-color:#674e78}#rows>div{display:flex;align-items:center;gap:6px;border-bottom:1px solid #eee;padding:7px 0}#rows label{flex:1;overflow-wrap:anywhere}#rows{max-height:42vh;overflow:auto}#rows button{font-size:14px}#cloud audio{width:100%}#go{background:#654e76;color:white}#cloud h2{margin:6px 0}#cloud small{line-height:1.5}#cloud [hidden]{display:none!important}#cloud pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}#localPick{width:100%;background:#674f79;color:white}#cloud summary{margin:12px 0}#cloud button{overflow-wrap:anywhere}#cloud p{overflow-wrap:anywhere}nav[aria-label="Studio shortcuts"]{display:grid!important;grid-template-columns:1fr 1fr}nav[aria-label="Studio shortcuts"] button{min-height:48px;margin:0}#choices15{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px}#choices15 p{grid-column:1/-1}#choices15 button{overflow-wrap:anywhere;margin:0}#choices15 img{margin:auto}#drawer42{width:96vw;max-width:560px;border:0;border-radius:16px;padding:8px}#frame42{width:100%;height:72dvh;border:none}#drawer42::backdrop{background:#31253baa}nav[aria-label="Studio shortcuts"] button{background:white;color:#533e66;border:1px solid #dfd4e3;border-radius:14px;font-size:16px;font-weight:600;box-shadow:0 2px 0 #eadfd9}nav[aria-label="Studio shortcuts"] button:active{background:#d0ebe6}#review15 input[type=number]{width:100%}#review15 details{background:#faf6fc;border-radius:12px;padding:0 12px}#review15 details button{min-height:44px}#quick44{position:fixed;bottom:12px;right:12px;z-index:3;background:#604974;color:white;padding:10px 14px;border-radius:30px;box-shadow:0 2px 8px #0002}body{padding-bottom:82px}</style></head><body><div id="homeU">
 <div class="brandU"><span>♫</span> My Yoto Studio</div>
-<p class="metaU">5.6.2 · Staging · Sign in before adding songs for direct upload</p>
+<p class="metaU">5.6.3 · Staging · Sign in before adding songs for direct upload</p>
 <button id="accountU">Yoto sign-in</button><button id="createU" class="mainU">＋　Create Playlist</button>
 <div class="tilesU">
 <button id="netU">Baidu Netdisk</button><button id="artU">Artwork Studio</button>
 <button id="audioU">Audio Studio</button><button id="mineU">My Playlists</button>
 <button id="printU">Print Studio</button><button id="backupU">Backup Centre</button>
 </div>
-<div id="toolsU" hidden></div>
+<p id="pickerHintU" role="status"></p><div id="toolsU" hidden></div>
 <section id="flowU" hidden>
 <div class="metaU" id="stepU">01　/　SONGS</div>
 <h2>Your playlist</h2>
@@ -63,7 +63,7 @@
 <details id="textU"><summary>Title, font and position</summary>
 <label><input type="checkbox" id="showU"> Show title on cover</label>
 <label>Cover text<input id="captionU" maxlength="150" placeholder="Use playlist title"></label>
-<label>Typeface<select id="fontU"><option value="serif">Book</option><option value="system-ui">Modern</option><option value="monospace">Monospace</option></select></label>
+<label>Font style<select id="fontU"><option value="serif">Book</option><option value="system-ui">Modern</option><option value="monospace">Monospace</option></select></label>
 <label>Maximum size<input id="sizeU" type="range" min="24" max="128" value="72"></label>
 <label>Position<select id="placeU"><option value="top">Top</option><option value="centre">Centre</option><option value="bottom">Bottom</option></select></label>
 </details>
@@ -82,7 +82,7 @@
 </section>
 </div>
 <details id="moreU"><summary>All tools &amp; advanced settings</summary>
-<button id="quick44" hidden>↑ Studio</button><h1>♫ My Yoto Studio</h1><p>Android studio · Version 5.6.1-stage · Baidu import</p><button id="topPicker" type="button" style="width:100%;background:#604974;color:white;font-weight:700;min-height:50px">Open phone picker ↗</button><nav style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px" aria-label="Studio shortcuts"><button data-go="recipePanel">Match recipe</button><button data-go="assets15">Artwork library</button><button data-go="splitter">Split audio</button><button data-go="tracks">Review tracks</button><button data-go="complete43">Import full ZIP</button><button data-go="recover15">Saved drafts</button><button data-go="draftZip">Export full ZIP</button><button data-go="cloud">MP3 import</button><button data-go="quick47">Quick Create</button><button data-go="hub56">Studio review</button></nav><p id="phoneStatus" role="status" style="margin:6px 0;font-size:14px">Baidu · If the picker is already running in Termux, tap above. <a href="#cloud">Setup and imports</a></p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><div style="margin:12px 0"><label><input type="checkbox" id="rememberID" checked style="width:20px;height:20px;vertical-align:middle"> Remember public ID on this browser when signing in</label><button id="saveID" type="button">Save Client ID</button><button type="button" hidden id="forgetID">Forget ID</button><div role="status" id="idNotice" style="font-size:14px;margin-top:6px"></div></div><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><style>fieldset,section,details,#studio,#coverPanel{min-width:0;min-inline-size:0;max-width:100%;box-sizing:border-box}#studio15 label{display:block;margin:12px 0}#studio15 select{width:100%}#studio15 summary{padding:12px 0;font-weight:600;color:#604974}#studio15 details+details{border-top:1px solid #ddd}#notice15{overflow-wrap:anywhere}#choices15 img{max-width:100%;margin-bottom:8px}#choices15 button{font-size:14px}#choices15{align-items:stretch}#image43{image-rendering:auto}</style>
+<button id="quick44" hidden>↑ Studio</button><h1>♫ My Yoto Studio</h1><p>Android studio · Version 5.6.3-stage · Baidu import</p><button id="topPicker" type="button" style="width:100%;background:#604974;color:white;font-weight:700;min-height:50px">Open phone picker ↗</button><nav style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px" aria-label="Studio shortcuts"><button data-go="recipePanel">Match recipe</button><button data-go="assets15">Artwork library</button><button data-go="splitter">Split audio</button><button data-go="tracks">Review tracks</button><button data-go="complete43">Import full ZIP</button><button data-go="recover15">Saved drafts</button><button data-go="draftZip">Export full ZIP</button><button data-go="cloud">MP3 import</button><button data-go="quick47">Quick Create</button><button data-go="hub56">Studio review</button></nav><p id="phoneStatus" role="status" style="margin:6px 0;font-size:14px">Baidu · If the picker is already running in Termux, tap above. <a href="#cloud">Setup and imports</a></p><p><a href="./v2/">Open V2.1 backup</a> · Sign in before adding files.</p><section><label>Public Yoto Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><div style="margin:12px 0"><label><input type="checkbox" id="rememberID" checked style="width:20px;height:20px;vertical-align:middle"> Remember public ID on this browser when signing in</label><button id="saveID" type="button">Save Client ID</button><button type="button" hidden id="forgetID">Forget ID</button><div role="status" id="idNotice" style="font-size:14px;margin-top:6px"></div></div><button id="groupsOnly">Sign in for family groups only</button><button id="checkLogin">Sign in for read-only checks</button><button id="login">Sign in for uploads</button><button id="logout" disabled>Clear session</button><p id="loginNote" role="status">For a limited read-only test, choose family groups only. This lists grouped titles without requesting track details.</p><p id="auth">Not signed in</p><small>Never enter a password or client secret here. Sign in before importing files.</small></section><style>fieldset,section,details,#studio,#coverPanel{min-width:0;min-inline-size:0;max-width:100%;box-sizing:border-box}#studio15 label{display:block;margin:12px 0}#studio15 select{width:100%}#studio15 summary{padding:12px 0;font-weight:600;color:#604974}#studio15 details+details{border-top:1px solid #ddd}#notice15{overflow-wrap:anywhere}#choices15 img{max-width:100%;margin-bottom:8px}#choices15 button{font-size:14px}#choices15{align-items:stretch}#image43{image-rendering:auto}</style>
 <section id="quick47">
 <h2>Quick Create · V47 staging</h2>
 <p>Build a recipe, then match your MP3s. Nothing uploads here.</p>
@@ -1205,7 +1205,9 @@ let coverBitmap=null, coverEnabled=false, coverGeneration=0;
 let token='', expires=0, busy=false, songs=[], icons=[], previews=[], controller=null;
 const say=s=>$('status').textContent=s, valid=()=>!!token&&Date.now()<expires, b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''), random=()=>b64(crypto.getRandomValues(new Uint8Array(32)));
 function clear(){audioCache42=new WeakMap();resetChecks();checkOnly=false;groupsOnly=false;$('loginNote').textContent='Session cleared.';clearMine();resetCover();audioCache42=new WeakMap();token='';expires=0;controller?.abort();sessionStorage.removeItem(key)}
-function controls(){$('shelfControls').disabled=busy||libraryBusy;if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('batchReview').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
+function controls(){
+ $('accountU').textContent=valid()?(checkOnly?'Read-only session · account':'Signed in · account'):'Yoto sign-in';
+ $('shelfControls').disabled=busy||libraryBusy;if(token&&!valid())clear();$('auth').textContent=valid()?(checkOnly?'Signed in · Read only':'Signed in — temporary session'):'Not signed in';$('login').disabled=busy||valid();$('client').disabled=busy||valid();$('logout').disabled=!valid()&&!busy;$('checkLogin').disabled=busy||valid();$('groupsOnly').disabled=busy||valid();$('inspectGroup').disabled=groupsOnly;if(busy)stopCardScan('Scan stopped.');$('inspectId').disabled=groupsOnly||!!scanJob;$('checkPanel').disabled=busy;$('loadMine').disabled=checkOnly||busy;$('upload').disabled=checkOnly||busy||!valid()||!songs.length||!$('title').value.trim();$('files').disabled=busy;$('title').disabled=busy;$('coverPanel').disabled=busy;$('studio').disabled=busy;$('splitter').disabled=busy;$('batchReview').disabled=busy;$('compare').disabled=busy;for(const id of ['audioChoice','myCards','findMine','automatic','draftZip','draftArt'])$(id).disabled=busy}
 $('title').oninput=()=>{controls();drawCover()};
 const styleCover=$('artStyle'),sheet=new Image();
 function customMode(){return styleCover.value==='custom'}
@@ -1814,7 +1816,7 @@ function storySubject(title){
 }
 function autoStory(s,chosen){
  const seed=(hashArt(titleWords(s.title))+37*(s.variant||0))>>>0;
- const t=chosen||storySubject(s.title)||catalogue[seed%52];
+ const t=chosen||storySubject(s.title);if(!t)return null;
  return storyFile(t,seed)
 }
 let shelfDB,libraryBusy=false,libPage=0,libURLs=[];
@@ -1955,8 +1957,7 @@ function match(s){
  if(style==='T'||personal)return autoStory(s,personal);
  const chinese=[/猴/,/星星|小星|星光|夏天|闪亮|閃亮/,/小狗|狗狗|汪汪/,/划船|小船|小舟/,/鸭|鴨/,/丛林|叢林|狮子|獅子/,/宝宝|寶寶|孩子|小朋友|跳舞|科目三|笑起来|笑起來/,/巴士|公交车|公車|公共汽车/,/睡觉|睡覺|晚安|摇篮|搖籃|床上/,/手指|指头|指頭/,/爱你|愛你|幸福|谢谢|謝謝|爱心|愛心|粉红|粉紅/,/圣诞|聖誕/];
  const theme=themes.find((x,i)=>x[1].test(s.title)||chinese[i].test(s.title));if(!theme && ['H','S'].includes(style)){
- const seed=Array.from(k).reduce((n,c)=>(31*n+c.codePointAt(0))>>>0,0);
- return asset(style+themes[seed%themes.length][2]);
+ return null;
 }if(!theme)return null;
  if(bank[style+theme[2]])return asset(style+theme[2]);
  const id=style+theme[2]+(s.variant||0);
@@ -2882,7 +2883,7 @@ window.addEventListener('message',e=>{
  const fs=e.data.files;
  if(!Array.isArray(fs)||!fs.length||fs.length>200||!fs.every(f=>f instanceof File&&/\.mp3$/i.test(f.name)&&!/[\/\\]/.test(f.name))||fs.reduce((a,f)=>a+f.size,0)>LIMIT)return;
  $('phoneStatus').textContent='Songs received. Review your selection under Import from Baidu.';select404(fs);receive15(fs,e.data.paths);stack[0].name='From Baidu';paint();notice4();picker404.postMessage('received404',e.origin);
- if(drawer?.open)drawer.close();
+ if(drawer?.open)drawer.close();$('moreU').open=true;$('pickerHintU').textContent='';
  $('phoneStatus').textContent=fs.length+' received · '+fs[0].name;
  if(!$('apply15').hidden){$('recipePanel').open=true;$('recipePanel').scrollIntoView()}
  else {$('cloud').scrollIntoView();msg.textContent=fs.length+' received. Preview or tap Add to draft.'}
@@ -3257,7 +3258,7 @@ async function media(k,type){
  const a=asset(k,type), url=new URL(A.assetPath(k,index).slice(3),new URL('./',location.href));
  if(url.origin!==location.origin)throw Error('Invalid asset origin');
  const res=await fetch(url,{credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
- if(!res.ok)throw Error('Artwork unavailable. Open the packaged Studio preview.');
+ if(!res.ok)throw Error('Artwork unavailable. Check your connection and refresh the suggestions.');
  const blob=await res.blob();
  if(blob.size>8388608||Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('')!==a.sha256)throw Error('Artwork verification failed');
  return blob
@@ -3591,7 +3592,7 @@ function openU(){u('name').value=$('title').value;syncU();show(u('flow'))}
 u('create').onclick=openU;
  u('jumpReview').onclick=()=>u('final').scrollIntoView({block:'center'});
 u('account').onclick=()=>{
- if(songs.length&&!valid()&&!confirm('Signing in reloads the page. Have you saved your playlist ZIP or draft?'))return;
+ if(songs.length&&(!valid()||checkOnly)&&!confirm('Signing in reloads the page. Have you saved your playlist ZIP or draft?'))return;
  jump(valid()?'logout':'client')
 };
 let sentU='',reviewCoverU,reviewMotionU;
@@ -3626,7 +3627,10 @@ u('choose').onchange=serialized(async()=>{
  syncU();msgU($('status').textContent)
 });
 u('name').oninput=()=>{$('title').value=u('name').value;$('title').dispatchEvent(new Event('input'));invalid();paintU()};
-u('baidu').onclick=u('net').onclick=()=>{$('moreU').open=true;$('inline42').click()};
+u('baidu').onclick=u('net').onclick=()=>{
+ $('topPicker').click();
+ u('pickerHint').textContent=$('phoneStatus').textContent
+};
 document.addEventListener('addedU',openU);
 for(const [id,items] of Object.entries({
  art:[['Smart artwork',openU],['Modular cover editor','maker'],['Artwork packs','assets15'],['Cover studio','coverPanel'],['Icon studio','studio']],
@@ -3678,7 +3682,8 @@ function keepU(){return coverEnabled&&($('coverCanvas').width===638)&&!!coverBit
 async function coversU(){
  const s=u('cover'),style=u('style').value,prev=s.value;
  const list=coverList.filter(a=>!style||a.style===style);
- const rank=R.recommend({title:u('name').value,tracks:songs.map(x=>x.title)},list,dict,{category:'cover',style,limit:10}).results;
+ const topic=t=>t.replace(/\b(?:little|the|children|song|songs|featuring|feat)\b/gi,' ').trim();
+ const rank=R.recommend({title:topic(u('name').value),tracks:songs.map(x=>topic(x.title))},list,dict,{category:'cover',style,limit:10}).results;
  s.replaceChildren(new Option('No cover',''));if(keepU())s.add(new Option('Keep current cover','keep'));
  for(const a of [...rank,...list.filter(v=>!rank.includes(v)&&!rank.some(q=>q.key===v.key))])s.add(new Option((rank.some(q=>q.key===a.key)?'★ ':'')+label(a),a.key));
  s.value=lockedCover&&[...s.options].some(o=>o.value===prev)?prev:keepU()&&!style?'keep':rank[0]?.key||'';
@@ -3692,13 +3697,14 @@ function optionsU(){
  const kind=u('kind').value;
  return pool.filter(a=>kind==='static'?a.category==='static':a.category==='icon'&&(kind==='all'||a.alpha===(kind==='clear')))
 }
-const hints=[[/brush (your |my )?teeth|刷牙/i,'toothbrush'],[/rock (scissors paper|paper scissors)|石头剪刀布|石頭剪刀布/i,'clap-hands'],[/have a toy|玩具/i,'bear'],[/band.*march|乐队|樂隊/i,'drum-beat'],[/roly poly|stand up.*sit down/i,'child-dance']];
+const hints=[[/rock (scissors paper|paper scissors)|石头剪刀布|石頭剪刀布/i,'clap-hands'],[/have a toy|玩具/i,'bear'],[/band.*march|乐队|樂隊/i,'drum-beat'],[/roly poly|stand up.*sit down/i,'child-dance']];
 function suggestU(s,list){
  const p=picks.get(s);if(p?.locked&&p.before===s.icon)return;
  if((!p||p.before!==s.icon)&&(s.icon||s.mode==='none')&&s.mode!=='auto'){picks.set(s,{key:s.icon?'keep':'',locked:true,before:s.icon});return}
  const ranked=R.recommend({title:s.title},list,dict,{category:u('kind').value==='static'?'static':'icon'}).results.filter(a=>a.direct.some(w=>w.length>1&&!/^\d+$/.test(w)));
  const fallback=hints.find(([re])=>re.test(s.title)),proxy=fallback&&list.find(a=>a.path.endsWith('/'+fallback[1]+'.gif'));
- const hit=ranked[0],tie=hit&&ranked[1]?.score===hit.score;
+ const brush=/brush (your |my )?teeth|刷牙/i.test(s.title)&&list.find(x=>x.path.endsWith('/toothbrush.gif'));
+ const hit=brush||ranked[0],tie=hit&&ranked[1]?.score===hit.score;
  picks.set(s,{key:hit?.key||proxy?.key||'',before:s.icon,locked:false,why:hit?(tie?'Similar matches · review':'Suggested · check match'):proxy?'Fallback · related theme only':'No match · choose manually'})
 }
 async function staticU(blob){

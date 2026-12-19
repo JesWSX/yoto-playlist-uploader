@@ -39,8 +39,8 @@
 #moreU>summary{padding:11px;color:#61446e}
 </style><style>#cloud{border-top:5px solid #68507c}#cloud button{margin:4px 2px}#cloud input[type=checkbox]{width:22px;height:22px;accent-color:#674e78}#rows>div{display:flex;align-items:center;gap:6px;border-bottom:1px solid #eee;padding:7px 0}#rows label{flex:1;overflow-wrap:anywhere}#rows{max-height:42vh;overflow:auto}#rows button{font-size:14px}#cloud audio{width:100%}#go{background:#654e76;color:white}#cloud h2{margin:6px 0}#cloud small{line-height:1.5}#cloud [hidden]{display:none!important}#cloud pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}#localPick{width:100%;background:#674f79;color:white}#cloud summary{margin:12px 0}#cloud button{overflow-wrap:anywhere}#cloud p{overflow-wrap:anywhere}nav[aria-label="Studio shortcuts"]{display:grid!important;grid-template-columns:1fr 1fr}nav[aria-label="Studio shortcuts"] button{min-height:48px;margin:0}#choices15{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px}#choices15 p{grid-column:1/-1}#choices15 button{overflow-wrap:anywhere;margin:0}#choices15 img{margin:auto}#drawer42{width:96vw;max-width:560px;border:0;border-radius:16px;padding:8px}#frame42{width:100%;height:72dvh;border:none}#drawer42::backdrop{background:#31253baa}nav[aria-label="Studio shortcuts"] button{background:white;color:#533e66;border:1px solid #dfd4e3;border-radius:14px;font-size:16px;font-weight:600;box-shadow:0 2px 0 #eadfd9}nav[aria-label="Studio shortcuts"] button:active{background:#d0ebe6}#review15 input[type=number]{width:100%}#review15 details{background:#faf6fc;border-radius:12px;padding:0 12px}#review15 details button{min-height:44px}#quick44{position:fixed;bottom:12px;right:12px;z-index:3;background:#604974;color:white;padding:10px 14px;border-radius:30px;box-shadow:0 2px 8px #0002}body{padding-bottom:82px}</style></head><body><div id="homeU">
 <div class="brandU"><span>♫</span> My Yoto Studio</div>
-<p class="metaU">5.6.1 · Staging · Review before upload</p>
-<button id="createU" class="mainU">＋　Create Playlist</button>
+<p class="metaU">5.6.2 · Staging · Sign in before adding songs for direct upload</p>
+<button id="accountU">Yoto sign-in</button><button id="createU" class="mainU">＋　Create Playlist</button>
 <div class="tilesU">
 <button id="netU">Baidu Netdisk</button><button id="artU">Artwork Studio</button>
 <button id="audioU">Audio Studio</button><button id="mineU">My Playlists</button>
@@ -71,13 +71,13 @@
 <label>Icon style<select id="kindU"><option value="all">Animated · all styles</option><option value="scene">Animated · scenic</option><option value="clear">Animated · transparent</option><option value="static">Static · SK</option></select></label>
 <button id="redoU">Refresh unlocked suggestions</button>
 <p>Choosing an icon locks it. Choose Automatic to unlock. A missing match stays blank.</p>
-<audio controls hidden id="playerU" style="max-width:100%"></audio><div id="rowsU"></div>
+<audio controls hidden id="playerU" style="max-width:100%"></audio><button id="jumpReviewU">Go to review controls ↓</button><div id="rowsU"></div>
 <label><input id="autoU" type="checkbox"> Save a local draft each time I review</label><button id="finalU" class="mainU">Apply artwork &amp; review →</button>
 </div>
 <div id="doneU" hidden><h2>Final review</h2><p id="totalU"></p><ol id="orderU"></ol>
 <button id="exportU" class="mainU">Save full playlist ZIP</button>
 <button id="saveU">Save draft on phone</button>
-<button id="sendU">Go to sign-in and upload</button><p hidden id="handoffU">For a real upload, save the ZIP and import it in the <a target="_blank" rel="noopener noreferrer" href="https://jeswsx.github.io/yoto-playlist-uploader/">live uploader ↗</a>. Check the tracks before confirming.</p></div>
+<button id="sendU">Upload reviewed playlist to Yoto</button><p id="transferU" role="status"></p><p hidden id="handoffU">For a real upload, save the ZIP and import it in the <a target="_blank" rel="noopener noreferrer" href="https://jeswsx.github.io/yoto-playlist-uploader/">live uploader ↗</a>. Check the tracks before confirming.</p></div>
 <p role="status" id="messageU"></p>
 </section>
 </div>
@@ -1992,8 +1992,9 @@ function render(){
  const sel=el('select');sel.ariaLabel='Icon';sel.add(new Option('Automatic','auto'));sel.add(new Option('Yoto default','none'));
  for(const [name,,kind] of themes)for(const prefix of ['H','S'])sel.add(new Option((prefix==='H'?'Head · ':'Square · ')+name,prefix+kind));for(const key of logos)sel.add(new Option('Logo · '+key,'M'+key));icons.forEach((f,j)=>sel.add(new Option(f.name,String(j))));
  if(s.mode==='shelf')sel.add(new Option('My Icons · '+s.shelfName,'shelf'));
+ if(s.mode==='manual'&&s.icon&&!icons.includes(s.icon))sel.add(new Option('Selected · '+s.icon.name,'-1'));
  sel.value=s.mode==='logo'?s.logo:s.mode==='manual'?String(icons.indexOf(s.icon)):s.mode;sel.disabled=busy;
- sel.onchange=()=>{if(sel.value==='shelf')return;if(/^[MHS]/.test(sel.value)){s.mode='logo';s.logo=sel.value;s.icon=asset(s.logo);render();return} s.mode=['auto','none'].includes(sel.value)?sel.value:'manual';s.icon=s.mode==='manual'?icons[+sel.value]:null;render()};
+ sel.onchange=()=>{if(sel.value==='shelf'||sel.value==='-1')return;if(/^[MHS]/.test(sel.value)){s.mode='logo';s.logo=sel.value;s.icon=asset(s.logo);render();return} s.mode=['auto','none'].includes(sel.value)?sel.value:'manual';s.icon=s.mode==='manual'?icons[+sel.value]:null;render()};
  btn('Choose icon',()=>{$('myIcons').open=true;$('libTrack').value=String(i);paintShelf();$('myIcons').scrollIntoView()});
  if(s.icon)btn('Save to My Icons',()=>addMine(s));
  if(s.mode==='auto'&&pick.value==='T'&&s.icon&&!icons.includes(s.icon)&&!curated(s.title)?.file){
@@ -2042,7 +2043,7 @@ function allowCreate47(){
   return !sessionStorage.getItem(unresolved47)||confirm('The last playlist request may have succeeded. Check your Yoto library first. Have you verified that another playlist should be created?')
  }catch{say('Browser session storage unavailable. Restore storage access before uploading.');return false}
 }
-$('upload').onclick=async()=>{if(checkOnly||busy||!valid()||!songs.length||!$('title').value.trim())return;if(!allowCreate47()||!confirm('Create a new playlist in the signed-in Yoto account with '+songs.length+' songs'+(coverEnabled?' and a cover image':'')+'?'))return;busy=true;controller=new AbortController();render();try{say('Preparing backup…');const backupMessage=await autoBackup(await currentCover());$('zipStatus').textContent=backupMessage;const chapters=[];let duration=0,fileSize=0;for(let i=0;i<songs.length;i++){const s=songs[i],title=(s.title||s.file.name.replace(/\.mp3$/i,'')).slice(0,150);say('Uploading song '+(i+1)+' of '+songs.length);const a=await audio(s.file),m=a.transcodedInfo;if(!m||!Number.isFinite(m.duration)||!Number.isFinite(m.fileSize)||!m.format)throw Error('Incomplete audio metadata');let icon='yoto:#aUm9i3ex3qqAMYBv-i-O-pYMKuMJGICtR3Vhf289u2Q';if(s.icon){const d=await req('/media/displayIcons/user/me/upload?autoConvert=false&filename='+encodeURIComponent(title),{method:'POST',headers:{'Content-Type':'image/gif'},body:outputIcon(s.icon)});if(!d.displayIcon?.mediaId)throw Error('Missing icon ID');icon='yoto:#'+d.displayIcon.mediaId}const display={icon16x16:icon};chapters.push({key:String(i+1).padStart(2,'0'),title,overlayLabel:String(i+1),display,tracks:[{key:'01',title,trackUrl:'yoto:#'+a.transcodedSha256,duration:m.duration,fileSize:m.fileSize,channels:m.channels,format:m.format,type:'audio',overlayLabel:String(i+1),display}]});duration+=m.duration;fileSize+=m.fileSize}say('Uploading cover and saving playlist…');const cover=await uploadCover();sessionStorage.setItem(unresolved47,'1');await req('/content',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({title:$('title').value.trim(),content:{chapters},metadata:{...(cover?{cover}:{}),media:{duration,fileSize,readableFileSize:Math.round(fileSize/104857.6)/10}}})});sessionStorage.removeItem(unresolved47);audioCache42=new WeakMap();say(backupMessage+'Playlist request succeeded. Check your Yoto app before retrying.')}catch(e){say('Upload stopped. '+(e.name==='AbortError'?'Session cleared.':e.message)+' Some media may already have uploaded. Check Yoto before retrying. Completed audio can be reused in this tab during this session.')}finally{busy=false;controller=null;render()}};
+$('upload').onclick=async()=>{if(checkOnly||busy||!valid()||!songs.length||!$('title').value.trim())return;if(!allowCreate47()||!confirm('Create a new playlist in the signed-in Yoto account with '+songs.length+' songs'+(coverEnabled?' and a cover image':'')+'?'))return;let phase='backup';busy=true;controller=new AbortController();render();try{say('Preparing backup…');const backupMessage=await autoBackup(await currentCover());$('zipStatus').textContent=backupMessage;const chapters=[];let duration=0,fileSize=0;for(let i=0;i<songs.length;i++){const s=songs[i],title=(s.title||s.file.name.replace(/\.mp3$/i,'')).slice(0,150);phase='song '+(i+1)+' of '+songs.length;say((audioCache42.has(s.file)?'Reusing completed audio for ':'Uploading ')+phase);const a=await audio(s.file),m=a.transcodedInfo;if(!m||!Number.isFinite(m.duration)||!Number.isFinite(m.fileSize)||!m.format)throw Error('Incomplete audio metadata');let icon='yoto:#aUm9i3ex3qqAMYBv-i-O-pYMKuMJGICtR3Vhf289u2Q';if(s.icon){phase='icon '+(i+1)+' of '+songs.length;say('Uploading '+phase);const d=await req('/media/displayIcons/user/me/upload?autoConvert=false&filename='+encodeURIComponent(title),{method:'POST',headers:{'Content-Type':'image/gif'},body:outputIcon(s.icon)});if(!d.displayIcon?.mediaId)throw Error('Missing icon ID');icon='yoto:#'+d.displayIcon.mediaId}const display={icon16x16:icon};chapters.push({key:String(i+1).padStart(2,'0'),title,overlayLabel:String(i+1),display,tracks:[{key:'01',title,trackUrl:'yoto:#'+a.transcodedSha256,duration:m.duration,fileSize:m.fileSize,channels:m.channels,format:m.format,type:'audio',overlayLabel:String(i+1),display}]});duration+=m.duration;fileSize+=m.fileSize}phase='cover';say('Checking cover…');const cover=await uploadCover();phase='playlist creation';say('Saving playlist in Yoto…');sessionStorage.setItem(unresolved47,'1');await req('/content',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({title:$('title').value.trim(),content:{chapters},metadata:{...(cover?{cover}:{}),media:{duration,fileSize,readableFileSize:Math.round(fileSize/104857.6)/10}}})});sessionStorage.removeItem(unresolved47);audioCache42=new WeakMap();say(backupMessage+'Playlist request succeeded. Check your Yoto app before retrying.');return true}catch(e){say('Upload stopped. '+phase+' · '+(e instanceof TypeError?'Check the connection and stay in this tab. ':'')+(e.name==='AbortError'?'Session cleared.':e.message)+' Some media may already have uploaded. Check Yoto before retrying. Completed audio can be reused in this tab during this session.')}finally{busy=false;controller=null;render()}};
 function chapters(raw,duration,fallback){
  if(!raw.trim())return [{start:0,end:duration,title:fallback}];
  const time=v=>v.split(':').reduce((n,s)=>n*60+Number(s),0);
@@ -3588,7 +3589,32 @@ function syncU(){
 }
 function openU(){u('name').value=$('title').value;syncU();show(u('flow'))}
 u('create').onclick=openU;
- if(u('send'))u('send').onclick=serialized(async()=>{assertDraft();jump(valid()?'upload':'client')});u('local').onclick=()=>u('choose').click();
+ u('jumpReview').onclick=()=>u('final').scrollIntoView({block:'center'});
+u('account').onclick=()=>{
+ if(songs.length&&!valid()&&!confirm('Signing in reloads the page. Have you saved your playlist ZIP or draft?'))return;
+ jump(valid()?'logout':'client')
+};
+let sentU='',reviewCoverU,reviewMotionU;
+const stateU=()=>JSON.stringify([$('title').value,songs.map(x=>[x.title,x.file.name,x.file.size,x.file.lastModified])]);
+u('send').onclick=serialized(async()=>{
+ assertDraft();
+ if(!valid()||checkOnly){
+  msgU('Save your ZIP before signing in. Use Yoto sign-in at the top, then import the ZIP and review again.');return
+ }
+ if(reviewMotionU!==motion.value||reviewCoverU!==$('coverCanvas').toDataURL('image/jpeg',.94))throw Error('Artwork changed. Review again before uploading.');
+ const state=stateU();
+ if(sentU===state&&!confirm('This playlist was already submitted. Have you checked Yoto and decided to create another copy?'))return;
+ if(!navigator.onLine)throw Error('Offline. Reconnect and retry in this tab.');
+ const transfer=u('transfer');transfer.textContent='';msgU('');
+ const observer=new MutationObserver(()=>transfer.textContent=$('status').textContent);
+ observer.observe($('status'),{childList:true,subtree:true,characterData:true});
+ $('moreU').inert=true;
+ try{
+  const ok=await $('upload').onclick();
+  if(ok){sentU=state;u('send').textContent='Submitted · check Yoto before retrying'}
+ }finally{observer.disconnect();$('moreU').inert=false}
+});
+u('local').onclick=()=>u('choose').click();
 u('choose').onchange=serialized(async()=>{
  const fs=[...u('choose').files];u('choose').value='';if(!fs.length)return;if(fs.length>1&&fs.some(f=>/\.zip$/i.test(f.name)))throw Error('Import one playlist ZIP at a time.');
  if(fs.some(f=>/\.zip$/i.test(f.name))&&(fs.length!==1||songs.length&&!confirm('Replace this draft with the imported playlist?')))return;
@@ -3666,10 +3692,10 @@ function optionsU(){
  const kind=u('kind').value;
  return pool.filter(a=>kind==='static'?a.category==='static':a.category==='icon'&&(kind==='all'||a.alpha===(kind==='clear')))
 }
-const hints=[[/rock (scissors paper|paper scissors)|石头剪刀布|石頭剪刀布/i,'clap-hands'],[/have a toy|玩具/i,'bear'],[/band.*march|乐队|樂隊/i,'drum-beat'],[/roly poly|stand up.*sit down/i,'child-dance']];
+const hints=[[/brush (your |my )?teeth|刷牙/i,'toothbrush'],[/rock (scissors paper|paper scissors)|石头剪刀布|石頭剪刀布/i,'clap-hands'],[/have a toy|玩具/i,'bear'],[/band.*march|乐队|樂隊/i,'drum-beat'],[/roly poly|stand up.*sit down/i,'child-dance']];
 function suggestU(s,list){
  const p=picks.get(s);if(p?.locked&&p.before===s.icon)return;
- if((!p||p.before!==s.icon)&&s.icon&&s.mode!=='auto'){picks.set(s,{key:'keep',locked:true,before:s.icon});return}
+ if((!p||p.before!==s.icon)&&(s.icon||s.mode==='none')&&s.mode!=='auto'){picks.set(s,{key:s.icon?'keep':'',locked:true,before:s.icon});return}
  const ranked=R.recommend({title:s.title},list,dict,{category:u('kind').value==='static'?'static':'icon'}).results.filter(a=>a.direct.some(w=>w.length>1&&!/^\d+$/.test(w)));
  const fallback=hints.find(([re])=>re.test(s.title)),proxy=fallback&&list.find(a=>a.path.endsWith('/'+fallback[1]+'.gif'));
  const hit=ranked[0],tie=hit&&ranked[1]?.score===hit.score;
@@ -3723,15 +3749,18 @@ async function rowsU(refresh=true){
  const p=picks.get(s);sel.value=p.key;lock.textContent=p.locked?'Unlock icon':'Lock this icon';hint.textContent=p.locked?'Locked · manual':p.why;
  const a=pool.find(a=>a.key===p.key);p.file=null;
  p.file=a?await loadU(a):p.key==='keep'?s.icon:null;img.hidden=!p.file;
+ s.icon=p.file;s.mode=p.file?'manual':'none';p.before=s.icon;
+
  if(p.file){img.src=URL.createObjectURL(p.file);previewsU.push(img.src)}
  }
  sel.onchange=serialized(async()=>{
  invalid();if(sel.value==='auto'){picks.delete(s);const mode=s.mode;s.mode='auto';suggestU(s,list);s.mode=mode}
  else picks.set(s,{key:sel.value,before:s.icon,locked:true});
- await update()
+ await update();render();prepared=identity56()
  });
  await update()
  }
+ render();prepared=identity56();
  msgU('Preview the suggestions. Use the arrows to reorder songs.')
 }
 u('prep').onclick=serialized(async()=>{
@@ -3769,6 +3798,8 @@ u('final').onclick=serialized(async()=>{
  }
  render();reviewed=prepared=identity56();u('step').textContent='03　/　REVIEW';
  u('total').textContent=$('title').value+' · '+songs.length+' tracks · '+time56(seconds)+' estimated · '+songs.filter(s=>!s.icon).length+' missing icons'+(k?'':' · No cover');
+ reviewCoverU=$('coverCanvas').toDataURL('image/jpeg',.94);reviewMotionU=motion.value;
+ u('transfer').textContent='';u('send').textContent=sentU===stateU()?'Submitted · check Yoto before retrying':'Upload reviewed playlist to Yoto';
  show(u('done'));msgU('Ready to save. No files have been uploaded.');
  if(u('auto').checked){
  try{const blob=await packageU();await localStore('add',{name:'studio-draft.zip',time:Date.now(),blob});msgU('Draft saved in this browser. No files uploaded.')}
